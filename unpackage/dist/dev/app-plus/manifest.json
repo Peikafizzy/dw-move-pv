@@ -5,7 +5,7 @@
     "iPad"
   ],
   "id": "__UNI__A28A5A0",
-  "name": "ds",
+  "name": "非羁押数字监管平台",
   "version": {
     "name": "1.0.0",
     "code": "100"
@@ -34,7 +34,6 @@
     },
     "popGesture": "close",
     "launchwebview": {
-      "render": "always",
       "id": "1",
       "kernel": "WKWebview"
     },
@@ -61,7 +60,9 @@
           "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
         ]
       },
-      "apple": {},
+      "apple": {
+        "dSYMs": false
+      },
       "plugins": {
         "audio": {
           "mp3": {
@@ -70,15 +71,21 @@
         }
       }
     },
+    "uniStatistics": {
+      "enable": false
+    },
     "statusbar": {
       "immersed": "supportedDevice",
       "style": "dark",
       "background": "#F8F8F8"
     },
-    "uniStatistics": {
-      "enable": false
-    },
     "allowsInlineMediaPlayback": true,
+    "safearea": {
+      "background": "#ffffff",
+      "bottom": {
+        "offset": "auto"
+      }
+    },
     "uni-app": {
       "control": "uni-v3",
       "vueVersion": "3",
@@ -92,6 +99,34 @@
       "webView": {
         "minUserAgentVersion": "49.0"
       }
+    },
+    "tabBar": {
+      "position": "bottom",
+      "color": "#D5D5D5",
+      "selectedColor": "#2E3092",
+      "borderStyle": "rgba(0,0,0,0.4)",
+      "blurEffect": "none",
+      "fontSize": "10px",
+      "iconWidth": "24px",
+      "spacing": "3px",
+      "height": "50px",
+      "list": [
+        {
+          "pagePath": "pages/home/index",
+          "text": "首页",
+          "iconPath": "/static/images/tabBarIcon/home.png",
+          "selectedIconPath": "/static/images/tabBarIcon/home_sel.png"
+        },
+        {
+          "pagePath": "pages/user/index",
+          "text": "我的",
+          "iconPath": "/static/images/tabBarIcon/personalcenter.png",
+          "selectedIconPath": "/static/images/tabBarIcon/personalcenter_sel.png"
+        }
+      ],
+      "backgroundColor": "#ffffff",
+      "selectedIndex": 0,
+      "shown": true
     }
   },
   "launch_path": "__uniappview.html"

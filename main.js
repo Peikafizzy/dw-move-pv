@@ -1,5 +1,10 @@
 import App from './App'
-
+// 1. 引入你需要的组件
+import Vant from 'vant';
+import pinia from "./stores";
+import uviewPlus from '@/uni_modules/uview-plus'
+// 2. 引入组件样式
+import 'vant/lib/index.css';
 // #ifndef VUE3
 import Vue from 'vue'
 import './uni.promisify.adaptor'
@@ -14,7 +19,7 @@ app.$mount()
 // #ifdef VUE3
 import { createSSRApp } from 'vue'
 export function createApp() {
-  const app = createSSRApp(App)
+  const app = createSSRApp(App).use(Vant).use(pinia).use(uviewPlus)
   return {
     app
   }

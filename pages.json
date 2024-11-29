@@ -1,12 +1,57 @@
 {
+	"easycom": {
+		"autoscan": true,
+		// 注意一定要放在custom里，否则无效，https://ask.dcloud.net.cn/question/131175
+		"custom": {
+			"^u--(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^up-(.*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue",
+			"^u-([^-].*)": "@/uni_modules/uview-plus/components/u-$1/u-$1.vue"
+		}
+	},
 	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
 		{
-			"path": "pages/index/index",
+			"path": "pages/login/role",
 			"style": {
-				"navigationBarTitleText": "uni-app"
+				"navigationBarTitleText": "切换登录模式"
+			}
+		},
+		{
+			"path": "pages/home/index",
+			"style": {
+				"navigationBarTitleText": "非羁押数字监管平台"
+			}
+		},
+		{
+			"path": "pages/user/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/login/index",
+			"style": {
+				"navigationBarTitleText": "登录"
 			}
 		}
 	],
+	"tabBar": {
+			"color": "#D5D5D5",
+			"selectedColor": "#2E3092",
+			"borderStyle": "black",
+			"backgroundColor": "#ffffff",
+			"list": [{
+				"pagePath": "pages/home/index",
+				"text": "首页",
+				"iconPath": "static/images/tabBarIcon/home.png",
+				"selectedIconPath": "static/images/tabBarIcon/home_sel.png"
+	
+			}, {
+				"pagePath": "pages/user/index",
+				"text": "我的",
+				"iconPath": "static/images/tabBarIcon/personalcenter.png",
+				"selectedIconPath": "static/images/tabBarIcon/personalcenter_sel.png"
+			}]
+		},
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "uni-app",
