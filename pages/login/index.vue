@@ -10,8 +10,8 @@
 			</view>
 			<up-form labelPosition="left" :model="form" :rules="rules" ref="loginForm">
 				<up-form-item label="" prop="phone" borderBottom>
-					<up-input v-model="form.phone" border="bottom" prefixIcon="account" maxlength="11"
-						placeholder="用户名/手机号"></up-input>
+					<up-input v-model="form.phone" border="bottom" type="number" prefixIcon="account" maxlength="11"
+						placeholder="手机号"></up-input>
 				</up-form-item>
 				<up-form-item label="" prop="password" borderBottom v-if="!state.message">
 					<up-input v-model="form.password" border="bottom" prefixIcon="lock" :password="state.password"
@@ -25,8 +25,8 @@
 					</up-input>
 				</up-form-item>
 				<up-form-item label="" prop="message" borderBottom v-if="state.message">
-					<up-input v-model="form.message" border="bottom" prefixIcon="email" placeholder="短信验证码"
-						maxlength="6">
+					<up-input v-model="form.message" border="bottom" type="number" prefixIcon="email"
+						placeholder="短信验证码" maxlength="6">
 						<template #suffix>
 							<up-code :seconds="60" ref="uCodeRef" @change="codeChange"></up-code>
 							<up-button plain @tap="getCode" :text="tips" type="primary" size="mini"></up-button>
@@ -37,7 +37,7 @@
 					<view class="text-[#00aaff]" @click="state.message=!state.message">
 						{{`用${state.message?'密码':'短信验证码'}登录`}}
 					</view>
-					<view class="text-[#999]" v-if="!state.message">
+					<view class="text-[#999]" v-if="!state.message" @click="toForget">
 						忘记密码
 					</view>
 				</view>
@@ -49,7 +49,7 @@
 					</up-button>
 				</view>
 			</view>
-			<view class="text-[#00aaff] my-[20px]" @click="" v-if="state.type=='1'">
+			<view class="text-[#00aaff] my-[20px]" @click="toRegister" v-if="state.type=='1'">
 				注册
 			</view>
 			<view class="text-[#00aaff]" @click="toRole">
@@ -62,9 +62,12 @@
 
 <script setup>
 	import {
+		matchMobile,
+		matchPassword
+	} from '@/utils/regExp.js'
+	import {
 		onLoad
 	} from '@dcloudio/uni-app'
-	import peopleIcon from '@/static/icon/people.png'
 	import {
 		reactive,
 		ref,
@@ -85,17 +88,31 @@
 	const rules = computed(() => {
 		return {
 			phone: [{
-				type: 'string',
-				required: true,
-				message: '请输入用户名/手机号',
-				trigger: ['blur', 'change'],
-			}],
+					type: 'string',
+					required: true,
+					message: '请输入手机号',
+					trigger: ['blur', 'change'],
+				},
+				{
+					message: '手机号码不正确',
+					pattern: matchMobile
+				},
+			],
 			password: [{
-				type: 'string',
-				required: true,
-				message: '请输入密码',
-				trigger: ['blur', 'change'],
-			}],
+					type: 'string',
+					required: true,
+					message: '请输入密码',
+					trigger: ['blur', 'change'],
+				},
+			],
+			message: [{
+					type: 'string',
+					required: true,
+					min:6,
+					message: '请输入六位验证码',
+					trigger: ['blur', 'change'],
+				},
+			]
 		}
 	})
 	const toRole = () => {
@@ -103,8 +120,18 @@
 			url: '/pages/login/role'
 		})
 	}
-	const onSubmit = () => {
-		const valid = loginForm.value.validate();
+	const toRegister = () => {
+		uni.navigateTo({
+			url: '/pages/login/register'
+		})
+	}
+	const toForget = () => {
+		uni.navigateTo({
+			url: '/pages/login/forget'
+		})
+	}
+	const onSubmit = async () => {
+		const valid = await loginForm.value.validate();
 		if (valid)
 			uni.switchTab({
 				url: '/pages/home/index'

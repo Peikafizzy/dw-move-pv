@@ -18,13 +18,17 @@
 		{
 			"path": "pages/home/index",
 			"style": {
-				"navigationBarTitleText": "非羁押数字监管平台"
+				"navigationBarTitleText": "非羁押数字监管平台",
+				"navigationBarBackgroundColor":"#00aaff",
+				"navigationBarTextStyle":"white"
 			}
 		},
 		{
 			"path": "pages/user/index",
 			"style": {
-				"navigationBarTitleText": "我的"
+				"navigationBarTitleText": "我的",
+				"navigationBarBackgroundColor":"#00aaff",
+				"navigationBarTextStyle":"white"
 			}
 		},
 		{
@@ -32,7 +36,31 @@
 			"style": {
 				"navigationBarTitleText": "登录"
 			}
-		}
+		},
+		{
+			"path": "pages/login/register",
+			"style": {
+				"navigationBarTitleText": "注册"
+			}
+		},
+		{
+			"path": "pages/login/forget",
+			"style": {
+				"navigationBarTitleText": "忘记密码"
+			}
+		},
+		{
+			"path": "pages/user/changePhone",
+			"style": {
+				"navigationBarTitleText": "变更手机号"
+			}
+		},
+		{
+			"path": "pages/message/index",
+			"style": {
+				"navigationBarTitleText": "消息"
+			}
+		},
 	],
 	"tabBar": {
 			"color": "#D5D5D5",
@@ -42,14 +70,22 @@
 			"list": [{
 				"pagePath": "pages/home/index",
 				"text": "首页",
-				"iconPath": "static/images/tabBarIcon/home.png",
-				"selectedIconPath": "static/images/tabBarIcon/home_sel.png"
+				"iconPath": "static/icon/home.png",
+				"selectedIconPath": "static/icon/home_sel.png"
 	
-			}, {
+			}, 
+			{
+				"pagePath": "pages/message/index",
+				"text": "消息",
+				"iconPath": "static/icon/message.png",
+				"selectedIconPath": "static/icon/message_sel.png"
+				
+			}, 
+			{
 				"pagePath": "pages/user/index",
 				"text": "我的",
-				"iconPath": "static/images/tabBarIcon/personalcenter.png",
-				"selectedIconPath": "static/images/tabBarIcon/personalcenter_sel.png"
+				"iconPath": "static/icon/my.png",
+				"selectedIconPath": "static/icon/my_sel.png"
 			}]
 		},
 	"globalStyle": {

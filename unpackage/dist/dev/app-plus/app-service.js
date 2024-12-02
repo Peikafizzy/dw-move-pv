@@ -53,7 +53,7 @@ if (uni.restoreGlobal) {
     }
     return target;
   };
-  const _sfc_main$h = {
+  const _sfc_main$x = {
     __name: "role",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -77,7 +77,7 @@ if (uni.restoreGlobal) {
       return __returned__;
     }
   };
-  function _sfc_render$g(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$w(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -105,12 +105,7 @@ if (uni.restoreGlobal) {
       /* STYLE */
     );
   }
-  const PagesLoginRole = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["render", _sfc_render$g], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/role.vue"]]);
-  const _sfc_main$g = {};
-  function _sfc_render$f(_ctx, _cache) {
-    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, " 首页 ");
-  }
-  const PagesHomeIndex = /* @__PURE__ */ _export_sfc(_sfc_main$g, [["render", _sfc_render$f], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/home/index.vue"]]);
+  const PagesLoginRole = /* @__PURE__ */ _export_sfc(_sfc_main$x, [["render", _sfc_render$w], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/role.vue"]]);
   const icons = {
     "uicon-level": "",
     "uicon-column-line": "",
@@ -1805,7 +1800,7 @@ if (uni.restoreGlobal) {
       previewImage: true
     }
   };
-  const props$e = {
+  const props$p = {
     ...ActionSheet$1,
     ...Album,
     ...Alert,
@@ -1895,92 +1890,92 @@ if (uni.restoreGlobal) {
     ...Transition,
     ...Upload
   };
-  const props$d = defineMixin({
+  const props$o = defineMixin({
     props: {
       // 图标类名
       name: {
         type: String,
-        default: () => props$e.icon.name
+        default: () => props$p.icon.name
       },
       // 图标颜色，可接受主题色
       color: {
         type: String,
-        default: () => props$e.icon.color
+        default: () => props$p.icon.color
       },
       // 字体大小，单位px
       size: {
         type: [String, Number],
-        default: () => props$e.icon.size
+        default: () => props$p.icon.size
       },
       // 是否显示粗体
       bold: {
         type: Boolean,
-        default: () => props$e.icon.bold
+        default: () => props$p.icon.bold
       },
       // 点击图标的时候传递事件出去的index（用于区分点击了哪一个）
       index: {
         type: [String, Number],
-        default: () => props$e.icon.index
+        default: () => props$p.icon.index
       },
       // 触摸图标时的类名
       hoverClass: {
         type: String,
-        default: () => props$e.icon.hoverClass
+        default: () => props$p.icon.hoverClass
       },
       // 自定义扩展前缀，方便用户扩展自己的图标库
       customPrefix: {
         type: String,
-        default: () => props$e.icon.customPrefix
+        default: () => props$p.icon.customPrefix
       },
       // 图标右边或者下面的文字
       label: {
         type: [String, Number],
-        default: () => props$e.icon.label
+        default: () => props$p.icon.label
       },
       // label的位置，只能右边或者下边
       labelPos: {
         type: String,
-        default: () => props$e.icon.labelPos
+        default: () => props$p.icon.labelPos
       },
       // label的大小
       labelSize: {
         type: [String, Number],
-        default: () => props$e.icon.labelSize
+        default: () => props$p.icon.labelSize
       },
       // label的颜色
       labelColor: {
         type: String,
-        default: () => props$e.icon.labelColor
+        default: () => props$p.icon.labelColor
       },
       // label与图标的距离
       space: {
         type: [String, Number],
-        default: () => props$e.icon.space
+        default: () => props$p.icon.space
       },
       // 图片的mode
       imgMode: {
         type: String,
-        default: () => props$e.icon.imgMode
+        default: () => props$p.icon.imgMode
       },
       // 用于显示图片小图标时，图片的宽度
       width: {
         type: [String, Number],
-        default: () => props$e.icon.width
+        default: () => props$p.icon.width
       },
       // 用于显示图片小图标时，图片的高度
       height: {
         type: [String, Number],
-        default: () => props$e.icon.height
+        default: () => props$p.icon.height
       },
       // 用于解决某些情况下，让图标垂直居中的用途
       top: {
         type: [String, Number],
-        default: () => props$e.icon.top
+        default: () => props$p.icon.top
       },
       // 是否阻止事件传播
       stop: {
         type: Boolean,
-        default: () => props$e.icon.stop
+        default: () => props$p.icon.stop
       }
     }
   });
@@ -2966,13 +2961,13 @@ if (uni.restoreGlobal) {
       }
     }
   });
-  const _sfc_main$f = {
+  const _sfc_main$w = {
     name: "u-icon",
     data() {
       return {};
     },
     emits: ["click"],
-    mixins: [mpMixin, mixin, props$d],
+    mixins: [mpMixin, mixin, props$o],
     computed: {
       uClasses() {
         let classes = [];
@@ -3025,7 +3020,7 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$e(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$v(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -3069,49 +3064,49 @@ if (uni.restoreGlobal) {
       /* CLASS */
     );
   }
-  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$f, [["render", _sfc_render$e], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
-  const props$c = defineMixin({
+  const __easycom_0$6 = /* @__PURE__ */ _export_sfc(_sfc_main$w, [["render", _sfc_render$v], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
+  const props$n = defineMixin({
     props: {
       // 文字颜色
       color: {
         type: String,
-        default: () => props$e.link.color
+        default: () => props$p.link.color
       },
       // 字体大小，单位px
       fontSize: {
         type: [String, Number],
-        default: () => props$e.link.fontSize
+        default: () => props$p.link.fontSize
       },
       // 是否显示下划线
       underLine: {
         type: Boolean,
-        default: () => props$e.link.underLine
+        default: () => props$p.link.underLine
       },
       // 要跳转的链接
       href: {
         type: String,
-        default: () => props$e.link.href
+        default: () => props$p.link.href
       },
       // 小程序中复制到粘贴板的提示语
       mpTips: {
         type: String,
-        default: () => props$e.link.mpTips
+        default: () => props$p.link.mpTips
       },
       // 下划线颜色
       lineColor: {
         type: String,
-        default: () => props$e.link.lineColor
+        default: () => props$p.link.lineColor
       },
       // 超链接的问题，不使用slot形式传入，是因为nvue下无法修改颜色
       text: {
         type: String,
-        default: () => props$e.link.text
+        default: () => props$p.link.text
       }
     }
   });
-  const _sfc_main$e = {
+  const _sfc_main$v = {
     name: "u-link",
-    mixins: [mpMixin, mixin, props$c],
+    mixins: [mpMixin, mixin, props$n],
     computed: {
       linkStyle() {
         const style = {
@@ -3133,7 +3128,7 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$d(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$u(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "text",
       {
@@ -3146,114 +3141,114 @@ if (uni.restoreGlobal) {
       /* TEXT, STYLE */
     );
   }
-  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$e, [["render", _sfc_render$d], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
-  const props$b = defineMixin({
+  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$v, [["render", _sfc_render$u], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
+  const props$m = defineMixin({
     props: {
       // 主题颜色
       type: {
         type: String,
-        default: () => props$e.text.type
+        default: () => props$p.text.type
       },
       // 是否显示
       show: {
         type: Boolean,
-        default: () => props$e.text.show
+        default: () => props$p.text.show
       },
       // 显示的值
       text: {
         type: [String, Number],
-        default: () => props$e.text.text
+        default: () => props$p.text.text
       },
       // 前置图标
       prefixIcon: {
         type: String,
-        default: () => props$e.text.prefixIcon
+        default: () => props$p.text.prefixIcon
       },
       // 后置图标
       suffixIcon: {
         type: String,
-        default: () => props$e.text.suffixIcon
+        default: () => props$p.text.suffixIcon
       },
       // 文本处理的匹配模式
       // text-普通文本，price-价格，phone-手机号，name-姓名，date-日期，link-超链接
       mode: {
         type: String,
-        default: () => props$e.text.mode
+        default: () => props$p.text.mode
       },
       // mode=link下，配置的链接
       href: {
         type: String,
-        default: () => props$e.text.href
+        default: () => props$p.text.href
       },
       // 格式化规则
       format: {
         type: [String, Function],
-        default: () => props$e.text.format
+        default: () => props$p.text.format
       },
       // mode=phone时，点击文本是否拨打电话
       call: {
         type: Boolean,
-        default: () => props$e.text.call
+        default: () => props$p.text.call
       },
       // 小程序的打开方式
       openType: {
         type: String,
-        default: () => props$e.text.openType
+        default: () => props$p.text.openType
       },
       // 是否粗体，默认normal
       bold: {
         type: Boolean,
-        default: () => props$e.text.bold
+        default: () => props$p.text.bold
       },
       // 是否块状
       block: {
         type: Boolean,
-        default: () => props$e.text.block
+        default: () => props$p.text.block
       },
       // 文本显示的行数，如果设置，超出此行数，将会显示省略号
       lines: {
         type: [String, Number],
-        default: () => props$e.text.lines
+        default: () => props$p.text.lines
       },
       // 文本颜色
       color: {
         type: String,
-        default: () => props$e.text.color
+        default: () => props$p.text.color
       },
       // 字体大小
       size: {
         type: [String, Number],
-        default: () => props$e.text.size
+        default: () => props$p.text.size
       },
       // 图标的样式
       iconStyle: {
         type: [Object, String],
-        default: () => props$e.text.iconStyle
+        default: () => props$p.text.iconStyle
       },
       // 文字装饰，下划线，中划线等，可选值 none|underline|line-through
       decoration: {
         tepe: String,
-        default: () => props$e.text.decoration
+        default: () => props$p.text.decoration
       },
       // 外边距，对象、字符串，数值形式均可
       margin: {
         type: [Object, String, Number],
-        default: () => props$e.text.margin
+        default: () => props$p.text.margin
       },
       // 文本行高
       lineHeight: {
         type: [String, Number],
-        default: () => props$e.text.lineHeight
+        default: () => props$p.text.lineHeight
       },
       // 文本对齐方式，可选值left|center|right
       align: {
         type: String,
-        default: () => props$e.text.align
+        default: () => props$p.text.align
       },
       // 文字换行，可选值break-word|normal|anywhere
       wordWrap: {
         type: String,
-        default: () => props$e.text.wordWrap
+        default: () => props$p.text.wordWrap
       }
     }
   });
@@ -3331,9 +3326,47 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  const _sfc_main$d = {
+  const buttonMixin = defineMixin({
+    props: {
+      lang: String,
+      sessionFrom: String,
+      sendMessageTitle: String,
+      sendMessagePath: String,
+      sendMessageImg: String,
+      showMessageCard: Boolean,
+      appParameter: String,
+      formType: String,
+      openType: String
+    }
+  });
+  const openType = defineMixin({
+    props: {
+      openType: String
+    },
+    methods: {
+      onGetUserInfo(event) {
+        this.$emit("getuserinfo", event.detail);
+      },
+      onContact(event) {
+        this.$emit("contact", event.detail);
+      },
+      onGetPhoneNumber(event) {
+        this.$emit("getphonenumber", event.detail);
+      },
+      onError(event) {
+        this.$emit("error", event.detail);
+      },
+      onLaunchApp(event) {
+        this.$emit("launchapp", event.detail);
+      },
+      onOpenSetting(event) {
+        this.$emit("opensetting", event.detail);
+      }
+    }
+  });
+  const _sfc_main$u = {
     name: "up-text",
-    mixins: [mpMixin, mixin, value, props$b],
+    mixins: [mpMixin, mixin, value, props$m],
     emits: ["click"],
     computed: {
       valueStyle() {
@@ -3373,9 +3406,9 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
-    const _component_u_link = resolveEasycom(vue.resolveDynamicComponent("u-link"), __easycom_1$4);
+  function _sfc_render$t(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_u_link = resolveEasycom(vue.resolveDynamicComponent("u-link"), __easycom_1$8);
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -3462,68 +3495,68 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$3 = /* @__PURE__ */ _export_sfc(_sfc_main$d, [["render", _sfc_render$c], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
-  const props$a = defineMixin({
+  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$u, [["render", _sfc_render$t], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
+  const props$l = defineMixin({
     props: {
       // 头像图片路径(不能为相对路径)
       src: {
         type: String,
-        default: () => props$e.avatar.src
+        default: () => props$p.avatar.src
       },
       // 头像形状，circle-圆形，square-方形
       shape: {
         type: String,
-        default: () => props$e.avatar.shape
+        default: () => props$p.avatar.shape
       },
       // 头像尺寸
       size: {
         type: [String, Number],
-        default: () => props$e.avatar.size
+        default: () => props$p.avatar.size
       },
       // 裁剪模式
       mode: {
         type: String,
-        default: () => props$e.avatar.mode
+        default: () => props$p.avatar.mode
       },
       // 显示的文字
       text: {
         type: String,
-        default: () => props$e.avatar.text
+        default: () => props$p.avatar.text
       },
       // 背景色
       bgColor: {
         type: String,
-        default: () => props$e.avatar.bgColor
+        default: () => props$p.avatar.bgColor
       },
       // 文字颜色
       color: {
         type: String,
-        default: () => props$e.avatar.color
+        default: () => props$p.avatar.color
       },
       // 文字大小
       fontSize: {
         type: [String, Number],
-        default: () => props$e.avatar.fontSize
+        default: () => props$p.avatar.fontSize
       },
       // 显示的图标
       icon: {
         type: String,
-        default: () => props$e.avatar.icon
+        default: () => props$p.avatar.icon
       },
       // 显示小程序头像，只对百度，微信，QQ小程序有效
       mpAvatar: {
         type: Boolean,
-        default: () => props$e.avatar.mpAvatar
+        default: () => props$p.avatar.mpAvatar
       },
       // 是否使用随机背景色
       randomBgColor: {
         type: Boolean,
-        default: () => props$e.avatar.randomBgColor
+        default: () => props$p.avatar.randomBgColor
       },
       // 加载失败的默认头像(组件有内置默认图片)
       defaultUrl: {
         type: String,
-        default: () => props$e.avatar.defaultUrl
+        default: () => props$p.avatar.defaultUrl
       },
       // 如果配置了randomBgColor为true，且配置了此值，则从默认的背景色数组中取出对应索引的颜色值，取值0-19之间
       colorIndex: {
@@ -3532,19 +3565,19 @@ if (uni.restoreGlobal) {
         validator(n) {
           return test.range(n, [0, 19]) || n === "";
         },
-        default: () => props$e.avatar.colorIndex
+        default: () => props$p.avatar.colorIndex
       },
       // 组件标识符
       name: {
         type: String,
-        default: () => props$e.avatar.name
+        default: () => props$p.avatar.name
       }
     }
   });
   const base64Avatar = "data:image/jpg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAA8AAD/4QMraHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvMDYtMTQ6NTY6MjcgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBDUzYgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjREMEQwRkY0RjgwNDExRUE5OTY2RDgxODY3NkJFODMxIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjREMEQwRkY1RjgwNDExRUE5OTY2RDgxODY3NkJFODMxIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6NEQwRDBGRjJGODA0MTFFQTk5NjZEODE4Njc2QkU4MzEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6NEQwRDBGRjNGODA0MTFFQTk5NjZEODE4Njc2QkU4MzEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz7/7gAOQWRvYmUAZMAAAAAB/9sAhAAGBAQEBQQGBQUGCQYFBgkLCAYGCAsMCgoLCgoMEAwMDAwMDBAMDg8QDw4MExMUFBMTHBsbGxwfHx8fHx8fHx8fAQcHBw0MDRgQEBgaFREVGh8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx//wAARCADIAMgDAREAAhEBAxEB/8QAcQABAQEAAwEBAAAAAAAAAAAAAAUEAQMGAgcBAQAAAAAAAAAAAAAAAAAAAAAQAAIBAwICBgkDBQAAAAAAAAABAhEDBCEFMVFBYXGREiKBscHRMkJSEyOh4XLxYjNDFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A/fAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHbHFyZ/Dam+yLA+Z2L0Pjtyj2poD4AAAAAAAAAAAAAAAAAAAAAAAAKWFs9y6lcvvwQeqj8z9wFaziY1n/HbUX9XF97A7QAGXI23EvJ1goyfzR0YEfN269jeZ+a03pNe0DIAAAAAAAAAAAAAAAAAAAACvtO3RcVkXlWutuL9YFYAAAAAOJRjKLjJVi9GmB5/csH/mu1h/in8PU+QGMAAAAAAAAAAAAAAAAAAaMDG/6MmMH8C80+xAelSSVFolwQAAAAAAAHVlWI37ErUulaPk+hgeYnCUJuElSUXRrrQHAAAAAAAAAAAAAAAAABa2Oz4bM7r4zdF2ICmAAAAAAAAAg7zZ8GX41wuJP0rRgYAAAAAAAAAAAAAAAAAD0m2R8ODaXU33tsDSAAAAAAAAAlb9HyWZcnJd9PcBHAAAAAAAAAAAAAAAAAPS7e64Vn+KA0AAAAAAAAAJm+v8Ftf3ewCKAAAAAAAAAAAAAAAAAX9muqeGo9NttP06+0DcAAAAAAAAAjb7dTu2ra+VOT9P8AQCWAAAAAAAAAAAAAAAAAUNmyPt5Ltv4bui/kuAF0AAAAAAADiUlGLlJ0SVW+oDzOXfd/Ind6JPRdS0QHSAAAAAAAAAAAAAAAAAE2nVaNcGB6Lbs6OTao9LsF51z60BrAAAAAABJ3jOVHjW3r/sa9QEgAAAAAAAAAAAAAAAAAAAPu1duWriuW34ZR4MC9hbnZyEoy8l36XwfYBsAAADaSq9EuLAlZ+7xSdrGdW9Hc5dgEdtt1erfFgAAAAAAAAAAAAAAAAADVjbblX6NR8MH80tEBRs7HYivyzlN8lovaBPzduvY0m6eK10TXtAyAarO55lpJK54orolr+4GqO/Xaea1FvqbXvA+Z77kNeW3GPbV+4DJfzcm/pcm3H6Vou5AdAFLC2ed2Pjv1txa8sV8T6wOL+yZEKu1JXFy4MDBOE4ScZxcZLinoB8gAAAAAAAAAAAB242LeyJ+C3GvN9C7QLmJtePYpKS+5c+p8F2IDYAANJqj1T4oCfk7Nj3G5Wn9qXJax7gJ93Z82D8sVNc4v30A6Xg5i42Z+iLfqARwcyT0sz9MWvWBps7LlTf5Grce9/oBTxdtxseklHxT+uWr9AGoAB138ezfj4bsFJdD6V2MCPm7RdtJzs1uW1xXzL3gTgAAAAAAAAADRhYc8q74I6RWs5ckB6GxYtWLat21SK731sDsAAAAAAAAAAAAAAAASt021NO/YjrxuQXT1oCOAAAAAAABzGLlJRSq26JAelwsWONYjbXxcZvmwO8AAAAAAAAAAAAAAAAAAef3TEWPkVivx3NY9T6UBiAAAAAABo2+VmGXblddIJ8eivRUD0oAAAAAAAAAAAAAAAAAAAYt4tKeFKVNYNSXfRgefAAAAAAAAr7VuSSWPedKaW5v1MCsAAAAAAAAAAAAAAAAAAIe6bj96Ts2n+JPzSXzP3ATgAAAAAAAAFbbt1UUrOQ9FpC4/UwK6aaqtU+DAAAAAAAAAAAAAAA4lKMIuUmoxWrb4ARNx3R3q2rLpa4Sl0y/YCcAAAAAAAAAAANmFud7G8r89r6X0dgFvGzLGRGtuWvTF6NAdwAAAAAAAAAAAy5W442PVN+K59EePp5ARMvOv5MvO6QXCC4AZwAAAAAAAAAAAAAcxlKLUotprg1owN+PvORborq+7Hnwl3gUbO74VzRydt8pKn68ANcJwmqwkpLmnUDkAAAAfNy9atqtyagut0AxXt5xIV8Fbj6lRd7Am5G65V6qUvtwfyx94GMAAAAAAAAAAAAAAAAAAAOU2nVOj5gdsc3LiqRvTpyqwOxbnnrhdfpSfrQB7pnv/AGvuS9gHXPMy5/Fem1yq0v0A6W29XqwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//Z";
-  const _sfc_main$c = {
+  const _sfc_main$t = {
     name: "u-avatar",
-    mixins: [mpMixin, mixin, props$a],
+    mixins: [mpMixin, mixin, props$l],
     data() {
       return {
         // 如果配置randomBgColor参数为true，在图标或者文字的模式下，会随机从中取出一个颜色值当做背景色
@@ -3616,9 +3649,9 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$b(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
-    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$3);
+  function _sfc_render$s(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$7);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -3667,43 +3700,172 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0$2 = /* @__PURE__ */ _export_sfc(_sfc_main$c, [["render", _sfc_render$b], ["__scopeId", "data-v-34d954f9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-avatar/u-avatar.vue"]]);
-  const props$9 = defineMixin({
+  const __easycom_0$5 = /* @__PURE__ */ _export_sfc(_sfc_main$t, [["render", _sfc_render$s], ["__scopeId", "data-v-34d954f9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-avatar/u-avatar.vue"]]);
+  const codeImg = "/static/image/code.jpg";
+  const defaultImg = "/static/image/defaultPeople.png";
+  const _sfc_main$s = {
+    __name: "index",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const state = vue.reactive({
+        menuList: [
+          {
+            icon: "calendar",
+            name: "每日签到"
+          },
+          {
+            icon: "calendar",
+            name: "请假申请"
+          },
+          {
+            icon: "calendar",
+            name: "我的传唤"
+          },
+          {
+            icon: "calendar",
+            name: "我的抽查"
+          },
+          {
+            icon: "calendar",
+            name: "典型案例"
+          },
+          {
+            icon: "calendar",
+            name: "学习答题"
+          },
+          {
+            icon: "calendar",
+            name: "法律法规"
+          },
+          {
+            icon: "calendar",
+            name: "活动任务"
+          },
+          {
+            icon: "calendar",
+            name: "我的轨迹"
+          },
+          {
+            icon: "calendar",
+            name: "异常报告"
+          },
+          {
+            icon: "calendar",
+            name: "同案接触告警"
+          },
+          {
+            icon: "calendar",
+            name: "申诉管理"
+          },
+          {
+            icon: "calendar",
+            name: "任务发布"
+          }
+        ]
+      });
+      const __returned__ = { state, reactive: vue.reactive, get codeImg() {
+        return codeImg;
+      }, get defaultImg() {
+        return defaultImg;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$r(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$5);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_0$6);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col" }, [
+      vue.createElementVNode("view", { class: "absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]" }),
+      vue.createElementVNode("view", { class: "p-[16px]" }, [
+        vue.createElementVNode("view", { class: "flex items-center m-[10px]" }, [
+          vue.createVNode(_component_up_avatar, {
+            src: $setup.defaultImg,
+            size: 60
+          }, null, 8, ["src"]),
+          vue.createElementVNode("view", { class: "p-[10px] z-10" }, [
+            vue.createElementVNode("view", { class: "text-white py-[5px]" }, " 张三 "),
+            vue.createElementVNode("view", { class: "text-[#ccc]" }, " 非羁押人员 ")
+          ])
+        ]),
+        vue.createElementVNode("view", { class: "bg-[#0055ff] text-white mt-[40px] mx-[10px] p-[10px] rounded-t-[10rpx] flex justify-between z-10 relative" }, [
+          vue.createElementVNode("view", { class: "" }, " 12:00 "),
+          vue.createElementVNode("view", { class: "" }, " 11月13日 星期三 ")
+        ]),
+        vue.createElementVNode("view", { class: "bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid grid grid-cols-4 gap-3 z-10 relative" }, [
+          (vue.openBlock(true), vue.createElementBlock(
+            vue.Fragment,
+            null,
+            vue.renderList($setup.state.menuList, (item) => {
+              return vue.openBlock(), vue.createElementBlock("view", {
+                class: "flex flex-col items-center",
+                key: item.name
+              }, [
+                vue.createVNode(_component_up_icon, {
+                  name: item.icon,
+                  color: "#2979ff",
+                  size: "36"
+                }, null, 8, ["name"]),
+                vue.createElementVNode(
+                  "text",
+                  { class: "text-[13px]" },
+                  vue.toDisplayString(item.name),
+                  1
+                  /* TEXT */
+                )
+              ]);
+            }),
+            128
+            /* KEYED_FRAGMENT */
+          ))
+        ]),
+        vue.createElementVNode("view", { class: "mt-[10px] bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid text-center" }, [
+          vue.createElementVNode("image", {
+            src: $setup.codeImg,
+            mode: "",
+            class: "w-[250px] h-[250px]"
+          }, null, 8, ["src"])
+        ])
+      ])
+    ]);
+  }
+  const PagesHomeIndex = /* @__PURE__ */ _export_sfc(_sfc_main$s, [["render", _sfc_render$r], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/home/index.vue"]]);
+  const props$k = defineMixin({
     props: {
       color: {
         type: String,
-        default: () => props$e.line.color
+        default: () => props$p.line.color
       },
       // 长度，竖向时表现为高度，横向时表现为长度，可以为百分比，带px单位的值等
       length: {
         type: [String, Number],
-        default: () => props$e.line.length
+        default: () => props$p.line.length
       },
       // 线条方向，col-竖向，row-横向
       direction: {
         type: String,
-        default: () => props$e.line.direction
+        default: () => props$p.line.direction
       },
       // 是否显示细边框
       hairline: {
         type: Boolean,
-        default: () => props$e.line.hairline
+        default: () => props$p.line.hairline
       },
       // 线条与上下左右元素的间距，字符串形式，如"30px"、"20px 30px"
       margin: {
         type: [String, Number],
-        default: () => props$e.line.margin
+        default: () => props$p.line.margin
       },
       // 是否虚线，true-虚线，false-实线
       dashed: {
         type: Boolean,
-        default: () => props$e.line.dashed
+        default: () => props$p.line.dashed
       }
     }
   });
-  const _sfc_main$b = {
+  const _sfc_main$r = {
     name: "u-line",
-    mixins: [mpMixin, mixin, props$9],
+    mixins: [mpMixin, mixin, props$k],
     computed: {
       lineStyle() {
         const style = {};
@@ -3726,7 +3888,7 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$a(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$q(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -3738,123 +3900,123 @@ if (uni.restoreGlobal) {
       /* STYLE */
     );
   }
-  const __easycom_1$2 = /* @__PURE__ */ _export_sfc(_sfc_main$b, [["render", _sfc_render$a], ["__scopeId", "data-v-72791e59"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line/u-line.vue"]]);
-  const props$8 = defineMixin({
+  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$r, [["render", _sfc_render$q], ["__scopeId", "data-v-72791e59"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line/u-line.vue"]]);
+  const props$j = defineMixin({
     props: {
       // 标题
       title: {
         type: [String, Number],
-        default: () => props$e.cell.title
+        default: () => props$p.cell.title
       },
       // 标题下方的描述信息
       label: {
         type: [String, Number],
-        default: () => props$e.cell.label
+        default: () => props$p.cell.label
       },
       // 右侧的内容
       value: {
         type: [String, Number],
-        default: () => props$e.cell.value
+        default: () => props$p.cell.value
       },
       // 左侧图标名称，或者图片链接(本地文件建议使用绝对地址)
       icon: {
         type: String,
-        default: () => props$e.cell.icon
+        default: () => props$p.cell.icon
       },
       // 是否禁用cell
       disabled: {
         type: Boolean,
-        default: () => props$e.cell.disabled
+        default: () => props$p.cell.disabled
       },
       // 是否显示下边框
       border: {
         type: Boolean,
-        default: () => props$e.cell.border
+        default: () => props$p.cell.border
       },
       // 内容是否垂直居中(主要是针对右侧的value部分)
       center: {
         type: Boolean,
-        default: () => props$e.cell.center
+        default: () => props$p.cell.center
       },
       // 点击后跳转的URL地址
       url: {
         type: String,
-        default: () => props$e.cell.url
+        default: () => props$p.cell.url
       },
       // 链接跳转的方式，内部使用的是uView封装的route方法，可能会进行拦截操作
       linkType: {
         type: String,
-        default: () => props$e.cell.linkType
+        default: () => props$p.cell.linkType
       },
       // 是否开启点击反馈(表现为点击时加上灰色背景)
       clickable: {
         type: Boolean,
-        default: () => props$e.cell.clickable
+        default: () => props$p.cell.clickable
       },
       // 是否展示右侧箭头并开启点击反馈
       isLink: {
         type: Boolean,
-        default: () => props$e.cell.isLink
+        default: () => props$p.cell.isLink
       },
       // 是否显示表单状态下的必填星号(此组件可能会内嵌入input组件)
       required: {
         type: Boolean,
-        default: () => props$e.cell.required
+        default: () => props$p.cell.required
       },
       // 右侧的图标箭头
       rightIcon: {
         type: String,
-        default: () => props$e.cell.rightIcon
+        default: () => props$p.cell.rightIcon
       },
       // 右侧箭头的方向，可选值为：left，up，down
       arrowDirection: {
         type: String,
-        default: () => props$e.cell.arrowDirection
+        default: () => props$p.cell.arrowDirection
       },
       // 左侧图标样式
       iconStyle: {
         type: [Object, String],
         default: () => {
-          return props$e.cell.iconStyle;
+          return props$p.cell.iconStyle;
         }
       },
       // 右侧箭头图标的样式
       rightIconStyle: {
         type: [Object, String],
         default: () => {
-          return props$e.cell.rightIconStyle;
+          return props$p.cell.rightIconStyle;
         }
       },
       // 标题的样式
       titleStyle: {
         type: [Object, String],
         default: () => {
-          return props$e.cell.titleStyle;
+          return props$p.cell.titleStyle;
         }
       },
       // 单位元的大小，可选值为large
       size: {
         type: String,
-        default: () => props$e.cell.size
+        default: () => props$p.cell.size
       },
       // 点击cell是否阻止事件传播
       stop: {
         type: Boolean,
-        default: () => props$e.cell.stop
+        default: () => props$p.cell.stop
       },
       // 标识符，cell被点击时返回
       name: {
         type: [Number, String],
-        default: () => props$e.cell.name
+        default: () => props$p.cell.name
       }
     }
   });
-  const _sfc_main$a = {
+  const _sfc_main$q = {
     name: "u-cell",
     data() {
       return {};
     },
-    mixins: [mpMixin, mixin, props$8],
+    mixins: [mpMixin, mixin, props$j],
     computed: {
       titleTextStyle() {
         return addStyle(this.titleStyle);
@@ -3876,9 +4038,9 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$9(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
-    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$2);
+  function _sfc_render$p(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$6);
     return vue.openBlock(), vue.createElementBlock("view", {
       class: vue.normalizeClass(["u-cell", [_ctx.customClass]]),
       style: vue.normalizeStyle([$options.addStyle(_ctx.customStyle)]),
@@ -3980,30 +4142,30 @@ if (uni.restoreGlobal) {
       _ctx.border ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true)
     ], 14, ["hover-class"]);
   }
-  const __easycom_1$1 = /* @__PURE__ */ _export_sfc(_sfc_main$a, [["render", _sfc_render$9], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
-  const props$7 = defineMixin({
+  const __easycom_0$4 = /* @__PURE__ */ _export_sfc(_sfc_main$q, [["render", _sfc_render$p], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
+  const props$i = defineMixin({
     props: {
       // 分组标题
       title: {
         type: String,
-        default: () => props$e.cellGroup.title
+        default: () => props$p.cellGroup.title
       },
       // 是否显示外边框
       border: {
         type: Boolean,
-        default: () => props$e.cellGroup.border
+        default: () => props$p.cellGroup.border
       }
     }
   });
-  const _sfc_main$9 = {
+  const _sfc_main$p = {
     name: "u-cell-group",
-    mixins: [mpMixin, mixin, props$7],
+    mixins: [mpMixin, mixin, props$i],
     methods: {
       addStyle
     }
   };
-  function _sfc_render$8(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$2);
+  function _sfc_render$o(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$6);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -4034,63 +4196,63 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     );
   }
-  const __easycom_2 = /* @__PURE__ */ _export_sfc(_sfc_main$9, [["render", _sfc_render$8], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
-  const props$6 = defineMixin({
+  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$p, [["render", _sfc_render$o], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
+  const props$h = defineMixin({
     props: {
       // 是否显示组件
       show: {
         type: Boolean,
-        default: () => props$e.loadingIcon.show
+        default: () => props$p.loadingIcon.show
       },
       // 颜色
       color: {
         type: String,
-        default: () => props$e.loadingIcon.color
+        default: () => props$p.loadingIcon.color
       },
       // 提示文字颜色
       textColor: {
         type: String,
-        default: () => props$e.loadingIcon.textColor
+        default: () => props$p.loadingIcon.textColor
       },
       // 文字和图标是否垂直排列
       vertical: {
         type: Boolean,
-        default: () => props$e.loadingIcon.vertical
+        default: () => props$p.loadingIcon.vertical
       },
       // 模式选择，circle-圆形，spinner-花朵形，semicircle-半圆形
       mode: {
         type: String,
-        default: () => props$e.loadingIcon.mode
+        default: () => props$p.loadingIcon.mode
       },
       // 图标大小，单位默认px
       size: {
         type: [String, Number],
-        default: () => props$e.loadingIcon.size
+        default: () => props$p.loadingIcon.size
       },
       // 文字大小
       textSize: {
         type: [String, Number],
-        default: () => props$e.loadingIcon.textSize
+        default: () => props$p.loadingIcon.textSize
       },
       // 文字内容
       text: {
         type: [String, Number],
-        default: () => props$e.loadingIcon.text
+        default: () => props$p.loadingIcon.text
       },
       // 动画模式
       timingFunction: {
         type: String,
-        default: () => props$e.loadingIcon.timingFunction
+        default: () => props$p.loadingIcon.timingFunction
       },
       // 动画执行周期时间
       duration: {
         type: [String, Number],
-        default: () => props$e.loadingIcon.duration
+        default: () => props$p.loadingIcon.duration
       },
       // mode=circle时的暗边颜色
       inactiveColor: {
         type: String,
-        default: () => props$e.loadingIcon.inactiveColor
+        default: () => props$p.loadingIcon.inactiveColor
       }
     }
   });
@@ -4204,9 +4366,9 @@ if (uni.restoreGlobal) {
     rgbToHex,
     colorToRgba
   };
-  const _sfc_main$8 = {
+  const _sfc_main$o = {
     name: "u-loading-icon",
-    mixins: [mpMixin, mixin, props$6],
+    mixins: [mpMixin, mixin, props$h],
     data() {
       return {
         // Array.form可以通过一个伪数组对象创建指定长度的数组
@@ -4266,7 +4428,7 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$7(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$n(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -4329,161 +4491,161 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_0$1 = /* @__PURE__ */ _export_sfc(_sfc_main$8, [["render", _sfc_render$7], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
-  const props$5 = defineMixin({
+  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$o, [["render", _sfc_render$n], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
+  const props$g = defineMixin({
     props: {
       // 是否细边框
       hairline: {
         type: Boolean,
-        default: () => props$e.button.hairline
+        default: () => props$p.button.hairline
       },
       // 按钮的预置样式，info，primary，error，warning，success
       type: {
         type: String,
-        default: () => props$e.button.type
+        default: () => props$p.button.type
       },
       // 按钮尺寸，large，normal，small，mini
       size: {
         type: String,
-        default: () => props$e.button.size
+        default: () => props$p.button.size
       },
       // 按钮形状，circle（两边为半圆），square（带圆角）
       shape: {
         type: String,
-        default: () => props$e.button.shape
+        default: () => props$p.button.shape
       },
       // 按钮是否镂空
       plain: {
         type: Boolean,
-        default: () => props$e.button.plain
+        default: () => props$p.button.plain
       },
       // 是否禁止状态
       disabled: {
         type: Boolean,
-        default: () => props$e.button.disabled
+        default: () => props$p.button.disabled
       },
       // 是否加载中
       loading: {
         type: Boolean,
-        default: () => props$e.button.loading
+        default: () => props$p.button.loading
       },
       // 加载中提示文字
       loadingText: {
         type: [String, Number],
-        default: () => props$e.button.loadingText
+        default: () => props$p.button.loadingText
       },
       // 加载状态图标类型
       loadingMode: {
         type: String,
-        default: () => props$e.button.loadingMode
+        default: () => props$p.button.loadingMode
       },
       // 加载图标大小
       loadingSize: {
         type: [String, Number],
-        default: () => props$e.button.loadingSize
+        default: () => props$p.button.loadingSize
       },
       // 开放能力，具体请看uniapp稳定关于button组件部分说明
       // https://uniapp.dcloud.io/component/button
       openType: {
         type: String,
-        default: () => props$e.button.openType
+        default: () => props$p.button.openType
       },
       // 用于 <form> 组件，点击分别会触发 <form> 组件的 submit/reset 事件
       // 取值为submit（提交表单），reset（重置表单）
       formType: {
         type: String,
-        default: () => props$e.button.formType
+        default: () => props$p.button.formType
       },
       // 打开 APP 时，向 APP 传递的参数，open-type=launchApp时有效
       // 只微信小程序、QQ小程序有效
       appParameter: {
         type: String,
-        default: () => props$e.button.appParameter
+        default: () => props$p.button.appParameter
       },
       // 指定是否阻止本节点的祖先节点出现点击态，微信小程序有效
       hoverStopPropagation: {
         type: Boolean,
-        default: () => props$e.button.hoverStopPropagation
+        default: () => props$p.button.hoverStopPropagation
       },
       // 指定返回用户信息的语言，zh_CN 简体中文，zh_TW 繁体中文，en 英文。只微信小程序有效
       lang: {
         type: String,
-        default: () => props$e.button.lang
+        default: () => props$p.button.lang
       },
       // 会话来源，open-type="contact"时有效。只微信小程序有效
       sessionFrom: {
         type: String,
-        default: () => props$e.button.sessionFrom
+        default: () => props$p.button.sessionFrom
       },
       // 会话内消息卡片标题，open-type="contact"时有效
       // 默认当前标题，只微信小程序有效
       sendMessageTitle: {
         type: String,
-        default: () => props$e.button.sendMessageTitle
+        default: () => props$p.button.sendMessageTitle
       },
       // 会话内消息卡片点击跳转小程序路径，open-type="contact"时有效
       // 默认当前分享路径，只微信小程序有效
       sendMessagePath: {
         type: String,
-        default: () => props$e.button.sendMessagePath
+        default: () => props$p.button.sendMessagePath
       },
       // 会话内消息卡片图片，open-type="contact"时有效
       // 默认当前页面截图，只微信小程序有效
       sendMessageImg: {
         type: String,
-        default: () => props$e.button.sendMessageImg
+        default: () => props$p.button.sendMessageImg
       },
       // 是否显示会话内消息卡片，设置此参数为 true，用户进入客服会话会在右下角显示"可能要发送的小程序"提示，
       // 用户点击后可以快速发送小程序消息，open-type="contact"时有效
       showMessageCard: {
         type: Boolean,
-        default: () => props$e.button.showMessageCard
+        default: () => props$p.button.showMessageCard
       },
       // 额外传参参数，用于小程序的data-xxx属性，通过target.dataset.name获取
       dataName: {
         type: String,
-        default: () => props$e.button.dataName
+        default: () => props$p.button.dataName
       },
       // 节流，一定时间内只能触发一次
       throttleTime: {
         type: [String, Number],
-        default: () => props$e.button.throttleTime
+        default: () => props$p.button.throttleTime
       },
       // 按住后多久出现点击态，单位毫秒
       hoverStartTime: {
         type: [String, Number],
-        default: () => props$e.button.hoverStartTime
+        default: () => props$p.button.hoverStartTime
       },
       // 手指松开后点击态保留时间，单位毫秒
       hoverStayTime: {
         type: [String, Number],
-        default: () => props$e.button.hoverStayTime
+        default: () => props$p.button.hoverStayTime
       },
       // 按钮文字，之所以通过props传入，是因为slot传入的话
       // nvue中无法控制文字的样式
       text: {
         type: [String, Number],
-        default: () => props$e.button.text
+        default: () => props$p.button.text
       },
       // 按钮图标
       icon: {
         type: String,
-        default: () => props$e.button.icon
+        default: () => props$p.button.icon
       },
       // 按钮图标
       iconColor: {
         type: String,
-        default: () => props$e.button.icon
+        default: () => props$p.button.icon
       },
       // 按钮颜色，支持传入linear-gradient渐变色
       color: {
         type: String,
-        default: () => props$e.button.color
+        default: () => props$p.button.color
       },
       // 停止冒泡
       stop: {
         type: Boolean,
-        default: () => props$e.button.stop
+        default: () => props$p.button.stop
       }
     }
   });
@@ -4505,9 +4667,9 @@ if (uni.restoreGlobal) {
       }, wait);
     }
   }
-  const _sfc_main$7 = {
+  const _sfc_main$n = {
     name: "u-button",
-    mixins: [mpMixin, mixin, props$5],
+    mixins: [mpMixin, mixin, props$g],
     data() {
       return {};
     },
@@ -4635,9 +4797,9 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$6(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_0$1);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
+  function _sfc_render$m(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$4);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
     return vue.openBlock(), vue.createElementBlock("button", {
       "hover-start-time": Number(_ctx.hoverStartTime),
       "hover-stay-time": Number(_ctx.hoverStayTime),
@@ -4714,31 +4876,958 @@ if (uni.restoreGlobal) {
       ))
     ], 46, ["hover-start-time", "hover-stay-time", "form-type", "open-type", "app-parameter", "hover-stop-propagation", "send-message-title", "send-message-path", "lang", "data-name", "session-from", "send-message-img", "show-message-card", "hover-class"]);
   }
-  const __easycom_4 = /* @__PURE__ */ _export_sfc(_sfc_main$7, [["render", _sfc_render$6], ["__scopeId", "data-v-5ce41ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-button/u-button.vue"]]);
-  const _sfc_main$6 = {
+  const __easycom_3$2 = /* @__PURE__ */ _export_sfc(_sfc_main$n, [["render", _sfc_render$m], ["__scopeId", "data-v-5ce41ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-button/u-button.vue"]]);
+  const props$f = defineMixin({
+    props: {
+      // 背景颜色（默认transparent）
+      bgColor: {
+        type: String,
+        default: () => props$p.gap.bgColor
+      },
+      // 分割槽高度，单位px（默认30）
+      height: {
+        type: [String, Number],
+        default: () => props$p.gap.height
+      },
+      // 与上一个组件的距离
+      marginTop: {
+        type: [String, Number],
+        default: () => props$p.gap.marginTop
+      },
+      // 与下一个组件的距离
+      marginBottom: {
+        type: [String, Number],
+        default: () => props$p.gap.marginBottom
+      }
+    }
+  });
+  const _sfc_main$m = {
+    name: "u-gap",
+    mixins: [mpMixin, mixin, props$f],
+    computed: {
+      gapStyle() {
+        const style = {
+          backgroundColor: this.bgColor,
+          height: addUnit$1(this.height),
+          marginTop: addUnit$1(this.marginTop),
+          marginBottom: addUnit$1(this.marginBottom)
+        };
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    }
+  };
+  function _sfc_render$l(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: "u-gap",
+        style: vue.normalizeStyle([$options.gapStyle])
+      },
+      null,
+      4
+      /* STYLE */
+    );
+  }
+  const __easycom_3$1 = /* @__PURE__ */ _export_sfc(_sfc_main$m, [["render", _sfc_render$l], ["__scopeId", "data-v-6fe44ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-gap/u-gap.vue"]]);
+  const props$e = defineMixin({
+    props: {
+      // 是否展示组件
+      show: {
+        type: Boolean,
+        default: () => props$p.transition.show
+      },
+      // 使用的动画模式
+      mode: {
+        type: String,
+        default: () => props$p.transition.mode
+      },
+      // 动画的执行时间，单位ms
+      duration: {
+        type: [String, Number],
+        default: () => props$p.transition.duration
+      },
+      // 使用的动画过渡函数
+      timingFunction: {
+        type: String,
+        default: () => props$p.transition.timingFunction
+      }
+    }
+  });
+  const getClassNames = (name2) => ({
+    enter: `u-${name2}-enter u-${name2}-enter-active`,
+    "enter-to": `u-${name2}-enter-to u-${name2}-enter-active`,
+    leave: `u-${name2}-leave u-${name2}-leave-active`,
+    "leave-to": `u-${name2}-leave-to u-${name2}-leave-active`
+  });
+  const transitionMixin = {
+    methods: {
+      // 组件被点击发出事件
+      clickHandler() {
+        this.$emit("click");
+      },
+      // vue版本的组件进场处理
+      async vueEnter() {
+        const classNames = getClassNames(this.mode);
+        this.status = "enter";
+        this.$emit("beforeEnter");
+        this.inited = true;
+        this.display = true;
+        this.classes = classNames.enter;
+        await vue.nextTick();
+        {
+          await sleep(20);
+          this.$emit("enter");
+          this.transitionEnded = false;
+          this.$emit("afterEnter");
+          this.classes = classNames["enter-to"];
+        }
+      },
+      // 动画离场处理
+      async vueLeave() {
+        if (!this.display)
+          return;
+        const classNames = getClassNames(this.mode);
+        this.status = "leave";
+        this.$emit("beforeLeave");
+        this.classes = classNames.leave;
+        await vue.nextTick();
+        {
+          this.transitionEnded = false;
+          this.$emit("leave");
+          setTimeout(this.onTransitionEnd, this.duration);
+          this.classes = classNames["leave-to"];
+        }
+      },
+      // 完成过渡后触发
+      onTransitionEnd() {
+        if (this.transitionEnded)
+          return;
+        this.transitionEnded = true;
+        this.$emit(this.status === "leave" ? "afterLeave" : "afterEnter");
+        if (!this.show && this.display) {
+          this.display = false;
+          this.inited = false;
+        }
+      }
+    }
+  };
+  const _sfc_main$l = {
+    name: "u-transition",
+    data() {
+      return {
+        inited: false,
+        // 是否显示/隐藏组件
+        viewStyle: {},
+        // 组件内部的样式
+        status: "",
+        // 记录组件动画的状态
+        transitionEnded: false,
+        // 组件是否结束的标记
+        display: false,
+        // 组件是否展示
+        classes: ""
+        // 应用的类名
+      };
+    },
+    emits: ["click", "beforeEnter", "enter", "afterEnter", "beforeLeave", "leave", "afterLeave"],
+    computed: {
+      mergeStyle() {
+        const { viewStyle, customStyle } = this;
+        return {
+          transitionDuration: `${this.duration}ms`,
+          // display: `${this.display ? '' : 'none'}`,
+          transitionTimingFunction: this.timingFunction,
+          // 避免自定义样式影响到动画属性，所以写在viewStyle前面
+          ...addStyle(customStyle),
+          ...viewStyle
+        };
+      }
+    },
+    // 将mixin挂在到组件中，实际上为一个vue格式对象。
+    mixins: [mpMixin, mixin, transitionMixin, props$e],
+    watch: {
+      show: {
+        handler(newVal) {
+          newVal ? this.vueEnter() : this.vueLeave();
+        },
+        // 表示同时监听初始化时的props的show的意思
+        immediate: true
+      }
+    }
+  };
+  function _sfc_render$k(_ctx, _cache, $props, $setup, $data, $options) {
+    return $data.inited ? (vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        key: 0,
+        class: vue.normalizeClass(["u-transition", $data.classes]),
+        ref: "u-transition",
+        onClick: _cache[0] || (_cache[0] = (...args) => _ctx.clickHandler && _ctx.clickHandler(...args)),
+        style: vue.normalizeStyle([$options.mergeStyle]),
+        onTouchmove: _cache[1] || (_cache[1] = (...args) => _ctx.noop && _ctx.noop(...args))
+      },
+      [
+        vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
+      ],
+      38
+      /* CLASS, STYLE, NEED_HYDRATION */
+    )) : vue.createCommentVNode("v-if", true);
+  }
+  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$l, [["render", _sfc_render$k], ["__scopeId", "data-v-5cec8177"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-transition/u-transition.vue"]]);
+  const props$d = defineMixin({
+    props: {
+      // 是否显示遮罩
+      show: {
+        type: Boolean,
+        default: () => props$p.overlay.show
+      },
+      // 层级z-index
+      zIndex: {
+        type: [String, Number],
+        default: () => props$p.overlay.zIndex
+      },
+      // 遮罩的过渡时间，单位为ms
+      duration: {
+        type: [String, Number],
+        default: () => props$p.overlay.duration
+      },
+      // 不透明度值，当做rgba的第四个参数
+      opacity: {
+        type: [String, Number],
+        default: () => props$p.overlay.opacity
+      }
+    }
+  });
+  const _sfc_main$k = {
+    name: "u-overlay",
+    mixins: [mpMixin, mixin, props$d],
+    computed: {
+      overlayStyle() {
+        const style = {
+          position: "fixed",
+          top: 0,
+          left: 0,
+          right: 0,
+          zIndex: this.zIndex,
+          bottom: 0,
+          "background-color": `rgba(0, 0, 0, ${this.opacity})`
+        };
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    },
+    emits: ["click"],
+    methods: {
+      clickHandler() {
+        this.$emit("click");
+      }
+    }
+  };
+  function _sfc_render$j(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_transition = resolveEasycom(vue.resolveDynamicComponent("u-transition"), __easycom_4$1);
+    return vue.openBlock(), vue.createBlock(_component_u_transition, {
+      show: _ctx.show,
+      "custom-class": "u-overlay",
+      duration: _ctx.duration,
+      "custom-style": $options.overlayStyle,
+      onClick: $options.clickHandler
+    }, {
+      default: vue.withCtx(() => [
+        vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
+      ]),
+      _: 3
+      /* FORWARDED */
+    }, 8, ["show", "duration", "custom-style", "onClick"]);
+  }
+  const __easycom_0$3 = /* @__PURE__ */ _export_sfc(_sfc_main$k, [["render", _sfc_render$j], ["__scopeId", "data-v-9112bed9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-overlay/u-overlay.vue"]]);
+  const props$c = defineMixin({
+    props: {
+      bgColor: {
+        type: String,
+        default: () => props$p.statusBar.bgColor
+      }
+    }
+  });
+  const _sfc_main$j = {
+    name: "u-status-bar",
+    mixins: [mpMixin, mixin, props$c],
+    data() {
+      return {};
+    },
+    computed: {
+      style() {
+        const style = {};
+        style.height = addUnit$1(sys().statusBarHeight, "px");
+        style.backgroundColor = this.bgColor;
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    }
+  };
+  function _sfc_render$i(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        style: vue.normalizeStyle([$options.style]),
+        class: "u-status-bar"
+      },
+      [
+        vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
+      ],
+      4
+      /* STYLE */
+    );
+  }
+  const __easycom_1$3 = /* @__PURE__ */ _export_sfc(_sfc_main$j, [["render", _sfc_render$i], ["__scopeId", "data-v-eb8e0cdd"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-status-bar/u-status-bar.vue"]]);
+  const props$b = defineMixin({
+    props: {}
+  });
+  const _sfc_main$i = {
+    name: "u-safe-bottom",
+    mixins: [mpMixin, mixin, props$b],
+    data() {
+      return {
+        safeAreaBottomHeight: 0,
+        isNvue: false
+      };
+    },
+    computed: {
+      style() {
+        const style = {};
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    },
+    mounted() {
+    }
+  };
+  function _sfc_render$h(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-safe-bottom", [!$data.isNvue && "u-safe-area-inset-bottom"]]),
+        style: vue.normalizeStyle([$options.style])
+      },
+      null,
+      6
+      /* CLASS, STYLE */
+    );
+  }
+  const __easycom_3 = /* @__PURE__ */ _export_sfc(_sfc_main$i, [["render", _sfc_render$h], ["__scopeId", "data-v-f3d22cfe"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-safe-bottom/u-safe-bottom.vue"]]);
+  const props$a = defineMixin({
+    props: {
+      // 是否展示弹窗
+      show: {
+        type: Boolean,
+        default: () => props$p.popup.show
+      },
+      // 是否显示遮罩
+      overlay: {
+        type: Boolean,
+        default: () => props$p.popup.overlay
+      },
+      // 弹出的方向，可选值为 top bottom right left center
+      mode: {
+        type: String,
+        default: () => props$p.popup.mode
+      },
+      // 动画时长，单位ms
+      duration: {
+        type: [String, Number],
+        default: () => props$p.popup.duration
+      },
+      // 是否显示关闭图标
+      closeable: {
+        type: Boolean,
+        default: () => props$p.popup.closeable
+      },
+      // 自定义遮罩的样式
+      overlayStyle: {
+        type: [Object, String],
+        default: () => props$p.popup.overlayStyle
+      },
+      // 点击遮罩是否关闭弹窗
+      closeOnClickOverlay: {
+        type: Boolean,
+        default: () => props$p.popup.closeOnClickOverlay
+      },
+      // 层级
+      zIndex: {
+        type: [String, Number],
+        default: () => props$p.popup.zIndex
+      },
+      // 是否为iPhoneX留出底部安全距离
+      safeAreaInsetBottom: {
+        type: Boolean,
+        default: () => props$p.popup.safeAreaInsetBottom
+      },
+      // 是否留出顶部安全距离（状态栏高度）
+      safeAreaInsetTop: {
+        type: Boolean,
+        default: () => props$p.popup.safeAreaInsetTop
+      },
+      // 自定义关闭图标位置，top-left为左上角，top-right为右上角，bottom-left为左下角，bottom-right为右下角
+      closeIconPos: {
+        type: String,
+        default: () => props$p.popup.closeIconPos
+      },
+      // 是否显示圆角
+      round: {
+        type: [Boolean, String, Number],
+        default: () => props$p.popup.round
+      },
+      // mode=center，也即中部弹出时，是否使用缩放模式
+      zoom: {
+        type: Boolean,
+        default: () => props$p.popup.zoom
+      },
+      // 弹窗背景色，设置为transparent可去除白色背景
+      bgColor: {
+        type: String,
+        default: () => props$p.popup.bgColor
+      },
+      // 遮罩的透明度，0-1之间
+      overlayOpacity: {
+        type: [Number, String],
+        default: () => props$p.popup.overlayOpacity
+      }
+    }
+  });
+  const _sfc_main$h = {
+    name: "u-popup",
+    mixins: [mpMixin, mixin, props$a],
+    data() {
+      return {
+        overlayDuration: this.duration + 50
+      };
+    },
+    watch: {
+      show(newValue, oldValue) {
+      }
+    },
+    computed: {
+      transitionStyle() {
+        const style = {
+          zIndex: this.zIndex,
+          position: "fixed",
+          display: "flex"
+        };
+        style[this.mode] = 0;
+        if (this.mode === "left") {
+          return deepMerge$2(style, {
+            bottom: 0,
+            top: 0
+          });
+        } else if (this.mode === "right") {
+          return deepMerge$2(style, {
+            bottom: 0,
+            top: 0
+          });
+        } else if (this.mode === "top") {
+          return deepMerge$2(style, {
+            left: 0,
+            right: 0
+          });
+        } else if (this.mode === "bottom") {
+          return deepMerge$2(style, {
+            left: 0,
+            right: 0
+          });
+        } else if (this.mode === "center") {
+          return deepMerge$2(style, {
+            alignItems: "center",
+            "justify-content": "center",
+            top: 0,
+            left: 0,
+            right: 0,
+            bottom: 0
+          });
+        }
+      },
+      contentStyle() {
+        const style = {};
+        sys();
+        if (this.mode !== "center") {
+          style.flex = 1;
+        }
+        if (this.bgColor) {
+          style.backgroundColor = this.bgColor;
+        }
+        if (this.round) {
+          const value2 = addUnit$1(this.round);
+          if (this.mode === "top") {
+            style.borderBottomLeftRadius = value2;
+            style.borderBottomRightRadius = value2;
+          } else if (this.mode === "bottom") {
+            style.borderTopLeftRadius = value2;
+            style.borderTopRightRadius = value2;
+          } else if (this.mode === "center") {
+            style.borderRadius = value2;
+          }
+        }
+        return deepMerge$2(style, addStyle(this.customStyle));
+      },
+      position() {
+        if (this.mode === "center") {
+          return this.zoom ? "fade-zoom" : "fade";
+        }
+        if (this.mode === "left") {
+          return "slide-left";
+        }
+        if (this.mode === "right") {
+          return "slide-right";
+        }
+        if (this.mode === "bottom") {
+          return "slide-up";
+        }
+        if (this.mode === "top") {
+          return "slide-down";
+        }
+      }
+    },
+    emits: ["open", "close", "click", "update:show"],
+    methods: {
+      // 点击遮罩
+      overlayClick() {
+        if (this.closeOnClickOverlay) {
+          this.$emit("update:show", false);
+          this.$emit("close");
+        }
+      },
+      close(e) {
+        this.$emit("update:show", false);
+        this.$emit("close");
+      },
+      afterEnter() {
+        this.$emit("open");
+      },
+      clickHandler() {
+        if (this.mode === "center") {
+          this.overlayClick();
+        }
+        this.$emit("click");
+      }
+    }
+  };
+  function _sfc_render$g(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_overlay = resolveEasycom(vue.resolveDynamicComponent("u-overlay"), __easycom_0$3);
+    const _component_u_status_bar = resolveEasycom(vue.resolveDynamicComponent("u-status-bar"), __easycom_1$3);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_u_safe_bottom = resolveEasycom(vue.resolveDynamicComponent("u-safe-bottom"), __easycom_3);
+    const _component_u_transition = resolveEasycom(vue.resolveDynamicComponent("u-transition"), __easycom_4$1);
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-popup", [_ctx.customClass]])
+      },
+      [
+        _ctx.overlay ? (vue.openBlock(), vue.createBlock(_component_u_overlay, {
+          key: 0,
+          show: _ctx.show,
+          onClick: $options.overlayClick,
+          zIndex: _ctx.zIndex,
+          duration: $data.overlayDuration,
+          customStyle: _ctx.overlayStyle,
+          opacity: _ctx.overlayOpacity
+        }, null, 8, ["show", "onClick", "zIndex", "duration", "customStyle", "opacity"])) : vue.createCommentVNode("v-if", true),
+        vue.createVNode(_component_u_transition, {
+          show: _ctx.show,
+          customStyle: $options.transitionStyle,
+          mode: $options.position,
+          duration: _ctx.duration,
+          onAfterEnter: $options.afterEnter,
+          onClick: $options.clickHandler
+        }, {
+          default: vue.withCtx(() => [
+            vue.createElementVNode(
+              "view",
+              {
+                class: "u-popup__content",
+                style: vue.normalizeStyle([$options.contentStyle]),
+                onClick: _cache[1] || (_cache[1] = vue.withModifiers((...args) => _ctx.noop && _ctx.noop(...args), ["stop"]))
+              },
+              [
+                _ctx.safeAreaInsetTop ? (vue.openBlock(), vue.createBlock(_component_u_status_bar, { key: 0 })) : vue.createCommentVNode("v-if", true),
+                vue.renderSlot(_ctx.$slots, "default", {}, void 0, true),
+                _ctx.closeable ? (vue.openBlock(), vue.createElementBlock(
+                  "view",
+                  {
+                    key: 1,
+                    onClick: _cache[0] || (_cache[0] = vue.withModifiers((...args) => $options.close && $options.close(...args), ["stop"])),
+                    class: vue.normalizeClass(["u-popup__content__close", ["u-popup__content__close--" + _ctx.closeIconPos]]),
+                    "hover-class": "u-popup__content__close--hover",
+                    "hover-stay-time": "150"
+                  },
+                  [
+                    vue.createVNode(_component_u_icon, {
+                      name: "close",
+                      color: "#909399",
+                      size: "18",
+                      bold: ""
+                    })
+                  ],
+                  2
+                  /* CLASS */
+                )) : vue.createCommentVNode("v-if", true),
+                _ctx.safeAreaInsetBottom ? (vue.openBlock(), vue.createBlock(_component_u_safe_bottom, { key: 2 })) : vue.createCommentVNode("v-if", true)
+              ],
+              4
+              /* STYLE */
+            )
+          ]),
+          _: 3
+          /* FORWARDED */
+        }, 8, ["show", "customStyle", "mode", "duration", "onAfterEnter", "onClick"])
+      ],
+      2
+      /* CLASS */
+    );
+  }
+  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$h, [["render", _sfc_render$g], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
+  const props$9 = defineMixin({
+    props: {
+      // 操作菜单是否展示 （默认false）
+      show: {
+        type: Boolean,
+        default: () => props$p.actionSheet.show
+      },
+      // 标题
+      title: {
+        type: String,
+        default: () => props$p.actionSheet.title
+      },
+      // 选项上方的描述信息
+      description: {
+        type: String,
+        default: () => props$p.actionSheet.description
+      },
+      // 数据
+      actions: {
+        type: Array,
+        default: () => props$p.actionSheet.actions
+      },
+      // 取消按钮的文字，不为空时显示按钮
+      cancelText: {
+        type: String,
+        default: () => props$p.actionSheet.cancelText
+      },
+      // 点击某个菜单项时是否关闭弹窗
+      closeOnClickAction: {
+        type: Boolean,
+        default: () => props$p.actionSheet.closeOnClickAction
+      },
+      // 处理底部安全区（默认true）
+      safeAreaInsetBottom: {
+        type: Boolean,
+        default: () => props$p.actionSheet.safeAreaInsetBottom
+      },
+      // 小程序的打开方式
+      openType: {
+        type: String,
+        default: () => props$p.actionSheet.openType
+      },
+      // 点击遮罩是否允许关闭 (默认true)
+      closeOnClickOverlay: {
+        type: Boolean,
+        default: () => props$p.actionSheet.closeOnClickOverlay
+      },
+      // 圆角值
+      round: {
+        type: [Boolean, String, Number],
+        default: () => props$p.actionSheet.round
+      },
+      // 选项区域最大高度
+      wrapMaxHeight: {
+        type: [String],
+        default: () => props$p.actionSheet.wrapMaxHeight
+      }
+    }
+  });
+  const _sfc_main$g = {
+    name: "u-action-sheet",
+    // 一些props参数和methods方法，通过mixin混入，因为其他文件也会用到
+    mixins: [openType, buttonMixin, mixin, props$9],
+    data() {
+      return {};
+    },
+    computed: {
+      // 操作项目的样式
+      itemStyle() {
+        return (index2) => {
+          let style = {};
+          if (this.actions[index2].color)
+            style.color = this.actions[index2].color;
+          if (this.actions[index2].fontSize)
+            style.fontSize = addUnit$1(this.actions[index2].fontSize);
+          if (this.actions[index2].disabled)
+            style.color = "#c0c4cc";
+          return style;
+        };
+      }
+    },
+    emits: ["close", "select", "update:show"],
+    methods: {
+      closeHandler() {
+        if (this.closeOnClickOverlay) {
+          this.$emit("update:show", false);
+          this.$emit("close");
+        }
+      },
+      // 点击取消按钮
+      cancel() {
+        this.$emit("update:show", false);
+        this.$emit("close");
+      },
+      selectHandler(index2) {
+        const item = this.actions[index2];
+        if (item && !item.disabled && !item.loading) {
+          this.$emit("select", item);
+          if (this.closeOnClickAction) {
+            this.$emit("update:show", false);
+            this.$emit("close");
+          }
+        }
+      }
+    }
+  };
+  function _sfc_render$f(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$6);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$4);
+    const _component_u_gap = resolveEasycom(vue.resolveDynamicComponent("u-gap"), __easycom_3$1);
+    const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$1);
+    return vue.openBlock(), vue.createBlock(_component_u_popup, {
+      show: _ctx.show,
+      mode: "bottom",
+      onClose: $options.closeHandler,
+      safeAreaInsetBottom: _ctx.safeAreaInsetBottom,
+      round: _ctx.round
+    }, {
+      default: vue.withCtx(() => [
+        vue.createElementVNode("view", { class: "u-action-sheet" }, [
+          _ctx.title ? (vue.openBlock(), vue.createElementBlock("view", {
+            key: 0,
+            class: "u-action-sheet__header"
+          }, [
+            vue.createElementVNode(
+              "text",
+              { class: "u-action-sheet__header__title u-line-1" },
+              vue.toDisplayString(_ctx.title),
+              1
+              /* TEXT */
+            ),
+            vue.createElementVNode("view", {
+              class: "u-action-sheet__header__icon-wrap",
+              onClick: _cache[0] || (_cache[0] = vue.withModifiers((...args) => $options.cancel && $options.cancel(...args), ["stop"]))
+            }, [
+              vue.createVNode(_component_u_icon, {
+                name: "close",
+                size: "17",
+                color: "#c8c9cc",
+                bold: ""
+              })
+            ])
+          ])) : vue.createCommentVNode("v-if", true),
+          _ctx.description ? (vue.openBlock(), vue.createElementBlock(
+            "text",
+            {
+              key: 1,
+              class: "u-action-sheet__description",
+              style: vue.normalizeStyle([{
+                marginTop: `${_ctx.title && _ctx.description ? 0 : "18px"}`
+              }])
+            },
+            vue.toDisplayString(_ctx.description),
+            5
+            /* TEXT, STYLE */
+          )) : vue.createCommentVNode("v-if", true),
+          vue.renderSlot(_ctx.$slots, "default", {}, () => [
+            _ctx.description ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true),
+            vue.createElementVNode(
+              "scroll-view",
+              {
+                "scroll-y": "",
+                class: "u-action-sheet__item-wrap",
+                style: vue.normalizeStyle({ maxHeight: _ctx.wrapMaxHeight })
+              },
+              [
+                (vue.openBlock(true), vue.createElementBlock(
+                  vue.Fragment,
+                  null,
+                  vue.renderList(_ctx.actions, (item, index2) => {
+                    return vue.openBlock(), vue.createElementBlock("view", { key: index2 }, [
+                      vue.createElementVNode("view", {
+                        class: "u-action-sheet__item-wrap__item",
+                        onClick: vue.withModifiers(($event) => $options.selectHandler(index2), ["stop"]),
+                        "hover-class": !item.disabled && !item.loading ? "u-action-sheet--hover" : "",
+                        "hover-stay-time": 150
+                      }, [
+                        !item.loading ? (vue.openBlock(), vue.createElementBlock(
+                          vue.Fragment,
+                          { key: 0 },
+                          [
+                            vue.createElementVNode(
+                              "text",
+                              {
+                                class: "u-action-sheet__item-wrap__item__name",
+                                style: vue.normalizeStyle([$options.itemStyle(index2)])
+                              },
+                              vue.toDisplayString(item.name),
+                              5
+                              /* TEXT, STYLE */
+                            ),
+                            item.subname ? (vue.openBlock(), vue.createElementBlock(
+                              "text",
+                              {
+                                key: 0,
+                                class: "u-action-sheet__item-wrap__item__subname"
+                              },
+                              vue.toDisplayString(item.subname),
+                              1
+                              /* TEXT */
+                            )) : vue.createCommentVNode("v-if", true)
+                          ],
+                          64
+                          /* STABLE_FRAGMENT */
+                        )) : (vue.openBlock(), vue.createBlock(_component_u_loading_icon, {
+                          key: 1,
+                          "custom-class": "van-action-sheet__loading",
+                          size: "18",
+                          mode: "circle"
+                        }))
+                      ], 8, ["onClick", "hover-class"]),
+                      index2 !== _ctx.actions.length - 1 ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true)
+                    ]);
+                  }),
+                  128
+                  /* KEYED_FRAGMENT */
+                ))
+              ],
+              4
+              /* STYLE */
+            )
+          ], true),
+          _ctx.cancelText ? (vue.openBlock(), vue.createBlock(_component_u_gap, {
+            key: 2,
+            bgColor: "#eaeaec",
+            height: "6"
+          })) : vue.createCommentVNode("v-if", true),
+          _ctx.cancelText ? (vue.openBlock(), vue.createElementBlock("view", {
+            key: 3,
+            class: "u-action-sheet__item-wrap__item u-action-sheet__cancel",
+            "hover-class": "u-action-sheet--hover",
+            onClick: _cache[2] || (_cache[2] = (...args) => $options.cancel && $options.cancel(...args))
+          }, [
+            vue.createElementVNode(
+              "text",
+              {
+                onTouchmove: _cache[1] || (_cache[1] = vue.withModifiers(() => {
+                }, ["stop", "prevent"])),
+                "hover-stay-time": 150,
+                class: "u-action-sheet__cancel-text"
+              },
+              vue.toDisplayString(_ctx.cancelText),
+              33
+              /* TEXT, NEED_HYDRATION */
+            )
+          ])) : vue.createCommentVNode("v-if", true)
+        ])
+      ]),
+      _: 3
+      /* FORWARDED */
+    }, 8, ["show", "onClose", "safeAreaInsetBottom", "round"]);
+  }
+  const __easycom_1$2 = /* @__PURE__ */ _export_sfc(_sfc_main$g, [["render", _sfc_render$f], ["__scopeId", "data-v-69669810"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-action-sheet/u-action-sheet.vue"]]);
+  const _sfc_main$f = {
+    __name: "uploadImg",
+    props: {
+      url: {
+        type: String,
+        default: defaultImg
+      },
+      size: {
+        type: String,
+        default: "60"
+      },
+      shape: {
+        type: String,
+        default: "circle"
+      }
+    },
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const props2 = __props;
+      const state = vue.reactive({
+        show: false,
+        actList: [{
+          name: "从相册选择"
+        }, {
+          name: "拍照"
+        }]
+      });
+      const __returned__ = { props: props2, state, reactive: vue.reactive, get defaultImg() {
+        return defaultImg;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$e(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$5);
+    const _component_up_action_sheet = resolveEasycom(vue.resolveDynamicComponent("up-action-sheet"), __easycom_1$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      vue.createVNode(_component_up_avatar, {
+        src: $props.url,
+        size: $props.size,
+        shape: $props.shape,
+        onClick: _cache[0] || (_cache[0] = ($event) => $setup.state.show = true)
+      }, null, 8, ["src", "size", "shape"]),
+      vue.createVNode(_component_up_action_sheet, {
+        actions: $setup.state.actList,
+        title: "上传头像",
+        show: $setup.state.show,
+        cancelText: "取消",
+        onClose: _cache[1] || (_cache[1] = ($event) => $setup.state.show = false)
+      }, null, 8, ["actions", "show"])
+    ]);
+  }
+  const uploadImg = /* @__PURE__ */ _export_sfc(_sfc_main$f, [["render", _sfc_render$e], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/uploadImg.vue"]]);
+  const _sfc_main$e = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
       const info = vue.ref({
         url: "@/static/icon/people.png"
       });
-      const __returned__ = { info, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
+      const state = vue.reactive({});
+      const changePhone = () => {
+        uni.navigateTo({
+          url: "/pages/user/changePhone"
+        });
+      };
+      const logout = () => {
+        uni.showModal({
+          content: "是否退出登录",
+          success(res) {
+            if (res.confirm) {
+              uni.reLaunch({
+                url: "/pages/login/index"
+              });
+            }
+          }
+        });
+      };
+      const __returned__ = { info, state, changePhone, logout, reactive: vue.reactive, ref: vue.ref, computed: vue.computed, get uploadImg() {
+        return uploadImg;
+      } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
   };
-  function _sfc_render$5(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$2);
-    const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$1);
-    const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2);
-    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_4);
+  function _sfc_render$d(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_0$4);
+    const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_1$5);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_3$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col items-center" }, [
-      vue.createElementVNode("view", { class: "absolute h-[300px] w-full bg-[#00aaff] rounded-b-[24px]" }),
-      vue.createVNode(_component_up_avatar, {
-        src: $setup.info.url,
-        size: "60",
-        class: "mt-[40px] mb-[20px]"
-      }, null, 8, ["src"]),
+      vue.createElementVNode("view", { class: "absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]" }),
+      vue.createVNode($setup["uploadImg"], { class: "my-[20px]" }),
       vue.createVNode(_component_up_cell_group, { border: false }, {
         default: vue.withCtx(() => [
           vue.createElementVNode("view", { class: "text-[18px] font-bold pt-[20px] px-[10px]" }, " 基本信息 "),
@@ -4765,7 +5854,8 @@ if (uni.restoreGlobal) {
             title: "手机号",
             value: "内容",
             border: false,
-            isLink: ""
+            isLink: "",
+            onClick: $setup.changePhone
           }),
           vue.createVNode(_component_up_cell, {
             size: "large",
@@ -4812,7 +5902,8 @@ if (uni.restoreGlobal) {
       vue.createElementVNode("view", { class: "w-[300px] my-[20px]" }, [
         vue.createVNode(_component_up_button, {
           shape: "circle",
-          color: "#333"
+          color: "#333",
+          onClick: $setup.logout
         }, {
           default: vue.withCtx(() => [
             vue.createTextVNode("退出登录")
@@ -4823,13 +5914,13 @@ if (uni.restoreGlobal) {
       ])
     ]);
   }
-  const PagesUserIndex = /* @__PURE__ */ _export_sfc(_sfc_main$6, [["render", _sfc_render$5], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/user/index.vue"]]);
-  const props$4 = defineMixin({
+  const PagesUserIndex = /* @__PURE__ */ _export_sfc(_sfc_main$e, [["render", _sfc_render$d], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/user/index.vue"]]);
+  const props$8 = defineMixin({
     props: {
       // 绑定的值
       modelValue: {
         type: [String, Number],
-        default: () => props$e.input.value
+        default: () => props$p.input.value
       },
       // number-数字输入键盘，app-vue下可以输入浮点数，app-nvue和小程序平台下只能输入整数
       // idcard-身份证输入键盘，微信、支付宝、百度、QQ小程序
@@ -4837,171 +5928,171 @@ if (uni.restoreGlobal) {
       // text-文本输入键盘
       type: {
         type: String,
-        default: () => props$e.input.type
+        default: () => props$p.input.type
       },
       // 如果 textarea 是在一个 position:fixed 的区域，需要显示指定属性 fixed 为 true，
       // 兼容性：微信小程序、百度小程序、字节跳动小程序、QQ小程序
       fixed: {
         type: Boolean,
-        default: () => props$e.input.fixed
+        default: () => props$p.input.fixed
       },
       // 是否禁用输入框
       disabled: {
         type: Boolean,
-        default: () => props$e.input.disabled
+        default: () => props$p.input.disabled
       },
       // 禁用状态时的背景色
       disabledColor: {
         type: String,
-        default: () => props$e.input.disabledColor
+        default: () => props$p.input.disabledColor
       },
       // 是否显示清除控件
       clearable: {
         type: Boolean,
-        default: () => props$e.input.clearable
+        default: () => props$p.input.clearable
       },
       // 是否密码类型
       password: {
         type: Boolean,
-        default: () => props$e.input.password
+        default: () => props$p.input.password
       },
       // 最大输入长度，设置为 -1 的时候不限制最大长度
       maxlength: {
         type: [String, Number],
-        default: () => props$e.input.maxlength
+        default: () => props$p.input.maxlength
       },
       // 	输入框为空时的占位符
       placeholder: {
         type: String,
-        default: () => props$e.input.placeholder
+        default: () => props$p.input.placeholder
       },
       // 指定placeholder的样式类，注意页面或组件的style中写了scoped时，需要在类名前写/deep/
       placeholderClass: {
         type: String,
-        default: () => props$e.input.placeholderClass
+        default: () => props$p.input.placeholderClass
       },
       // 指定placeholder的样式
       placeholderStyle: {
         type: [String, Object],
-        default: () => props$e.input.placeholderStyle
+        default: () => props$p.input.placeholderStyle
       },
       // 是否显示输入字数统计，只在 type ="text"或type ="textarea"时有效
       showWordLimit: {
         type: Boolean,
-        default: () => props$e.input.showWordLimit
+        default: () => props$p.input.showWordLimit
       },
       // 设置右下角按钮的文字，有效值：send|search|next|go|done，兼容性详见uni-app文档
       // https://uniapp.dcloud.io/component/input
       // https://uniapp.dcloud.io/component/textarea
       confirmType: {
         type: String,
-        default: () => props$e.input.confirmType
+        default: () => props$p.input.confirmType
       },
       // 点击键盘右下角按钮时是否保持键盘不收起，H5无效
       confirmHold: {
         type: Boolean,
-        default: () => props$e.input.confirmHold
+        default: () => props$p.input.confirmHold
       },
       // focus时，点击页面的时候不收起键盘，微信小程序有效
       holdKeyboard: {
         type: Boolean,
-        default: () => props$e.input.holdKeyboard
+        default: () => props$p.input.holdKeyboard
       },
       // 自动获取焦点
       // 在 H5 平台能否聚焦以及软键盘是否跟随弹出，取决于当前浏览器本身的实现。nvue 页面不支持，需使用组件的 focus()、blur() 方法控制焦点
       focus: {
         type: Boolean,
-        default: () => props$e.input.focus
+        default: () => props$p.input.focus
       },
       // 键盘收起时，是否自动失去焦点，目前仅App3.0.0+有效
       autoBlur: {
         type: Boolean,
-        default: () => props$e.input.autoBlur
+        default: () => props$p.input.autoBlur
       },
       // 是否去掉 iOS 下的默认内边距，仅微信小程序，且type=textarea时有效
       disableDefaultPadding: {
         type: Boolean,
-        default: () => props$e.input.disableDefaultPadding
+        default: () => props$p.input.disableDefaultPadding
       },
       // 指定focus时光标的位置
       cursor: {
         type: [String, Number],
-        default: () => props$e.input.cursor
+        default: () => props$p.input.cursor
       },
       // 输入框聚焦时底部与键盘的距离
       cursorSpacing: {
         type: [String, Number],
-        default: () => props$e.input.cursorSpacing
+        default: () => props$p.input.cursorSpacing
       },
       // 光标起始位置，自动聚集时有效，需与selection-end搭配使用
       selectionStart: {
         type: [String, Number],
-        default: () => props$e.input.selectionStart
+        default: () => props$p.input.selectionStart
       },
       // 光标结束位置，自动聚集时有效，需与selection-start搭配使用
       selectionEnd: {
         type: [String, Number],
-        default: () => props$e.input.selectionEnd
+        default: () => props$p.input.selectionEnd
       },
       // 键盘弹起时，是否自动上推页面
       adjustPosition: {
         type: Boolean,
-        default: () => props$e.input.adjustPosition
+        default: () => props$p.input.adjustPosition
       },
       // 输入框内容对齐方式，可选值为：left|center|right
       inputAlign: {
         type: String,
-        default: () => props$e.input.inputAlign
+        default: () => props$p.input.inputAlign
       },
       // 输入框字体的大小
       fontSize: {
         type: [String, Number],
-        default: () => props$e.input.fontSize
+        default: () => props$p.input.fontSize
       },
       // 输入框字体颜色
       color: {
         type: String,
-        default: () => props$e.input.color
+        default: () => props$p.input.color
       },
       // 输入框前置图标
       prefixIcon: {
         type: String,
-        default: () => props$e.input.prefixIcon
+        default: () => props$p.input.prefixIcon
       },
       // 前置图标样式，对象或字符串
       prefixIconStyle: {
         type: [String, Object],
-        default: () => props$e.input.prefixIconStyle
+        default: () => props$p.input.prefixIconStyle
       },
       // 输入框后置图标
       suffixIcon: {
         type: String,
-        default: () => props$e.input.suffixIcon
+        default: () => props$p.input.suffixIcon
       },
       // 后置图标样式，对象或字符串
       suffixIconStyle: {
         type: [String, Object],
-        default: () => props$e.input.suffixIconStyle
+        default: () => props$p.input.suffixIconStyle
       },
       // 边框类型，surround-四周边框，bottom-底部边框，none-无边框
       border: {
         type: String,
-        default: () => props$e.input.border
+        default: () => props$p.input.border
       },
       // 是否只读，与disabled不同之处在于disabled会置灰组件，而readonly则不会
       readonly: {
         type: Boolean,
-        default: () => props$e.input.readonly
+        default: () => props$p.input.readonly
       },
       // 输入框形状，circle-圆形，square-方形
       shape: {
         type: String,
-        default: () => props$e.input.shape
+        default: () => props$p.input.shape
       },
       // 用于处理或者过滤输入框内容的方法
       formatter: {
         type: [Function, null],
-        default: () => props$e.input.formatter
+        default: () => props$p.input.formatter
       },
       // 是否忽略组件内对文本合成系统事件的处理
       ignoreCompositionEvent: {
@@ -5027,9 +6118,9 @@ if (uni.restoreGlobal) {
       }, wait);
     }
   }
-  const _sfc_main$5 = {
+  const _sfc_main$d = {
     name: "u-input",
-    mixins: [mpMixin, mixin, props$4],
+    mixins: [mpMixin, mixin, props$8],
     data() {
       return {
         // 清除操作
@@ -5197,8 +6288,8 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$4(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
+  function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5286,63 +6377,63 @@ if (uni.restoreGlobal) {
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0 = /* @__PURE__ */ _export_sfc(_sfc_main$5, [["render", _sfc_render$4], ["__scopeId", "data-v-df79975b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-input/u-input.vue"]]);
-  const props$3 = defineMixin({
+  const __easycom_0$2 = /* @__PURE__ */ _export_sfc(_sfc_main$d, [["render", _sfc_render$c], ["__scopeId", "data-v-df79975b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-input/u-input.vue"]]);
+  const props$7 = defineMixin({
     props: {
       // input的label提示语
       label: {
         type: String,
-        default: () => props$e.formItem.label
+        default: () => props$p.formItem.label
       },
       // 绑定的值
       prop: {
         type: String,
-        default: () => props$e.formItem.prop
+        default: () => props$p.formItem.prop
       },
       // 绑定的规则
       rules: {
         type: Array,
-        default: () => props$e.formItem.rules
+        default: () => props$p.formItem.rules
       },
       // 是否显示表单域的下划线边框
       borderBottom: {
         type: [String, Boolean],
-        default: () => props$e.formItem.borderBottom
+        default: () => props$p.formItem.borderBottom
       },
       // label的位置，left-左边，top-上边
       labelPosition: {
         type: String,
-        default: () => props$e.formItem.labelPosition
+        default: () => props$p.formItem.labelPosition
       },
       // label的宽度，单位px
       labelWidth: {
         type: [String, Number],
-        default: () => props$e.formItem.labelWidth
+        default: () => props$p.formItem.labelWidth
       },
       // 右侧图标
       rightIcon: {
         type: String,
-        default: () => props$e.formItem.rightIcon
+        default: () => props$p.formItem.rightIcon
       },
       // 左侧图标
       leftIcon: {
         type: String,
-        default: () => props$e.formItem.leftIcon
+        default: () => props$p.formItem.leftIcon
       },
       // 是否显示左边的必填星号，只作显示用，具体校验必填的逻辑，请在rules中配置
       required: {
         type: Boolean,
-        default: () => props$e.formItem.required
+        default: () => props$p.formItem.required
       },
       leftIconStyle: {
         type: [String, Object],
-        default: () => props$e.formItem.leftIconStyle
+        default: () => props$p.formItem.leftIconStyle
       }
     }
   });
-  const _sfc_main$4 = {
+  const _sfc_main$c = {
     name: "u-form-item",
-    mixins: [mpMixin, mixin, props$3],
+    mixins: [mpMixin, mixin, props$7],
     data() {
       return {
         // 错误提示语
@@ -5366,7 +6457,7 @@ if (uni.restoreGlobal) {
     // 组件创建完成时，将当前实例保存到u-form中
     computed: {
       propsLine() {
-        return props$e.line;
+        return props$p.line;
       }
     },
     mounted() {
@@ -5419,9 +6510,9 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$3(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
-    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$2);
+  function _sfc_render$b(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_1$6);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5528,44 +6619,44 @@ if (uni.restoreGlobal) {
       /* CLASS */
     );
   }
-  const __easycom_1 = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["render", _sfc_render$3], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
-  const props$2 = defineMixin({
+  const __easycom_1$1 = /* @__PURE__ */ _export_sfc(_sfc_main$c, [["render", _sfc_render$b], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
+  const props$6 = defineMixin({
     props: {
       // 倒计时总秒数
       seconds: {
         type: [String, Number],
-        default: () => props$e.code.seconds
+        default: () => props$p.code.seconds
       },
       // 尚未开始时提示
       startText: {
         type: String,
-        default: () => props$e.code.startText
+        default: () => props$p.code.startText
       },
       // 正在倒计时中的提示
       changeText: {
         type: String,
-        default: () => props$e.code.changeText
+        default: () => props$p.code.changeText
       },
       // 倒计时结束时的提示
       endText: {
         type: String,
-        default: () => props$e.code.endText
+        default: () => props$p.code.endText
       },
       // 是否在H5刷新或各端返回再进入时继续倒计时
       keepRunning: {
         type: Boolean,
-        default: () => props$e.code.keepRunning
+        default: () => props$p.code.keepRunning
       },
       // 为了区分多个页面，或者一个页面多个倒计时组件本地存储的继续倒计时变了
       uniqueKey: {
         type: String,
-        default: () => props$e.code.uniqueKey
+        default: () => props$p.code.uniqueKey
       }
     }
   });
-  const _sfc_main$3 = {
+  const _sfc_main$b = {
     name: "u-code",
-    mixins: [mpMixin, mixin, props$2],
+    mixins: [mpMixin, mixin, props$6],
     data() {
       return {
         secNum: this.seconds,
@@ -5653,54 +6744,54 @@ if (uni.restoreGlobal) {
       this.timer = null;
     }
   };
-  function _sfc_render$2(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$a(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-code" }, [
       vue.createCommentVNode(" 此组件功能由js完成，无需写html逻辑 ")
     ]);
   }
-  const __easycom_3 = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["render", _sfc_render$2], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
-  const props$1 = defineMixin({
+  const __easycom_2 = /* @__PURE__ */ _export_sfc(_sfc_main$b, [["render", _sfc_render$a], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
+  const props$5 = defineMixin({
     props: {
       // 当前form的需要验证字段的集合
       model: {
         type: Object,
-        default: () => props$e.form.model
+        default: () => props$p.form.model
       },
       // 验证规则
       rules: {
         type: [Object, Function, Array],
-        default: () => props$e.form.rules
+        default: () => props$p.form.rules
       },
       // 有错误时的提示方式，message-提示信息，toast-进行toast提示
       // border-bottom-下边框呈现红色，none-无提示
       errorType: {
         type: String,
-        default: () => props$e.form.errorType
+        default: () => props$p.form.errorType
       },
       // 是否显示表单域的下划线边框
       borderBottom: {
         type: Boolean,
-        default: () => props$e.form.borderBottom
+        default: () => props$p.form.borderBottom
       },
       // label的位置，left-左边，top-上边
       labelPosition: {
         type: String,
-        default: () => props$e.form.labelPosition
+        default: () => props$p.form.labelPosition
       },
       // label的宽度，单位px
       labelWidth: {
         type: [String, Number],
-        default: () => props$e.form.labelWidth
+        default: () => props$p.form.labelWidth
       },
       // lable字体的对齐方式
       labelAlign: {
         type: String,
-        default: () => props$e.form.labelAlign
+        default: () => props$p.form.labelAlign
       },
       // lable的样式，对象形式
       labelStyle: {
         type: Object,
-        default: () => props$e.form.labelStyle
+        default: () => props$p.form.labelStyle
       }
     }
   });
@@ -6598,9 +7689,9 @@ if (uni.restoreGlobal) {
   Schema.messages = messages$1;
   Schema.warning = function() {
   };
-  const _sfc_main$2 = {
+  const _sfc_main$a = {
     name: "u-form",
-    mixins: [mpMixin, mixin, props$1],
+    mixins: [mpMixin, mixin, props$5],
     provide() {
       return {
         uForm: this
@@ -6785,15 +7876,16 @@ if (uni.restoreGlobal) {
       }
     }
   };
-  function _sfc_render$1(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$9(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-form" }, [
       vue.renderSlot(_ctx.$slots, "default")
     ]);
   }
-  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$2, [["render", _sfc_render$1], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form/u-form.vue"]]);
-  const peopleIcon = "/static/icon/people.png";
+  const __easycom_4 = /* @__PURE__ */ _export_sfc(_sfc_main$a, [["render", _sfc_render$9], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form/u-form.vue"]]);
+  const matchMobile = /^1[3456789]\d{9}$/;
+  const matchPassword = /^(?=.*[a-zA-Z])(?=.*\d)(?=.*[\W_]).{8}$/;
   const _imports_0 = "/static/logo.png";
-  const _sfc_main$1 = {
+  const _sfc_main$9 = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -6810,18 +7902,35 @@ if (uni.restoreGlobal) {
       });
       const rules2 = vue.computed(() => {
         return {
-          phone: [{
-            type: "string",
-            required: true,
-            message: "请输入用户名/手机号",
-            trigger: ["blur", "change"]
-          }],
-          password: [{
-            type: "string",
-            required: true,
-            message: "请输入密码",
-            trigger: ["blur", "change"]
-          }]
+          phone: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入手机号",
+              trigger: ["blur", "change"]
+            },
+            {
+              message: "手机号码不正确",
+              pattern: matchMobile
+            }
+          ],
+          password: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入密码",
+              trigger: ["blur", "change"]
+            }
+          ],
+          message: [
+            {
+              type: "string",
+              required: true,
+              min: 6,
+              message: "请输入六位验证码",
+              trigger: ["blur", "change"]
+            }
+          ]
         };
       });
       const toRole = () => {
@@ -6829,8 +7938,18 @@ if (uni.restoreGlobal) {
           url: "/pages/login/role"
         });
       };
-      const onSubmit = () => {
-        const valid = loginForm.value.validate();
+      const toRegister = () => {
+        uni.navigateTo({
+          url: "/pages/login/register"
+        });
+      };
+      const toForget = () => {
+        uni.navigateTo({
+          url: "/pages/login/forget"
+        });
+      };
+      const onSubmit = async () => {
+        const valid = await loginForm.value.validate();
         if (valid)
           uni.switchTab({
             url: "/pages/home/index"
@@ -6866,22 +7985,24 @@ if (uni.restoreGlobal) {
           uni.$u.toast("倒计时结束后再发送");
         }
       };
-      const __returned__ = { loginForm, form, state, rules: rules2, toRole, onSubmit, toScan, tips, value: value2, uCodeRef, codeChange, getCode, get onLoad() {
+      const __returned__ = { loginForm, form, state, rules: rules2, toRole, toRegister, toForget, onSubmit, toScan, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
+        return matchMobile;
+      }, get matchPassword() {
+        return matchPassword;
+      }, get onLoad() {
         return onLoad;
-      }, get peopleIcon() {
-        return peopleIcon;
       }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
   };
-  function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_2$1);
-    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_3);
-    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_4);
-    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_5);
+  function _sfc_render$8(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$2);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$1);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_3$2);
+    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4);
     return vue.openBlock(), vue.createElementBlock("view", { class: "text-center p-[40px]" }, [
       vue.createElementVNode("view", { class: "" }, [
         vue.createElementVNode("image", {
@@ -6914,9 +8035,10 @@ if (uni.restoreGlobal) {
                   modelValue: $setup.form.phone,
                   "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.phone = $event),
                   border: "bottom",
+                  type: "number",
                   prefixIcon: "account",
                   maxlength: "11",
-                  placeholder: "用户名/手机号"
+                  placeholder: "手机号"
                 }, null, 8, ["modelValue"])
               ]),
               _: 1
@@ -6975,6 +8097,7 @@ if (uni.restoreGlobal) {
                   modelValue: $setup.form.message,
                   "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.message = $event),
                   border: "bottom",
+                  type: "number",
                   prefixIcon: "email",
                   placeholder: "短信验证码",
                   maxlength: "6"
@@ -7019,7 +8142,8 @@ if (uni.restoreGlobal) {
               ),
               !$setup.state.message ? (vue.openBlock(), vue.createElementBlock("view", {
                 key: 0,
-                class: "text-[#999]"
+                class: "text-[#999]",
+                onClick: $setup.toForget
               }, " 忘记密码 ")) : vue.createCommentVNode("v-if", true)
             ])
           ]),
@@ -7044,8 +8168,7 @@ if (uni.restoreGlobal) {
         $setup.state.type == "1" ? (vue.openBlock(), vue.createElementBlock("view", {
           key: 0,
           class: "text-[#00aaff] my-[20px]",
-          onClick: _cache[6] || (_cache[6] = () => {
-          })
+          onClick: $setup.toRegister
         }, " 注册 ")) : vue.createCommentVNode("v-if", true),
         vue.createElementVNode("view", {
           class: "text-[#00aaff]",
@@ -7055,11 +8178,1913 @@ if (uni.restoreGlobal) {
       ])
     ]);
   }
-  const PagesLoginIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["render", _sfc_render], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/index.vue"]]);
+  const PagesLoginIndex = /* @__PURE__ */ _export_sfc(_sfc_main$9, [["render", _sfc_render$8], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/index.vue"]]);
+  const props$4 = defineMixin({
+    props: {
+      // 标题
+      title: {
+        type: [String, Number],
+        default: () => props$p.stepsItem.title
+      },
+      // 描述文本
+      desc: {
+        type: [String, Number],
+        default: () => props$p.stepsItem.desc
+      },
+      // 图标大小
+      iconSize: {
+        type: [String, Number],
+        default: () => props$p.stepsItem.iconSize
+      },
+      // 当前步骤是否处于失败状态
+      error: {
+        type: Boolean,
+        default: () => props$p.stepsItem.error
+      },
+      // 自定义样式
+      itemStyle: {
+        type: [Object],
+        default: {}
+      }
+    }
+  });
+  const _sfc_main$8 = {
+    name: "u-steps-item",
+    mixins: [mpMixin, mixin, props$4],
+    data() {
+      return {
+        index: 0,
+        childLength: 0,
+        showLine: false,
+        size: {
+          height: 0,
+          width: 0
+        },
+        parentData: {
+          direction: "row",
+          current: 0,
+          activeColor: "",
+          inactiveColor: "",
+          activeIcon: "",
+          inactiveIcon: "",
+          dot: false
+        }
+      };
+    },
+    watch: {
+      "parentData"(newValue, oldValue) {
+      }
+    },
+    created() {
+      this.init();
+    },
+    computed: {
+      lineStyle() {
+        var _a, _b;
+        const style = {};
+        if (this.parentData.direction === "row") {
+          style.width = this.size.width + "px";
+          style.left = this.size.width / 2 + "px";
+        } else {
+          style.height = this.size.height + "px";
+        }
+        style.backgroundColor = ((_b = (_a = this.parent.children) == null ? void 0 : _a[this.index + 1]) == null ? void 0 : _b.error) ? color.error : this.index < this.parentData.current ? this.parentData.activeColor : this.parentData.inactiveColor;
+        return style;
+      },
+      itemStyleInner() {
+        return {
+          ...this.itemStyle
+        };
+      },
+      statusClass() {
+        const {
+          index: index2,
+          error: error2
+        } = this;
+        const {
+          current: current2
+        } = this.parentData;
+        if (current2 == index2) {
+          return error2 === true ? "error" : "process";
+        } else if (error2) {
+          return "error";
+        } else if (current2 > index2) {
+          return "finish";
+        } else {
+          return "wait";
+        }
+      },
+      statusColor() {
+        let colorTmp = "";
+        switch (this.statusClass) {
+          case "finish":
+            colorTmp = this.parentData.activeColor;
+            break;
+          case "error":
+            colorTmp = color.error;
+            break;
+          case "process":
+            colorTmp = this.parentData.dot ? this.parentData.activeColor : "transparent";
+            break;
+          default:
+            colorTmp = this.parentData.inactiveColor;
+            break;
+        }
+        return colorTmp;
+      },
+      contentStyle() {
+        const style = {};
+        if (this.parentData.direction === "column") {
+          style.marginLeft = this.parentData.dot ? "2px" : "6px";
+          style.marginTop = this.parentData.dot ? "0px" : "6px";
+        } else {
+          style.marginTop = this.parentData.dot ? "2px" : "6px";
+          style.marginLeft = this.parentData.dot ? "2px" : "6px";
+        }
+        return style;
+      }
+    },
+    mounted() {
+      this.parent && this.parent.updateFromChild();
+      sleep().then(() => {
+        this.getStepsItemRect();
+      });
+    },
+    methods: {
+      init() {
+        this.updateParentData();
+        if (!this.parent) {
+          return error("u-steps-item必须要搭配u-steps组件使用");
+        }
+        this.index = this.parent.children.indexOf(this);
+        this.childLength = this.parent.children.length;
+      },
+      updateParentData() {
+        this.getParentData("u-steps");
+      },
+      // 父组件数据发生变化
+      updateFromParent() {
+        this.init();
+      },
+      // 获取组件的尺寸，用于设置横线的位置
+      getStepsItemRect() {
+        this.$uGetRect(".u-steps-item").then((size) => {
+          this.size = size;
+        });
+      }
+    }
+  };
+  function _sfc_render$7(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$7);
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-steps-item", [`u-steps-item--${$data.parentData.direction}`]]),
+        ref: "u-steps-item"
+      },
+      [
+        $data.index + 1 < $data.childLength ? (vue.openBlock(), vue.createElementBlock(
+          "view",
+          {
+            key: 0,
+            class: vue.normalizeClass(["u-steps-item__line", [`u-steps-item__line--${$data.parentData.direction}`]]),
+            style: vue.normalizeStyle([$options.lineStyle])
+          },
+          null,
+          6
+          /* CLASS, STYLE */
+        )) : vue.createCommentVNode("v-if", true),
+        vue.createElementVNode(
+          "view",
+          {
+            class: vue.normalizeClass(["u-steps-item__wrapper", [`u-steps-item__wrapper--${$data.parentData.direction}`, $data.parentData.dot && `u-steps-item__wrapper--${$data.parentData.direction}--dot`]]),
+            style: vue.normalizeStyle([$options.itemStyleInner])
+          },
+          [
+            vue.renderSlot(_ctx.$slots, "icon", {}, () => [
+              $data.parentData.dot ? (vue.openBlock(), vue.createElementBlock(
+                "view",
+                {
+                  key: 0,
+                  class: "u-steps-item__wrapper__dot",
+                  style: vue.normalizeStyle({
+                    backgroundColor: $options.statusColor
+                  })
+                },
+                null,
+                4
+                /* STYLE */
+              )) : $data.parentData.activeIcon || $data.parentData.inactiveIcon ? (vue.openBlock(), vue.createElementBlock("view", {
+                key: 1,
+                class: "u-steps-item__wrapper__icon"
+              }, [
+                vue.createVNode(_component_u_icon, {
+                  name: $data.index <= $data.parentData.current ? $data.parentData.activeIcon : $data.parentData.inactiveIcon,
+                  size: _ctx.iconSize,
+                  color: $data.index <= $data.parentData.current ? $data.parentData.activeColor : $data.parentData.inactiveColor
+                }, null, 8, ["name", "size", "color"])
+              ])) : (vue.openBlock(), vue.createElementBlock(
+                "view",
+                {
+                  key: 2,
+                  style: vue.normalizeStyle({
+                    backgroundColor: $options.statusClass === "process" ? $data.parentData.activeColor : "transparent",
+                    borderColor: $options.statusColor
+                  }),
+                  class: "u-steps-item__wrapper__circle"
+                },
+                [
+                  $options.statusClass === "process" || $options.statusClass === "wait" ? (vue.openBlock(), vue.createElementBlock(
+                    "text",
+                    {
+                      key: 0,
+                      class: "u-steps-item__wrapper__circle__text",
+                      style: vue.normalizeStyle({
+                        color: $data.index == $data.parentData.current ? "#ffffff" : $data.parentData.inactiveColor
+                      })
+                    },
+                    vue.toDisplayString($data.index + 1),
+                    5
+                    /* TEXT, STYLE */
+                  )) : (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                    key: 1,
+                    color: $options.statusClass === "error" ? "error" : $data.parentData.activeColor,
+                    size: "12",
+                    name: $options.statusClass === "error" ? "close" : "checkmark"
+                  }, null, 8, ["color", "name"]))
+                ],
+                4
+                /* STYLE */
+              ))
+            ], true)
+          ],
+          6
+          /* CLASS, STYLE */
+        ),
+        vue.createElementVNode(
+          "view",
+          {
+            class: vue.normalizeClass(["u-steps-item__content", [`u-steps-item__content--${$data.parentData.direction}`]]),
+            style: vue.normalizeStyle([$options.contentStyle])
+          },
+          [
+            vue.createVNode(_component_up_text, {
+              text: _ctx.title,
+              type: $data.parentData.current == $data.index ? "main" : "content",
+              lineHeight: "20px",
+              size: $data.parentData.current == $data.index ? 14 : 13
+            }, null, 8, ["text", "type", "size"]),
+            vue.renderSlot(_ctx.$slots, "desc", {}, () => [
+              vue.createVNode(_component_up_text, {
+                text: _ctx.desc,
+                type: "tips",
+                size: "12"
+              }, null, 8, ["text"])
+            ], true)
+          ],
+          6
+          /* CLASS, STYLE */
+        ),
+        vue.createCommentVNode(' <view\r\n		    class="u-steps-item__line"\r\n		    v-if="showLine && parentData.direction === \'column\'"\r\n			:class="[`u-steps-item__line--${parentData.direction}`]"\r\n		    :style="[lineStyle]"\r\n		></view> ')
+      ],
+      2
+      /* CLASS */
+    );
+  }
+  const __easycom_0$1 = /* @__PURE__ */ _export_sfc(_sfc_main$8, [["render", _sfc_render$7], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
+  const props$3 = defineMixin({
+    props: {
+      // 排列方向
+      direction: {
+        type: String,
+        default: () => props$p.steps.direction
+      },
+      // 设置第几个步骤
+      current: {
+        type: [String, Number],
+        default: () => props$p.steps.current
+      },
+      // 激活状态颜色
+      activeColor: {
+        type: String,
+        default: () => props$p.steps.activeColor
+      },
+      // 未激活状态颜色
+      inactiveColor: {
+        type: String,
+        default: () => props$p.steps.inactiveColor
+      },
+      // 激活状态的图标
+      activeIcon: {
+        type: String,
+        default: () => props$p.steps.activeIcon
+      },
+      // 未激活状态图标
+      inactiveIcon: {
+        type: String,
+        default: () => props$p.steps.inactiveIcon
+      },
+      // 是否显示点类型
+      dot: {
+        type: Boolean,
+        default: () => props$p.steps.dot
+      }
+    }
+  });
+  const _sfc_main$7 = {
+    name: "u-steps",
+    mixins: [mpMixin, mixin, props$3],
+    data() {
+      return {};
+    },
+    watch: {
+      children() {
+        this.updateChildData();
+      },
+      parentData() {
+        this.updateChildData();
+      }
+    },
+    computed: {
+      // 监听参数的变化，通过watch中，手动去更新子组件的数据，否则子组件不会自动变化
+      parentData() {
+        return [this.current, this.direction, this.activeColor, this.inactiveColor, this.activeIcon, this.inactiveIcon, this.dot];
+      }
+    },
+    methods: {
+      // 更新子组件的数据
+      updateChildData() {
+        this.children.map((child) => {
+          test.func((child || {}).updateFromParent()) && child.updateFromParent();
+        });
+      },
+      // 接受子组件的通知，去修改其他子组件的数据
+      updateFromChild() {
+        this.updateChildData();
+      }
+    },
+    created() {
+      this.children = [];
+    },
+    options: {
+      virtualHost: false
+    }
+  };
+  function _sfc_render$6(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-steps", [`u-steps--${_ctx.direction}`]])
+      },
+      [
+        vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
+      ],
+      2
+      /* CLASS */
+    );
+  }
+  const __easycom_1 = /* @__PURE__ */ _export_sfc(_sfc_main$7, [["render", _sfc_render$6], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
+  const props$2 = defineMixin({
+    props: {
+      // 是否展示工具条
+      show: {
+        type: Boolean,
+        default: () => props$p.toolbar.show
+      },
+      // 取消按钮的文字
+      cancelText: {
+        type: String,
+        default: () => props$p.toolbar.cancelText
+      },
+      // 确认按钮的文字
+      confirmText: {
+        type: String,
+        default: () => props$p.toolbar.confirmText
+      },
+      // 取消按钮的颜色
+      cancelColor: {
+        type: String,
+        default: () => props$p.toolbar.cancelColor
+      },
+      // 确认按钮的颜色
+      confirmColor: {
+        type: String,
+        default: () => props$p.toolbar.confirmColor
+      },
+      // 标题文字
+      title: {
+        type: String,
+        default: () => props$p.toolbar.title
+      },
+      // 开启右侧插槽
+      rightSlot: {
+        type: Boolean,
+        default: false
+      }
+    }
+  });
+  const _sfc_main$6 = {
+    name: "u-toolbar",
+    mixins: [mpMixin, mixin, props$2],
+    emits: ["confirm", "cancel"],
+    created() {
+    },
+    methods: {
+      // 点击取消按钮
+      cancel() {
+        this.$emit("cancel");
+      },
+      // 点击确定按钮
+      confirm() {
+        this.$emit("confirm");
+      }
+    }
+  };
+  function _sfc_render$5(_ctx, _cache, $props, $setup, $data, $options) {
+    return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        key: 0,
+        class: "u-toolbar",
+        onTouchmove: _cache[2] || (_cache[2] = vue.withModifiers((...args) => _ctx.noop && _ctx.noop(...args), ["stop", "prevent"]))
+      },
+      [
+        vue.createElementVNode("view", { class: "u-toolbar__left" }, [
+          vue.createElementVNode("view", {
+            class: "u-toolbar__cancel__wrapper",
+            "hover-class": "u-hover-class"
+          }, [
+            vue.createElementVNode(
+              "text",
+              {
+                class: "u-toolbar__wrapper__cancel",
+                onClick: _cache[0] || (_cache[0] = (...args) => $options.cancel && $options.cancel(...args)),
+                style: vue.normalizeStyle({
+                  color: _ctx.cancelColor
+                })
+              },
+              vue.toDisplayString(_ctx.cancelText),
+              5
+              /* TEXT, STYLE */
+            )
+          ])
+        ]),
+        _ctx.title ? (vue.openBlock(), vue.createElementBlock(
+          "text",
+          {
+            key: 0,
+            class: "u-toolbar__title u-line-1"
+          },
+          vue.toDisplayString(_ctx.title),
+          1
+          /* TEXT */
+        )) : vue.createCommentVNode("v-if", true),
+        vue.createElementVNode("view", { class: "u-toolbar__right" }, [
+          !_ctx.rightSlot ? (vue.openBlock(), vue.createElementBlock("view", {
+            key: 0,
+            class: "u-toolbar__confirm__wrapper",
+            "hover-class": "u-hover-class"
+          }, [
+            vue.createElementVNode(
+              "text",
+              {
+                class: "u-toolbar__wrapper__confirm",
+                onClick: _cache[1] || (_cache[1] = (...args) => $options.confirm && $options.confirm(...args)),
+                style: vue.normalizeStyle({
+                  color: _ctx.confirmColor
+                })
+              },
+              vue.toDisplayString(_ctx.confirmText),
+              5
+              /* TEXT, STYLE */
+            )
+          ])) : vue.renderSlot(_ctx.$slots, "right", { key: 1 }, void 0, true)
+        ])
+      ],
+      32
+      /* NEED_HYDRATION */
+    )) : vue.createCommentVNode("v-if", true);
+  }
+  const __easycom_0 = /* @__PURE__ */ _export_sfc(_sfc_main$6, [["render", _sfc_render$5], ["__scopeId", "data-v-eadae74e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-toolbar/u-toolbar.vue"]]);
+  const props$1 = defineMixin({
+    props: {
+      modelValue: {
+        type: Array,
+        default: () => []
+      },
+      hasInput: {
+        type: Boolean,
+        default: false
+      },
+      placeholder: {
+        type: String,
+        default: () => "请选择"
+      },
+      // 是否展示picker弹窗
+      show: {
+        type: Boolean,
+        default: () => props$p.picker.show
+      },
+      // 弹出的方向，可选值为 top bottom right left center
+      popupMode: {
+        type: String,
+        default: () => props$p.picker.popupMode
+      },
+      // 是否展示顶部的操作栏
+      showToolbar: {
+        type: Boolean,
+        default: () => props$p.picker.showToolbar
+      },
+      // 顶部标题
+      title: {
+        type: String,
+        default: () => props$p.picker.title
+      },
+      // 对象数组，设置每一列的数据
+      columns: {
+        type: Array,
+        default: () => props$p.picker.columns
+      },
+      // 是否显示加载中状态
+      loading: {
+        type: Boolean,
+        default: () => props$p.picker.loading
+      },
+      // 各列中，单个选项的高度
+      itemHeight: {
+        type: [String, Number],
+        default: () => props$p.picker.itemHeight
+      },
+      // 取消按钮的文字
+      cancelText: {
+        type: String,
+        default: () => props$p.picker.cancelText
+      },
+      // 确认按钮的文字
+      confirmText: {
+        type: String,
+        default: () => props$p.picker.confirmText
+      },
+      // 取消按钮的颜色
+      cancelColor: {
+        type: String,
+        default: () => props$p.picker.cancelColor
+      },
+      // 确认按钮的颜色
+      confirmColor: {
+        type: String,
+        default: () => props$p.picker.confirmColor
+      },
+      // 每列中可见选项的数量
+      visibleItemCount: {
+        type: [String, Number],
+        default: () => props$p.picker.visibleItemCount
+      },
+      // 选项对象中，需要展示的属性键名
+      keyName: {
+        type: String,
+        default: () => props$p.picker.keyName
+      },
+      // 是否允许点击遮罩关闭选择器
+      closeOnClickOverlay: {
+        type: Boolean,
+        default: () => props$p.picker.closeOnClickOverlay
+      },
+      // 各列的默认索引
+      defaultIndex: {
+        type: Array,
+        default: () => props$p.picker.defaultIndex
+      },
+      // 是否在手指松开时立即触发 change 事件。若不开启则会在滚动动画结束后触发 change 事件，只在微信2.21.1及以上有效
+      immediateChange: {
+        type: Boolean,
+        default: () => props$p.picker.immediateChange
+      },
+      // 工具栏右侧插槽是否开启
+      toolbarRightSlot: {
+        type: Boolean,
+        default: false
+      }
+    }
+  });
+  const _sfc_main$5 = {
+    name: "u-picker",
+    mixins: [mpMixin, mixin, props$1],
+    data() {
+      return {
+        // 上一次选择的列索引
+        lastIndex: [],
+        // 索引值 ，对应picker-view的value
+        innerIndex: [],
+        // 各列的值
+        innerColumns: [],
+        // 上一次的变化列索引
+        columnIndex: 0,
+        showByClickInput: false
+      };
+    },
+    watch: {
+      // 监听默认索引的变化，重新设置对应的值
+      defaultIndex: {
+        immediate: true,
+        deep: true,
+        handler(n) {
+          this.setIndexs(n, true);
+        }
+      },
+      // 监听columns参数的变化
+      columns: {
+        immediate: true,
+        deep: true,
+        handler(n) {
+          this.setColumns(n);
+        }
+      }
+    },
+    emits: ["close", "cancel", "confirm", "change", "update:modelValue", "update:show"],
+    computed: {
+      inputLabel() {
+        let items = this.innerColumns.map((item, index2) => item[this.innerIndex[index2]]);
+        let res = [];
+        items.forEach((element) => {
+          res.push(element[this.keyName]);
+        });
+        return res;
+      },
+      inputValue() {
+        let items = this.innerColumns.map((item, index2) => item[this.innerIndex[index2]]);
+        let res = [];
+        items.forEach((element) => {
+          res.push(element["id"]);
+        });
+        return res;
+      }
+    },
+    methods: {
+      addUnit: addUnit$1,
+      testArray: test.array,
+      // 获取item需要显示的文字，判别为对象还是文本
+      getItemText(item) {
+        if (test.object(item)) {
+          return item[this.keyName];
+        } else {
+          return item;
+        }
+      },
+      // 关闭选择器
+      closeHandler() {
+        if (this.closeOnClickOverlay) {
+          if (this.hasInput) {
+            this.showByClickInput = false;
+          }
+          this.$emit("update:show", false);
+          this.$emit("close");
+        }
+      },
+      // 点击工具栏的取消按钮
+      cancel() {
+        if (this.hasInput) {
+          this.showByClickInput = false;
+        }
+        this.$emit("update:show", false);
+        this.$emit("cancel");
+      },
+      // 点击工具栏的确定按钮
+      confirm() {
+        this.$emit("update:modelValue", this.inputValue);
+        if (this.hasInput) {
+          this.showByClickInput = false;
+        }
+        this.$emit("update:show", false);
+        this.$emit("confirm", {
+          indexs: this.innerIndex,
+          value: this.innerColumns.map((item, index2) => item[this.innerIndex[index2]]),
+          values: this.innerColumns
+        });
+      },
+      // 选择器某一列的数据发生变化时触发
+      changeHandler(e) {
+        const {
+          value: value2
+        } = e.detail;
+        let index2 = 0, columnIndex = 0;
+        for (let i = 0; i < value2.length; i++) {
+          let item = value2[i];
+          if (item !== (this.lastIndex[i] || 0)) {
+            columnIndex = i;
+            index2 = item;
+            break;
+          }
+        }
+        this.columnIndex = columnIndex;
+        const values = this.innerColumns;
+        this.setLastIndex(value2);
+        this.setIndexs(value2);
+        this.$emit("update:modelValue", this.inputValue);
+        this.$emit("change", {
+          // 微信小程序不能传递this，会因为循环引用而报错
+          // picker: this,
+          value: this.innerColumns.map((item, index3) => item[value2[index3]]),
+          index: index2,
+          indexs: value2,
+          // values为当前变化列的数组内容
+          values,
+          columnIndex
+        });
+      },
+      // 设置index索引，此方法可被外部调用设置
+      setIndexs(index2, setLastIndex) {
+        this.innerIndex = deepClone(index2);
+        if (setLastIndex) {
+          this.setLastIndex(index2);
+        }
+      },
+      // 记录上一次的各列索引位置
+      setLastIndex(index2) {
+        this.lastIndex = deepClone(index2);
+      },
+      // 设置对应列选项的所有值
+      setColumnValues(columnIndex, values) {
+        this.innerColumns.splice(columnIndex, 1, values);
+        this.setLastIndex(this.innerIndex.slice(0, columnIndex));
+        let tmpIndex = deepClone(this.innerIndex);
+        for (let i = 0; i < this.innerColumns.length; i++) {
+          if (i > this.columnIndex) {
+            tmpIndex[i] = 0;
+          }
+        }
+        this.setIndexs(tmpIndex);
+      },
+      // 获取对应列的所有选项
+      getColumnValues(columnIndex) {
+        (async () => {
+          await sleep();
+        })();
+        return this.innerColumns[columnIndex];
+      },
+      // 设置整体各列的columns的值
+      setColumns(columns) {
+        this.innerColumns = deepClone(columns);
+        if (this.innerIndex.length === 0) {
+          this.innerIndex = new Array(columns.length).fill(0);
+        }
+      },
+      // 获取各列选中值对应的索引
+      getIndexs() {
+        return this.innerIndex;
+      },
+      // 获取各列选中的值
+      getValues() {
+        (async () => {
+          await sleep();
+        })();
+        return this.innerColumns.map((item, index2) => item[this.innerIndex[index2]]);
+      }
+    }
+  };
+  function _sfc_render$4(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_toolbar = resolveEasycom(vue.resolveDynamicComponent("u-toolbar"), __easycom_0);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$4);
+    const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$1);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "u-picker-warrper" }, [
+      _ctx.hasInput ? (vue.openBlock(), vue.createElementBlock("view", {
+        key: 0,
+        class: "u-picker-input cursor-pointer",
+        onClick: _cache[0] || (_cache[0] = ($event) => $data.showByClickInput = !$data.showByClickInput)
+      }, [
+        vue.renderSlot(_ctx.$slots, "default", {}, () => [
+          vue.createElementVNode(
+            "view",
+            null,
+            vue.toDisplayString($options.inputLabel && $options.inputLabel.length ? $options.inputLabel.join("/") : _ctx.placeholder),
+            1
+            /* TEXT */
+          )
+        ], true)
+      ])) : vue.createCommentVNode("v-if", true),
+      vue.createVNode(_component_u_popup, {
+        show: _ctx.show || _ctx.hasInput && $data.showByClickInput,
+        mode: _ctx.popupMode,
+        onClose: $options.closeHandler
+      }, {
+        default: vue.withCtx(() => [
+          vue.createElementVNode("view", { class: "u-picker" }, [
+            _ctx.showToolbar ? (vue.openBlock(), vue.createBlock(_component_u_toolbar, {
+              key: 0,
+              cancelColor: _ctx.cancelColor,
+              confirmColor: _ctx.confirmColor,
+              cancelText: _ctx.cancelText,
+              confirmText: _ctx.confirmText,
+              title: _ctx.title,
+              rightSlot: _ctx.toolbarRightSlot ? true : false,
+              onCancel: $options.cancel,
+              onConfirm: $options.confirm
+            }, {
+              right: vue.withCtx(() => [
+                vue.renderSlot(_ctx.$slots, "toolbar-right", {}, void 0, true)
+              ]),
+              _: 3
+              /* FORWARDED */
+            }, 8, ["cancelColor", "confirmColor", "cancelText", "confirmText", "title", "rightSlot", "onCancel", "onConfirm"])) : vue.createCommentVNode("v-if", true),
+            vue.renderSlot(_ctx.$slots, "toolbar-bottom", {}, void 0, true),
+            vue.createElementVNode("picker-view", {
+              class: "u-picker__view",
+              indicatorStyle: `height: ${$options.addUnit(_ctx.itemHeight)}`,
+              value: $data.innerIndex,
+              immediateChange: _ctx.immediateChange,
+              style: vue.normalizeStyle({
+                height: `${$options.addUnit(_ctx.visibleItemCount * _ctx.itemHeight)}`
+              }),
+              onChange: _cache[1] || (_cache[1] = (...args) => $options.changeHandler && $options.changeHandler(...args))
+            }, [
+              (vue.openBlock(true), vue.createElementBlock(
+                vue.Fragment,
+                null,
+                vue.renderList($data.innerColumns, (item, index2) => {
+                  return vue.openBlock(), vue.createElementBlock("picker-view-column", {
+                    key: index2,
+                    class: "u-picker__view__column"
+                  }, [
+                    $options.testArray(item) ? (vue.openBlock(true), vue.createElementBlock(
+                      vue.Fragment,
+                      { key: 0 },
+                      vue.renderList(item, (item1, index1) => {
+                        return vue.openBlock(), vue.createElementBlock(
+                          "view",
+                          {
+                            class: "u-picker__view__column__item u-line-1",
+                            key: index1,
+                            style: vue.normalizeStyle({
+                              height: $options.addUnit(_ctx.itemHeight),
+                              lineHeight: $options.addUnit(_ctx.itemHeight),
+                              fontWeight: index1 === $data.innerIndex[index2] ? "bold" : "normal",
+                              display: "block"
+                            })
+                          },
+                          vue.toDisplayString($options.getItemText(item1)),
+                          5
+                          /* TEXT, STYLE */
+                        );
+                      }),
+                      128
+                      /* KEYED_FRAGMENT */
+                    )) : vue.createCommentVNode("v-if", true)
+                  ]);
+                }),
+                128
+                /* KEYED_FRAGMENT */
+              ))
+            ], 44, ["indicatorStyle", "value", "immediateChange"]),
+            _ctx.loading ? (vue.openBlock(), vue.createElementBlock("view", {
+              key: 1,
+              class: "u-picker--loading"
+            }, [
+              vue.createVNode(_component_u_loading_icon, { mode: "circle" })
+            ])) : vue.createCommentVNode("v-if", true)
+          ])
+        ]),
+        _: 3
+        /* FORWARDED */
+      }, 8, ["show", "mode", "onClose"])
+    ]);
+  }
+  const __easycom_8 = /* @__PURE__ */ _export_sfc(_sfc_main$5, [["render", _sfc_render$4], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
+  const _sfc_main$4 = {
+    __name: "register",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const formRef = vue.ref(null);
+      const form = vue.reactive({
+        phone: "",
+        message: "",
+        password: "",
+        confirmPassword: "",
+        name: "",
+        gender: "",
+        genderName: "",
+        cardNo: "",
+        face: ""
+      });
+      const state = vue.reactive({
+        current: "0",
+        password: true,
+        cpassword: true,
+        sexShow: false,
+        columns: [[{
+          label: "男",
+          id: "0"
+        }, {
+          label: "女",
+          id: "1"
+        }]]
+      });
+      const rules2 = vue.computed(() => {
+        return {
+          phone: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入用户名/手机号",
+              trigger: ["blur", "change"]
+            },
+            {
+              message: "手机号码不正确",
+              pattern: matchMobile
+            }
+          ],
+          message: [{
+            type: "string",
+            required: true,
+            min: 6,
+            message: "请输入六位验证码",
+            trigger: ["blur", "change"]
+          }],
+          password: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入密码",
+              trigger: ["blur", "change"]
+            },
+            {
+              type: "string",
+              message: "密码不正确",
+              pattern: matchPassword
+            }
+          ],
+          confirmPassword: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入确认密码",
+              trigger: ["blur", "change"]
+            },
+            {
+              validator: (rule, value3) => {
+                if (value3 != form.password)
+                  return false;
+                else
+                  return true;
+              },
+              message: "两次输入的密码不一致，请重新输入"
+            }
+          ]
+        };
+      });
+      const onNext = async () => {
+        const valid = await formRef.value.validate();
+        formatAppLog("log", "at pages/login/register.vue:172", valid);
+        if (valid)
+          state.current++;
+      };
+      const selectGender = (e) => {
+        state.sexShow = false;
+        form.gender = e.value[0].id;
+        form.genderName = e.value[0].label;
+      };
+      const onSubmit = async () => {
+        const valid = await formRef.value.validate();
+        if (valid) {
+          uni.reLaunch({
+            url: "/pages/login/index"
+          });
+          uni.showToast({
+            title: "注册成功",
+            icon: "none"
+          });
+        }
+      };
+      const tips = vue.ref("");
+      const value2 = vue.ref("");
+      const uCodeRef = vue.ref(null);
+      const codeChange = (text) => {
+        tips.value = text;
+      };
+      const getCode = () => {
+        if (uCodeRef.value.canGetCode) {
+          uni.showLoading({
+            title: "正在获取验证码"
+          });
+          setTimeout(() => {
+            uni.hideLoading();
+            uni.$u.toast("验证码已发送");
+            uCodeRef.value.start();
+          }, 1500);
+        } else {
+          uni.$u.toast("倒计时结束后再发送");
+        }
+      };
+      const __returned__ = { formRef, form, state, rules: rules2, onNext, selectGender, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
+        return matchMobile;
+      }, get matchPassword() {
+        return matchPassword;
+      }, get uploadImg() {
+        return uploadImg;
+      }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$3(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_0$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_1);
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$2);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$1);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_3$2);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4);
+    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_8);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "py-[20px] px-[40px]" }, [
+      vue.createElementVNode("view", { class: "mb-[20px]" }, [
+        vue.createVNode(_component_up_steps, {
+          current: $setup.state.current
+        }, {
+          default: vue.withCtx(() => [
+            vue.createVNode(_component_up_steps_item, { title: "手机验证" }),
+            vue.createVNode(_component_up_steps_item, { title: "设置密码" }),
+            vue.createVNode(_component_up_steps_item, { title: "完善信息" })
+          ]),
+          _: 1
+          /* STABLE */
+        }, 8, ["current"])
+      ]),
+      vue.createVNode(_component_up_form, {
+        model: $setup.form,
+        rules: $setup.rules,
+        ref: "formRef",
+        labelPosition: "top",
+        labelWidth: "200"
+      }, {
+        default: vue.withCtx(() => [
+          $setup.state.current == "0" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 0,
+            label: "手机号",
+            prop: "phone",
+            borderBottom: "",
+            required: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.phone,
+                "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.phone = $event),
+                border: "bottom",
+                type: "number",
+                maxlength: "11",
+                placeholder: "请输入手机号"
+              }, null, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "0" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 1,
+            label: "验证码",
+            prop: "message",
+            borderBottom: "",
+            required: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.message,
+                "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.message = $event),
+                border: "bottom",
+                type: "number",
+                placeholder: "请输入验证码",
+                maxlength: "6"
+              }, {
+                suffix: vue.withCtx(() => [
+                  vue.createVNode(
+                    _component_up_code,
+                    {
+                      seconds: 60,
+                      ref: "uCodeRef",
+                      onChange: $setup.codeChange
+                    },
+                    null,
+                    512
+                    /* NEED_PATCH */
+                  ),
+                  vue.createVNode(_component_up_button, {
+                    plain: "",
+                    onClick: $setup.getCode,
+                    text: $setup.tips,
+                    type: "primary",
+                    size: "mini"
+                  }, null, 8, ["text"])
+                ]),
+                _: 1
+                /* STABLE */
+              }, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "1" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 2,
+            label: "登录密码",
+            prop: "password",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.password,
+                "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.password = $event),
+                border: "bottom",
+                password: $setup.state.password,
+                placeholder: "密码长度8位须包含数字、字母、字符组合",
+                maxlength: "8"
+              }, vue.createSlots({
+                _: 2
+                /* DYNAMIC */
+              }, [
+                $setup.form.password ? {
+                  name: "suffix",
+                  fn: vue.withCtx(() => [
+                    !$setup.state.password ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 0,
+                      name: "eye",
+                      size: "20",
+                      onClick: _cache[2] || (_cache[2] = ($event) => $setup.state.password = !$setup.state.password)
+                    })) : vue.createCommentVNode("v-if", true),
+                    $setup.state.password ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 1,
+                      name: "eye-off",
+                      size: "20",
+                      onClick: _cache[3] || (_cache[3] = ($event) => $setup.state.password = !$setup.state.password)
+                    })) : vue.createCommentVNode("v-if", true)
+                  ]),
+                  key: "0"
+                } : void 0
+              ]), 1032, ["modelValue", "password"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "1" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 3,
+            label: "确认密码",
+            prop: "confirmPassword",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.confirmPassword,
+                "onUpdate:modelValue": _cache[7] || (_cache[7] = ($event) => $setup.form.confirmPassword = $event),
+                border: "bottom",
+                password: $setup.state.cpassword,
+                placeholder: "请输入确认密码",
+                maxlength: "8"
+              }, vue.createSlots({
+                _: 2
+                /* DYNAMIC */
+              }, [
+                $setup.form.confirmPassword ? {
+                  name: "suffix",
+                  fn: vue.withCtx(() => [
+                    !$setup.state.cpassword ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 0,
+                      name: "eye",
+                      size: "20",
+                      onClick: _cache[5] || (_cache[5] = ($event) => $setup.state.cpassword = !$setup.state.cpassword)
+                    })) : vue.createCommentVNode("v-if", true),
+                    $setup.state.cpassword ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 1,
+                      name: "eye-off",
+                      size: "20",
+                      onClick: _cache[6] || (_cache[6] = ($event) => $setup.state.cpassword = !$setup.state.cpassword)
+                    })) : vue.createCommentVNode("v-if", true)
+                  ]),
+                  key: "0"
+                } : void 0
+              ]), 1032, ["modelValue", "password"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "2" ? (vue.openBlock(), vue.createElementBlock(
+            vue.Fragment,
+            { key: 4 },
+            [
+              vue.createElementVNode("view", { class: "flex flex-col items-center" }, [
+                vue.createVNode($setup["uploadImg"], {
+                  shape: "square",
+                  class: "my-[10px]"
+                }),
+                vue.createElementVNode("view", { class: "text-[12px]" }, " 头像图片 ")
+              ]),
+              vue.createVNode(_component_up_form_item, {
+                label: "姓名",
+                prop: "name",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.name,
+                    "onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => $setup.form.name = $event),
+                    border: "bottom",
+                    maxlength: "20",
+                    placeholder: "请输入姓名"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "性别",
+                prop: "genderName",
+                borderBottom: "",
+                required: "",
+                onClick: _cache[10] || (_cache[10] = ($event) => $setup.state.sexShow = true)
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.genderName,
+                    "onUpdate:modelValue": _cache[9] || (_cache[9] = ($event) => $setup.form.genderName = $event),
+                    border: "bottom",
+                    placeholder: "请选择性别",
+                    suffixIcon: "arrow-right"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "身份证号",
+                prop: "phone",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.phone,
+                    "onUpdate:modelValue": _cache[11] || (_cache[11] = ($event) => $setup.form.phone = $event),
+                    border: "bottom",
+                    type: "number",
+                    maxlength: "18",
+                    placeholder: "请输入身份证号"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "居住地点",
+                prop: "genderName",
+                borderBottom: "",
+                required: "",
+                onClick: _cache[13] || (_cache[13] = ($event) => $setup.state.sexShow = true)
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.genderName,
+                    "onUpdate:modelValue": _cache[12] || (_cache[12] = ($event) => $setup.form.genderName = $event),
+                    border: "bottom",
+                    placeholder: "请选择居住地",
+                    suffixIcon: "arrow-right"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "人脸采集",
+                prop: "genderName",
+                borderBottom: "",
+                required: "",
+                labelPosition: "left"
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode("view", { class: "text-[#00aaff] text-right" }, " 开始录入 ")
+                ]),
+                _: 1
+                /* STABLE */
+              })
+            ],
+            64
+            /* STABLE_FRAGMENT */
+          )) : vue.createCommentVNode("v-if", true)
+        ]),
+        _: 1
+        /* STABLE */
+      }, 8, ["model", "rules"]),
+      vue.createVNode(_component_up_picker, {
+        show: $setup.state.sexShow,
+        columns: $setup.state.columns,
+        keyName: "label",
+        onCancel: _cache[14] || (_cache[14] = ($event) => $setup.state.sexShow = false),
+        onConfirm: $setup.selectGender
+      }, null, 8, ["show", "columns"]),
+      vue.createElementVNode("view", { class: "my-[60px] flex justify-center" }, [
+        vue.createElementVNode("view", { class: "w-[250px]" }, [
+          $setup.state.current == "2" ? (vue.openBlock(), vue.createBlock(_component_up_button, {
+            key: 0,
+            type: "primary",
+            onClick: $setup.onSubmit,
+            shape: "circle"
+          }, {
+            default: vue.withCtx(() => [
+              vue.createTextVNode(" 提交 ")
+            ]),
+            _: 1
+            /* STABLE */
+          })) : (vue.openBlock(), vue.createBlock(_component_up_button, {
+            key: 1,
+            type: "primary",
+            onClick: $setup.onNext,
+            shape: "circle"
+          }, {
+            default: vue.withCtx(() => [
+              vue.createTextVNode(" 下一步 ")
+            ]),
+            _: 1
+            /* STABLE */
+          }))
+        ])
+      ])
+    ]);
+  }
+  const PagesLoginRegister = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["render", _sfc_render$3], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/register.vue"]]);
+  const _sfc_main$3 = {
+    __name: "forget",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const formRef = vue.ref(null);
+      const form = vue.reactive({
+        phone: "",
+        message: "",
+        password: "",
+        confirmPassword: ""
+      });
+      const state = vue.reactive({
+        current: "0",
+        password: true,
+        cpassword: true
+      });
+      const rules2 = vue.computed(() => {
+        return {
+          phone: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入用户名/手机号",
+              trigger: ["blur", "change"]
+            },
+            {
+              message: "手机号码不正确",
+              pattern: matchMobile
+            }
+          ],
+          message: [{
+            type: "string",
+            required: true,
+            min: 6,
+            message: "请输入六位验证码",
+            trigger: ["blur", "change"]
+          }],
+          password: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入密码",
+              trigger: ["blur", "change"]
+            },
+            {
+              type: "string",
+              message: "密码不正确",
+              pattern: matchPassword
+            }
+          ],
+          confirmPassword: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入确认密码",
+              trigger: ["blur", "change"]
+            },
+            {
+              validator: (rule, value3) => {
+                if (value3 != form.password)
+                  return false;
+                else
+                  return true;
+              },
+              message: "两次输入的密码不一致，请重新输入"
+            }
+          ]
+        };
+      });
+      const onNext = async () => {
+        const valid = await formRef.value.validate();
+        formatAppLog("log", "at pages/login/forget.vue:131", valid);
+        if (valid)
+          state.current++;
+      };
+      const onSubmit = async () => {
+        const valid = await formRef.value.validate();
+        if (valid) {
+          uni.reLaunch({
+            url: "/pages/login/index"
+          });
+          uni.showToast({
+            title: "设置密码成功",
+            icon: "none"
+          });
+        }
+      };
+      const tips = vue.ref("");
+      const value2 = vue.ref("");
+      const uCodeRef = vue.ref(null);
+      const codeChange = (text) => {
+        tips.value = text;
+      };
+      const getCode = () => {
+        if (uCodeRef.value.canGetCode) {
+          uni.showLoading({
+            title: "正在获取验证码"
+          });
+          setTimeout(() => {
+            uni.hideLoading();
+            uni.$u.toast("验证码已发送");
+            uCodeRef.value.start();
+          }, 1500);
+        } else {
+          uni.$u.toast("倒计时结束后再发送");
+        }
+      };
+      const __returned__ = { formRef, form, state, rules: rules2, onNext, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
+        return matchMobile;
+      }, get matchPassword() {
+        return matchPassword;
+      }, get uploadImg() {
+        return uploadImg;
+      }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$2(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_0$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_1);
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$2);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$1);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_3$2);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "py-[20px] px-[40px]" }, [
+      vue.createElementVNode("view", { class: "mb-[20px]" }, [
+        vue.createVNode(_component_up_steps, {
+          current: $setup.state.current
+        }, {
+          default: vue.withCtx(() => [
+            vue.createVNode(_component_up_steps_item, { title: "手机验证" }),
+            vue.createVNode(_component_up_steps_item, { title: "设置密码" })
+          ]),
+          _: 1
+          /* STABLE */
+        }, 8, ["current"])
+      ]),
+      vue.createVNode(_component_up_form, {
+        model: $setup.form,
+        rules: $setup.rules,
+        ref: "formRef",
+        labelPosition: "top",
+        labelWidth: "200"
+      }, {
+        default: vue.withCtx(() => [
+          $setup.state.current == "0" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 0,
+            label: "手机号",
+            prop: "phone",
+            borderBottom: "",
+            required: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.phone,
+                "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.phone = $event),
+                border: "bottom",
+                type: "number",
+                maxlength: "11",
+                placeholder: "请输入手机号"
+              }, null, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "0" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 1,
+            label: "验证码",
+            prop: "message",
+            borderBottom: "",
+            required: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.message,
+                "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.message = $event),
+                border: "bottom",
+                type: "number",
+                placeholder: "请输入验证码",
+                maxlength: "6"
+              }, {
+                suffix: vue.withCtx(() => [
+                  vue.createVNode(
+                    _component_up_code,
+                    {
+                      seconds: 60,
+                      ref: "uCodeRef",
+                      onChange: $setup.codeChange
+                    },
+                    null,
+                    512
+                    /* NEED_PATCH */
+                  ),
+                  vue.createVNode(_component_up_button, {
+                    plain: "",
+                    onClick: $setup.getCode,
+                    text: $setup.tips,
+                    type: "primary",
+                    size: "mini"
+                  }, null, 8, ["text"])
+                ]),
+                _: 1
+                /* STABLE */
+              }, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "1" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 2,
+            label: "登录密码",
+            prop: "password",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.password,
+                "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.password = $event),
+                border: "bottom",
+                password: $setup.state.password,
+                placeholder: "密码长度8位须包含数字、字母、字符组合",
+                maxlength: "8"
+              }, vue.createSlots({
+                _: 2
+                /* DYNAMIC */
+              }, [
+                $setup.form.password ? {
+                  name: "suffix",
+                  fn: vue.withCtx(() => [
+                    !$setup.state.password ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 0,
+                      name: "eye",
+                      size: "20",
+                      onClick: _cache[2] || (_cache[2] = ($event) => $setup.state.password = !$setup.state.password)
+                    })) : vue.createCommentVNode("v-if", true),
+                    $setup.state.password ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 1,
+                      name: "eye-off",
+                      size: "20",
+                      onClick: _cache[3] || (_cache[3] = ($event) => $setup.state.password = !$setup.state.password)
+                    })) : vue.createCommentVNode("v-if", true)
+                  ]),
+                  key: "0"
+                } : void 0
+              ]), 1032, ["modelValue", "password"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == "1" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
+            key: 3,
+            label: "确认密码",
+            prop: "confirmPassword",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.confirmPassword,
+                "onUpdate:modelValue": _cache[7] || (_cache[7] = ($event) => $setup.form.confirmPassword = $event),
+                border: "bottom",
+                password: $setup.state.cpassword,
+                placeholder: "请输入确认密码",
+                maxlength: "8"
+              }, vue.createSlots({
+                _: 2
+                /* DYNAMIC */
+              }, [
+                $setup.form.confirmPassword ? {
+                  name: "suffix",
+                  fn: vue.withCtx(() => [
+                    !$setup.state.cpassword ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 0,
+                      name: "eye",
+                      size: "20",
+                      onClick: _cache[5] || (_cache[5] = ($event) => $setup.state.cpassword = !$setup.state.cpassword)
+                    })) : vue.createCommentVNode("v-if", true),
+                    $setup.state.cpassword ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                      key: 1,
+                      name: "eye-off",
+                      size: "20",
+                      onClick: _cache[6] || (_cache[6] = ($event) => $setup.state.cpassword = !$setup.state.cpassword)
+                    })) : vue.createCommentVNode("v-if", true)
+                  ]),
+                  key: "0"
+                } : void 0
+              ]), 1032, ["modelValue", "password"])
+            ]),
+            _: 1
+            /* STABLE */
+          })) : vue.createCommentVNode("v-if", true)
+        ]),
+        _: 1
+        /* STABLE */
+      }, 8, ["model", "rules"]),
+      vue.createElementVNode("view", { class: "my-[60px] flex justify-center" }, [
+        vue.createElementVNode("view", { class: "w-[250px]" }, [
+          $setup.state.current == "1" ? (vue.openBlock(), vue.createBlock(_component_up_button, {
+            key: 0,
+            type: "primary",
+            onClick: $setup.onSubmit,
+            shape: "circle"
+          }, {
+            default: vue.withCtx(() => [
+              vue.createTextVNode(" 提交 ")
+            ]),
+            _: 1
+            /* STABLE */
+          })) : (vue.openBlock(), vue.createBlock(_component_up_button, {
+            key: 1,
+            type: "primary",
+            onClick: $setup.onNext,
+            shape: "circle"
+          }, {
+            default: vue.withCtx(() => [
+              vue.createTextVNode(" 下一步 ")
+            ]),
+            _: 1
+            /* STABLE */
+          }))
+        ])
+      ])
+    ]);
+  }
+  const PagesLoginForget = /* @__PURE__ */ _export_sfc(_sfc_main$3, [["render", _sfc_render$2], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/forget.vue"]]);
+  const _sfc_main$2 = {
+    __name: "changePhone",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const formRef = vue.ref(null);
+      const form = vue.reactive({
+        phone: "",
+        message: ""
+      });
+      const rules2 = vue.computed(() => {
+        return {
+          phone: [
+            {
+              type: "string",
+              required: true,
+              message: "请输入用户名/手机号",
+              trigger: ["blur", "change"]
+            },
+            {
+              message: "手机号码不正确",
+              pattern: matchMobile
+            }
+          ],
+          message: [{
+            type: "string",
+            required: true,
+            min: 6,
+            message: "请输入六位验证码",
+            trigger: ["blur", "change"]
+          }]
+        };
+      });
+      const onSubmit = async () => {
+        const valid = await formRef.value.validate();
+        if (valid)
+          uni.showToast({
+            title: "修改成功",
+            icon: "none"
+          });
+      };
+      const tips = vue.ref("");
+      const value2 = vue.ref("");
+      const uCodeRef = vue.ref(null);
+      const codeChange = (text) => {
+        tips.value = text;
+      };
+      const getCode = () => {
+        if (uCodeRef.value.canGetCode) {
+          uni.showLoading({
+            title: "正在获取验证码"
+          });
+          setTimeout(() => {
+            uni.hideLoading();
+            uni.$u.toast("验证码已发送");
+            uCodeRef.value.start();
+          }, 1500);
+        } else {
+          uni.$u.toast("倒计时结束后再发送");
+        }
+      };
+      const __returned__ = { formRef, form, rules: rules2, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
+        return matchMobile;
+      }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$1(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$2);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$1);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_3$2);
+    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "p-[20px]" }, [
+      vue.createVNode(_component_up_form, {
+        labelPosition: "left",
+        model: $setup.form,
+        rules: $setup.rules,
+        ref: "formRef"
+      }, {
+        default: vue.withCtx(() => [
+          vue.createVNode(_component_up_form_item, {
+            label: "",
+            prop: "phone",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.phone,
+                "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.phone = $event),
+                type: "number",
+                border: "bottom",
+                prefixIcon: "account",
+                maxlength: "11",
+                placeholder: "手机号"
+              }, null, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          }),
+          vue.createVNode(_component_up_form_item, {
+            label: "",
+            prop: "message",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.message,
+                "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.message = $event),
+                border: "bottom",
+                prefixIcon: "email",
+                placeholder: "短信验证码",
+                maxlength: "6"
+              }, {
+                suffix: vue.withCtx(() => [
+                  vue.createVNode(
+                    _component_up_code,
+                    {
+                      seconds: 60,
+                      ref: "uCodeRef",
+                      onChange: $setup.codeChange
+                    },
+                    null,
+                    512
+                    /* NEED_PATCH */
+                  ),
+                  vue.createVNode(_component_up_button, {
+                    plain: "",
+                    onClick: $setup.getCode,
+                    text: $setup.tips,
+                    type: "primary",
+                    size: "mini"
+                  }, null, 8, ["text"])
+                ]),
+                _: 1
+                /* STABLE */
+              }, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          })
+        ]),
+        _: 1
+        /* STABLE */
+      }, 8, ["model", "rules"]),
+      vue.createElementVNode("view", { class: "my-[60px] flex justify-center" }, [
+        vue.createElementVNode("view", { class: "w-[250px]" }, [
+          vue.createVNode(_component_up_button, {
+            type: "primary",
+            onClick: $setup.onSubmit,
+            shape: "circle"
+          }, {
+            default: vue.withCtx(() => [
+              vue.createTextVNode(" 提交 ")
+            ]),
+            _: 1
+            /* STABLE */
+          })
+        ])
+      ])
+    ]);
+  }
+  const PagesUserChangePhone = /* @__PURE__ */ _export_sfc(_sfc_main$2, [["render", _sfc_render$1], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/user/changePhone.vue"]]);
+  const _sfc_main$1 = {
+    __name: "index",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const iconObj = vue.ref({
+        "0": "warning-fill",
+        "1": "email-fill",
+        "2": "setting-fill"
+      });
+      const iconClassObj = vue.ref({
+        "0": "bg-[#f00]",
+        "1": "bg-[#ffaa00]",
+        "2": "bg-[#00aaff]"
+      });
+      const list = vue.ref([
+        {
+          name: "告警消息",
+          type: "0"
+        },
+        {
+          name: "提醒通知",
+          type: "1"
+        },
+        {
+          name: "系统消息",
+          type: "2"
+        }
+      ]);
+      const __returned__ = { iconObj, iconClassObj, list, ref: vue.ref };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$6);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      (vue.openBlock(true), vue.createElementBlock(
+        vue.Fragment,
+        null,
+        vue.renderList($setup.list, (item) => {
+          return vue.openBlock(), vue.createElementBlock("view", {
+            class: "m-[10px] rounded-[16px] border border-[#ccc] border-solid flex items-center px-[10px] py-[4px] shadow-black shadow",
+            key: item.type
+          }, [
+            vue.createElementVNode(
+              "view",
+              {
+                class: vue.normalizeClass(["w-[80px] h-[80px] flex justify-center items-center rounded-[8px]", $setup.iconClassObj[item.type]])
+              },
+              [
+                vue.createVNode(_component_u_icon, {
+                  name: $setup.iconObj[item.type],
+                  color: "#fff",
+                  size: "36"
+                }, null, 8, ["name"])
+              ],
+              2
+              /* CLASS */
+            ),
+            vue.createElementVNode("view", { class: "w-[78vw] pl-[10px]" }, [
+              vue.createElementVNode("view", { class: "flex justify-between items-center mb-[10px]" }, [
+                vue.createElementVNode(
+                  "view",
+                  { class: "text-[18px] font-bold" },
+                  vue.toDisplayString(item.name),
+                  1
+                  /* TEXT */
+                ),
+                vue.createElementVNode("view", { class: "text-[13px] text-[#999]" }, " 2024/11/12 12:33 ")
+              ]),
+              vue.createElementVNode("view", { class: "up-line-1" }, " 这是最新消息这是最新消息这是最新消息这是最新消息这是最新消息这是最新消息这是最新消息 ")
+            ])
+          ]);
+        }),
+        128
+        /* KEYED_FRAGMENT */
+      ))
+    ]);
+  }
+  const PagesMessageIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["render", _sfc_render], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/message/index.vue"]]);
   __definePage("pages/login/role", PagesLoginRole);
   __definePage("pages/home/index", PagesHomeIndex);
   __definePage("pages/user/index", PagesUserIndex);
   __definePage("pages/login/index", PagesLoginIndex);
+  __definePage("pages/login/register", PagesLoginRegister);
+  __definePage("pages/login/forget", PagesLoginForget);
+  __definePage("pages/user/changePhone", PagesUserChangePhone);
+  __definePage("pages/message/index", PagesMessageIndex);
   const _sfc_main = {
     onLaunch: function() {
       formatAppLog("log", "at App.vue:4", "App Launch");
@@ -26174,7 +29199,7 @@ Only state can be modified.`);
   let themeType = ["primary", "success", "error", "warning", "info"];
   function setConfig(configs) {
     index.shallowMerge(config, configs.config || {});
-    index.shallowMerge(props$e, configs.props || {});
+    index.shallowMerge(props$p, configs.props || {});
     index.shallowMerge(color, configs.color || {});
     index.shallowMerge(zIndex, configs.zIndex || {});
   }
@@ -26197,7 +29222,7 @@ Only state can be modified.`);
     throttle: throttle$1,
     mixin,
     mpMixin,
-    props: props$e,
+    props: props$p,
     ...index,
     color,
     platform: platform$1
