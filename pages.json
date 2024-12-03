@@ -24,7 +24,7 @@
 			}
 		},
 		{
-			"path": "pages/user/index",
+			"path": "pages/my/index",
 			"style": {
 				"navigationBarTitleText": "我的",
 				"navigationBarBackgroundColor":"#00aaff",
@@ -50,15 +50,119 @@
 			}
 		},
 		{
-			"path": "pages/user/changePhone",
+			"path": "pages/my/changePhone",
 			"style": {
 				"navigationBarTitleText": "变更手机号"
 			}
 		},
 		{
+			"path": "pages/control/index",
+			"style": {
+				"navigationBarTitleText": "管控列表"
+			}
+		}, 
+		{
 			"path": "pages/message/index",
 			"style": {
 				"navigationBarTitleText": "消息"
+			}
+		},
+		{
+			"path": "pages/message/detail",
+			"style": {
+				"navigationBarTitleText": "系统消息"
+			}
+		},
+		{
+			"path": "pages/signIn/signIn",
+			"style": {
+				"navigationBarTitleText": "每日签到",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/signIn/index",
+			"style": {
+				"navigationBarTitleText": "签到记录"
+			}
+		},
+		{
+			"path": "pages/leave/index",
+			"style": {
+				"navigationBarTitleText": "我的请假"
+			}
+		},
+		{
+			"path": "pages/call/index",
+			"style": {
+				"navigationBarTitleText": "我的传唤"
+			}
+		},
+		{
+			"path": "pages/check/index",
+			"style": {
+				"navigationBarTitleText": "我的抽查"
+			}
+		},
+		{
+			"path": "pages/user/case/index",
+			"style": {
+				"navigationBarTitleText": "典型案例"
+			}
+		},
+		{
+			"path": "pages/user/learn/index",
+			"style": {
+				"navigationBarTitleText": "学习答题"
+			}
+		},
+		{
+			"path": "pages/user/law/index",
+			"style": {
+				"navigationBarTitleText": "法律法规"
+			}
+		},
+		{
+			"path": "pages/user/law/detail",
+			"style": {
+				"navigationBarTitleText": "案例详情"
+			}
+		},
+		{
+			"path": "pages/user/activity/index",
+			"style": {
+				"navigationBarTitleText": "活动任务"
+			}
+		},
+		{
+			"path": "pages/user/trace/index",
+			"style": {
+				"navigationBarTitleText": "我的轨迹",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/admin/exceptionReport/index",
+			"style": {
+				"navigationBarTitleText": "异常报告"
+			}
+		},
+		{
+			"path": "pages/admin/touchWarn/index",
+			"style": {
+				"navigationBarTitleText": "同案接触告警"
+			}
+		},
+		{
+			"path": "pages/admin/appeal/index",
+			"style": {
+				"navigationBarTitleText": "申诉管理"
+			}
+		},
+		{
+			"path": "pages/admin/publish/index",
+			"style": {
+				"navigationBarTitleText": "任务管理"
 			}
 		},
 	],
@@ -68,24 +172,31 @@
 			"borderStyle": "black",
 			"backgroundColor": "#ffffff",
 			"list": [{
-				"pagePath": "pages/home/index",
-				"text": "首页",
-				"iconPath": "static/icon/home.png",
-				"selectedIconPath": "static/icon/home_sel.png"
+				"pagePath": "pages/home/index"
+				// "text": "首页",
+				// "iconPath": "static/icon/home.png",
+				// "selectedIconPath": "static/icon/home_sel.png"
 	
 			}, 
 			{
-				"pagePath": "pages/message/index",
-				"text": "消息",
-				"iconPath": "static/icon/message.png",
-				"selectedIconPath": "static/icon/message_sel.png"
+				"pagePath": "pages/message/index"
+				// "text": "消息",
+				// "iconPath": "static/icon/message.png",
+				// "selectedIconPath": "static/icon/message_sel.png"
 				
 			}, 
 			{
-				"pagePath": "pages/user/index",
-				"text": "我的",
-				"iconPath": "static/icon/my.png",
-				"selectedIconPath": "static/icon/my_sel.png"
+				"pagePath": "pages/control/index"
+				// "text": "管控列表",
+				// "iconPath": "static/icon/message.png",
+				// "selectedIconPath": "static/icon/message_sel.png"
+				
+			}, 
+			{
+				"pagePath": "pages/my/index"
+				// "text": "我的",
+				// "iconPath": "static/icon/my.png",
+				// "selectedIconPath": "static/icon/my_sel.png"
 			}]
 		},
 	"globalStyle": {

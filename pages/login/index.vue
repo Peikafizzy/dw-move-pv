@@ -65,6 +65,7 @@
 		matchMobile,
 		matchPassword
 	} from '@/utils/regExp.js'
+	import { useUserStore } from '@/stores/modules/user'
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
@@ -73,6 +74,7 @@
 		ref,
 		computed
 	} from 'vue';
+	const userStore = useUserStore()
 	const loginForm = ref(null); //登录
 	const form = reactive({
 		phone: '',
@@ -99,20 +101,18 @@
 				},
 			],
 			password: [{
-					type: 'string',
-					required: true,
-					message: '请输入密码',
-					trigger: ['blur', 'change'],
-				},
-			],
+				type: 'string',
+				required: true,
+				message: '请输入密码',
+				trigger: ['blur', 'change'],
+			}, ],
 			message: [{
-					type: 'string',
-					required: true,
-					min:6,
-					message: '请输入六位验证码',
-					trigger: ['blur', 'change'],
-				},
-			]
+				type: 'string',
+				required: true,
+				min: 6,
+				message: '请输入六位验证码',
+				trigger: ['blur', 'change'],
+			}, ]
 		}
 	})
 	const toRole = () => {
@@ -133,8 +133,9 @@
 	const onSubmit = async () => {
 		const valid = await loginForm.value.validate();
 		if (valid)
+			userStore.userInfo.type = state.type
 			uni.switchTab({
-				url: '/pages/home/index'
+				url: '/pages/home/index' 
 			})
 	}
 	const toScan = () => {
@@ -146,6 +147,7 @@
 		});
 	}
 	onLoad((e) => {
+		console.log(e.type);
 		state.type = e.type
 	})
 	const tips = ref('');

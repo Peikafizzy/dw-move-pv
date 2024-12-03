@@ -1,8 +1,6 @@
 <template>
 	<view class="">
-		<up-avatar :src="url" :size="size" :shape="shape" @click="state.show =true"></up-avatar>
-		<up-action-sheet :actions="state.actList" title="上传头像" :show="state.show" cancelText="取消"
-			@close="state.show =false"></up-action-sheet>
+		<up-avatar :src="url" :size="size" :shape="shape" @click="openImagePicker"></up-avatar>
 	</view>
 </template>
 
@@ -12,7 +10,7 @@
 	} from 'vue';
 	import defaultImg from '@/static/image/defaultPeople.png'
 	const props = defineProps({
-		url:{
+		url: {
 			type: String,
 			default: defaultImg
 		},
@@ -28,11 +26,27 @@
 	const state = reactive({
 		show: false,
 		actList: [{
-			name: '从相册选择'
+			name: '从相册选择',
+			key: '0'
 		}, {
-			name: '拍照'
+			name: '拍照',
+			key: '1'
 		}]
 	})
+
+	const openImagePicker = () => {
+		uni.chooseImage({
+			count: 1, // 默认选择一张图片
+			success: function(res) {
+				const tempFilePaths = res.tempFilePaths;
+				console.log('选择的图片路径：', tempFilePaths[0]);
+				// 这里可以进一步的处理图片，如上传等
+			},
+			fail: function(err) {
+				console.log('打开相册失败', err);
+			}
+		});
+	}
 </script>
 
 <style>

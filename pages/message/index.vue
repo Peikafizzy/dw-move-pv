@@ -1,7 +1,7 @@
 <template>
 	<view class="">
 		<view class="m-[10px] rounded-[16px] border border-[#ccc] border-solid flex items-center px-[10px] py-[4px] shadow-black shadow" v-for="item in list"
-			:key="item.type">
+			:key="item.type" @click="toDetail(item)">
 			<view class="w-[80px] h-[80px] flex justify-center items-center rounded-[8px]" :class="iconClassObj[item.type]">
 				<u-icon :name="iconObj[item.type]" color="#fff" size="36"></u-icon>
 			</view>
@@ -19,6 +19,7 @@
 				</view>
 			</view>
 		</view>
+		<Tabbar :type="userStore.userInfo.type"></Tabbar>
 	</view>
 </template>
 
@@ -26,6 +27,11 @@
 	import {
 		ref
 	} from 'vue';
+	import Tabbar from '@/components/Tabbar';
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const iconObj = ref({
 		'0': 'warning-fill',
 		'1': 'email-fill',
@@ -49,6 +55,11 @@
 			type: '2'
 		},
 	])
+	const toDetail=(item)=>{
+		uni.navigateTo({
+			url:'/pages/message/detail?type='+item.type
+		})
+	} 
 </script>
 
 <style>

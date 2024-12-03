@@ -57,7 +57,8 @@
           "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
           "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
           "<uses-feature android:name=\"android.hardware.camera\"/>",
-          "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
+          "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
         ]
       },
       "apple": {
@@ -116,6 +117,12 @@
           "text": "首页",
           "iconPath": "/static/icon/home.png",
           "selectedIconPath": "/static/icon/home_sel.png"
+        },
+        {
+          "pagePath": "pages/message/index",
+          "text": "消息",
+          "iconPath": "/static/icon/message.png",
+          "selectedIconPath": "/static/icon/message_sel.png"
         },
         {
           "pagePath": "pages/user/index",

@@ -5,7 +5,7 @@ export const useUserStore = defineStore({
   id: "geeker-user",
   state: () => ({
     token: "",
-    userInfo: { name: '',email:'',avatar:'' }
+    userInfo: { name: '',email:'',avatar:'',type:'' }
   }),
   getters: {},
   actions: {

@@ -8,6 +8,8 @@ export const useGlobalStore = defineStore({
   state: () => ({
     // 布局模式 (纵向：vertical | 经典：classic | 横向：transverse | 分栏：columns)
     layout: "vertical",
+	// 当前tabbar
+	selectTab:'0',
     // element 组件大小
     assemblySize: "default",
     // 当前系统语言

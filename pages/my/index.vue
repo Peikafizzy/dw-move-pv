@@ -21,6 +21,7 @@
 		<view class="w-[300px] my-[20px]">
 			<up-button shape="circle" color="#333" @click="logout">退出登录</up-button>
 		</view>
+		<Tabbar :type="userStore.userInfo.type"></Tabbar>
 	</view>
 </template>
 
@@ -30,7 +31,12 @@
 		ref,
 		computed
 	} from 'vue';
+	import Tabbar from '@/components/Tabbar';
 	import uploadImg from '@/components/uploadImg';
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const info = ref({
 		url: '@/static/icon/people.png'
 	})
@@ -39,7 +45,7 @@
 	})
 	const changePhone = ()=>{
 		uni.navigateTo({
-			url:'/pages/user/changePhone'
+			url:'/pages/my/changePhone'
 		})
 	}
 	const logout = () => {
@@ -47,6 +53,7 @@
 			content: '是否退出登录',
 			success(res) {
 				if (res.confirm) {
+					
 					uni.reLaunch({
 						url: '/pages/login/index'
 					})
