@@ -4,7 +4,8 @@
   "dayjs": "^1.11.13",
   "pinia": "~2.0.28",
   "pinia-plugin-persistedstate": "^4.1.1",
-  "vant": "^4.9.9"
+  "vant": "^4.9.9",
+  "yarn": "^1.22.22"
  },
  "devDependencies": {
   "prettier": "^3.3.3",

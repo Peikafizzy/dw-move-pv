@@ -170,7 +170,7 @@
 	};
 </script>
 
-<style lang="less">
+<style lang="scss">
 	:deep(.u-icon__icon) {
 		color: #00aaff !important;
 	}

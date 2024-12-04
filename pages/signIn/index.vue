@@ -1,7 +1,7 @@
 <template>
 	<view class="">
 		<up-sticky>
-			<view class="flex gap-10 px-[10px] bg-white">
+			<view class="flex gap-10 py-[4px] px-[10px] bg-white">
 				<up-datetime-picker hasInput v-model="searchFrom.beginTime" title="开始时间" mode="datetime"
 					placeholder="开始时间"></up-datetime-picker>
 				<up-datetime-picker hasInput v-model="searchFrom.endTime" title="结束时间" mode="datetime"

@@ -54,7 +54,7 @@
 		<view class="fixed right-[10px] bottom-[100px]">
 			<u-icon name="question-circle-fill" size="36" @click="state.videoShow=true"></u-icon>
 		</view>
-		<view class="overlay" v-if="state.videoShow">
+		<view class="overlay" v-if="state.videoShow" @click="state.videoShow=false">
 			<view class="relative font-bold ">
 				<u-icon name="close" class="absolute right-0 top-0 z-20" size="20" color="#fff"
 					@click="state.videoShow=false"></u-icon>
