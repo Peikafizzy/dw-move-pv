@@ -143,14 +143,11 @@
 .bottom-\[100px\] {
   bottom: 100px
 }
+.bottom-\[50px\] {
+  bottom: 50px
+}
 .right-0 {
   right: 0
-}
-.right-5 {
-  right: 0.15625rem
-}
-.right-8 {
-  right: 0.25rem
 }
 .right-\[10px\] {
   right: 10px
@@ -158,14 +155,8 @@
 .top-0 {
   top: 0
 }
-.right-\[-5px\] {
-  right: -5px
-}
-.top-\[-5px\] {
-  top: -5px
-}
-.bottom-\[50px\] {
-  bottom: 50px
+.bottom-\[10px\] {
+  bottom: 10px
 }
 .z-10 {
   z-index: 10
@@ -175,6 +166,9 @@
 }
 .m-\[10px\] {
   margin: 10px
+}
+.m-\[16px\] {
+  margin: 16px
 }
 .mx-\[10px\] {
   margin-left: 10px;
@@ -192,19 +186,40 @@
   margin-top: 1.25rem;
   margin-bottom: 1.25rem
 }
-.my-\[60px\] {
-  margin-top: 60px;
-  margin-bottom: 60px
-}
 .my-\[5px\] {
   margin-top: 5px;
   margin-bottom: 5px
 }
+.my-\[60px\] {
+  margin-top: 60px;
+  margin-bottom: 60px
+}
+.my-\[4px\] {
+  margin-top: 4px;
+  margin-bottom: 4px
+}
+.my-\[6px\] {
+  margin-top: 6px;
+  margin-bottom: 6px
+}
+.my-\[16px\] {
+  margin-top: 16px;
+  margin-bottom: 16px
+}
 .mb-\[10px\] {
   margin-bottom: 10px
 }
+.mb-\[15px\] {
+  margin-bottom: 15px
+}
 .mb-\[20px\] {
   margin-bottom: 20px
+}
+.ml-\[10px\] {
+  margin-left: 10px
+}
+.mr-\[10px\] {
+  margin-right: 10px
 }
 .mt-\[10px\] {
   margin-top: 10px
@@ -212,20 +227,23 @@
 .mt-\[12px\] {
   margin-top: 12px
 }
-.mt-\[40px\] {
-  margin-top: 40px
-}
 .mt-\[20px\] {
   margin-top: 20px
 }
-.mb-\[15px\] {
-  margin-bottom: 15px
+.mt-\[40px\] {
+  margin-top: 40px
 }
-.mr-\[10px\] {
-  margin-right: 10px
+.mt-\[50px\] {
+  margin-top: 50px
+}
+.mt-\[60px\] {
+  margin-top: 60px
 }
 .box-border {
   box-sizing: border-box
+}
+.block {
+  display: block
 }
 .flex {
   display: flex
@@ -242,35 +260,29 @@
 .h-\[250px\] {
   height: 250px
 }
-.h-\[80px\] {
-  height: 80px
-}
-.h-full {
-  height: 100%
-}
-.h-\[800px\] {
-  height: 800px
-}
-.h-\[80vh\] {
-  height: 80vh
-}
-.h-\[60px\] {
-  height: 60px
-}
-.h-\[70px\] {
-  height: 70px
-}
 .h-\[400px\] {
   height: 400px
 }
-.h-\[30px\] {
-  height: 30px
-}
-.h-\[76px\] {
-  height: 76px
+.h-\[4px\] {
+  height: 4px
 }
 .h-\[72px\] {
   height: 72px
+}
+.h-\[80px\] {
+  height: 80px
+}
+.h-\[2px\] {
+  height: 2px
+}
+.h-0 {
+  height: 0
+}
+.h-\[42px\] {
+  height: 42px
+}
+.h-\[450px\] {
+  height: 450px
 }
 .w-\[100px\] {
   width: 100px
@@ -281,6 +293,12 @@
 .w-\[300px\] {
   width: 300px
 }
+.w-\[4px\] {
+  width: 4px
+}
+.w-\[72px\] {
+  width: 72px
+}
 .w-\[78vw\] {
   width: 78vw
 }
@@ -290,17 +308,17 @@
 .w-full {
   width: 100%
 }
-.w-\[200px\] {
-  width: 200px
+.w-\[2px\] {
+  width: 2px
 }
-.w-\[60px\] {
-  width: 60px
+.w-0 {
+  width: 0
 }
-.w-\[76px\] {
-  width: 76px
+.w-\[90\%\] {
+  width: 90%
 }
-.w-\[72px\] {
-  width: 72px
+.w-\[42px\] {
+  width: 42px
 }
 .flex-1 {
   flex: 1 1 0%
@@ -320,14 +338,17 @@
 .justify-between {
   justify-content: space-between
 }
+.gap-10 {
+  gap: 0.3125rem
+}
 .gap-3 {
   gap: 0.09375rem
 }
-.gap-6 {
-  gap: 0.1875rem
+.gap-16 {
+  gap: 0.5rem
 }
-.gap-10 {
-  gap: 0.3125rem
+.overflow-hidden {
+  overflow: hidden
 }
 .rounded-\[10px\] {
   border-radius: 10px
@@ -338,14 +359,17 @@
 .rounded-\[20rpx\] {
   border-radius: 0.625rem
 }
+.rounded-\[2px\] {
+  border-radius: 2px
+}
+.rounded-\[4px\] {
+  border-radius: 4px
+}
 .rounded-\[8px\] {
   border-radius: 8px
 }
 .rounded-\[6px\] {
   border-radius: 6px
-}
-.rounded-\[4px\] {
-  border-radius: 4px
 }
 .rounded-b-\[24px\] {
   border-bottom-right-radius: 24px;
@@ -358,11 +382,18 @@
 .border {
   border-width: 1px
 }
-.border-b {
-  border-bottom-width: 1px
+.border-2 {
+  border-width: 2px
+}
+.border-\[4px\] {
+  border-width: 4px
 }
 .border-solid {
   border-style: solid
+}
+.border-\[\#2979ff\] {
+  --tw-border-opacity: 1;
+  border-color: rgb(41 121 255 / var(--tw-border-opacity, 1))
 }
 .border-\[\#ccc\] {
   --tw-border-opacity: 1;
@@ -376,6 +407,10 @@
   --tw-bg-opacity: 1;
   background-color: rgb(0 170 255 / var(--tw-bg-opacity, 1))
 }
+.bg-\[\#FFF5F4\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 245 244 / var(--tw-bg-opacity, 1))
+}
 .bg-\[\#f00\] {
   --tw-bg-opacity: 1;
   background-color: rgb(255 0 0 / var(--tw-bg-opacity, 1))
@@ -384,53 +419,28 @@
   --tw-bg-opacity: 1;
   background-color: rgb(255 170 0 / var(--tw-bg-opacity, 1))
 }
-.bg-white {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
-}
-.bg-\[\#000\2c 50\] {
-  background-color: #000,50
-}
-.bg-\[\#000\/50\] {
-  background-color: #000/50
-}
-.bg-\[\#000\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1))
-}
 .bg-blue-600 {
   --tw-bg-opacity: 1;
   background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1))
 }
-.bg-\[\#f7a3a3\] {
+.bg-white {
   --tw-bg-opacity: 1;
-  background-color: rgb(247 163 163 / var(--tw-bg-opacity, 1))
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
 }
-.bg-\[\#cda49b\] {
+.bg-\[\#0ec7ff\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(205 164 155 / var(--tw-bg-opacity, 1))
+  background-color: rgb(14 199 255 / var(--tw-bg-opacity, 1))
 }
-.bg-\[\#cda7a7\] {
+.bg-\[\#59fcfe\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(205 167 167 / var(--tw-bg-opacity, 1))
+  background-color: rgb(89 252 254 / var(--tw-bg-opacity, 1))
 }
-.bg-\[\#cdbfbd\] {
+.bg-\[\#24e5e5\] {
   --tw-bg-opacity: 1;
-  background-color: rgb(205 191 189 / var(--tw-bg-opacity, 1))
-}
-.bg-\[\#cd6868\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(205 104 104 / var(--tw-bg-opacity, 1))
-}
-.bg-\[\#FFF5F4\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(255 245 244 / var(--tw-bg-opacity, 1))
+  background-color: rgb(36 229 229 / var(--tw-bg-opacity, 1))
 }
 .bg-opacity-50 {
   --tw-bg-opacity: 0.5
-}
-.bg-opacity-20 {
-  --tw-bg-opacity: 0.2
 }
 .p-\[10px\] {
   padding: 10px
@@ -447,17 +457,14 @@
 .p-\[20rpx\] {
   padding: 0.625rem
 }
+.p-\[2px\] {
+  padding: 2px
+}
 .p-\[40px\] {
   padding: 40px
 }
 .p-\[8px\] {
   padding: 8px
-}
-.p-\[4px\] {
-  padding: 4px
-}
-.p-\[2px\] {
-  padding: 2px
 }
 .px-\[10px\] {
   padding-left: 10px;
@@ -467,9 +474,21 @@
   padding-left: 40px;
   padding-right: 40px
 }
+.px-\[4px\] {
+  padding-left: 4px;
+  padding-right: 4px
+}
+.py-\[10px\] {
+  padding-top: 10px;
+  padding-bottom: 10px
+}
 .py-\[20px\] {
   padding-top: 20px;
   padding-bottom: 20px
+}
+.py-\[2px\] {
+  padding-top: 2px;
+  padding-bottom: 2px
 }
 .py-\[4px\] {
   padding-top: 4px;
@@ -479,26 +498,52 @@
   padding-top: 5px;
   padding-bottom: 5px
 }
-.px-\[4px\] {
-  padding-left: 4px;
-  padding-right: 4px
+.py-\[6px\] {
+  padding-top: 6px;
+  padding-bottom: 6px
 }
-.py-\[10px\] {
-  padding-top: 10px;
-  padding-bottom: 10px
+.px-\[20px\] {
+  padding-left: 20px;
+  padding-right: 20px
 }
-.py-\[2px\] {
-  padding-top: 2px;
-  padding-bottom: 2px
+.px-\[8px\] {
+  padding-left: 8px;
+  padding-right: 8px
+}
+.py-\[12px\] {
+  padding-top: 12px;
+  padding-bottom: 12px
+}
+.px-\[16px\] {
+  padding-left: 16px;
+  padding-right: 16px
 }
 .pl-\[10px\] {
   padding-left: 10px
 }
+.pr-\[10px\] {
+  padding-right: 10px
+}
 .pt-\[20px\] {
   padding-top: 20px
 }
-.pr-\[10px\] {
-  padding-right: 10px
+.pt-\[50px\] {
+  padding-top: 50px
+}
+.pt-\[60px\] {
+  padding-top: 60px
+}
+.pt-\[100px\] {
+  padding-top: 100px
+}
+.pt-\[70px\] {
+  padding-top: 70px
+}
+.pt-\[10px\] {
+  padding-top: 10px
+}
+.pt-\[16px\] {
+  padding-top: 16px
 }
 .text-center {
   text-align: center
@@ -512,21 +557,37 @@
 .text-\[13px\] {
   font-size: 13px
 }
+.text-\[16px\] {
+  font-size: 16px
+}
 .text-\[18px\] {
   font-size: 18px
 }
 .text-\[20px\] {
   font-size: 20px
 }
-.text-\[16px\] {
-  font-size: 16px
-}
 .font-bold {
   font-weight: 700
+}
+.text-\[\#0055ff\] {
+  --tw-text-opacity: 1;
+  color: rgb(0 85 255 / var(--tw-text-opacity, 1))
 }
 .text-\[\#00aaff\] {
   --tw-text-opacity: 1;
   color: rgb(0 170 255 / var(--tw-text-opacity, 1))
+}
+.text-\[\#333\] {
+  --tw-text-opacity: 1;
+  color: rgb(51 51 51 / var(--tw-text-opacity, 1))
+}
+.text-\[\#55aaff\] {
+  --tw-text-opacity: 1;
+  color: rgb(85 170 255 / var(--tw-text-opacity, 1))
+}
+.text-\[\#666\] {
+  --tw-text-opacity: 1;
+  color: rgb(102 102 102 / var(--tw-text-opacity, 1))
 }
 .text-\[\#999\] {
   --tw-text-opacity: 1;
@@ -536,32 +597,25 @@
   --tw-text-opacity: 1;
   color: rgb(204 204 204 / var(--tw-text-opacity, 1))
 }
-.text-white {
-  --tw-text-opacity: 1;
-  color: rgb(255 255 255 / var(--tw-text-opacity, 1))
-}
-.text-\[\#55aaff\] {
-  --tw-text-opacity: 1;
-  color: rgb(85 170 255 / var(--tw-text-opacity, 1))
-}
-.text-\[\#0055ff\] {
-  --tw-text-opacity: 1;
-  color: rgb(0 85 255 / var(--tw-text-opacity, 1))
-}
-.text-\[\#666\] {
-  --tw-text-opacity: 1;
-  color: rgb(102 102 102 / var(--tw-text-opacity, 1))
-}
-.text-\[\#333\] {
-  --tw-text-opacity: 1;
-  color: rgb(51 51 51 / var(--tw-text-opacity, 1))
-}
 .text-\[\#f00\] {
   --tw-text-opacity: 1;
   color: rgb(255 0 0 / var(--tw-text-opacity, 1))
 }
-.opacity-50 {
-  opacity: 0.5
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+.text-\[\#aaa\] {
+  --tw-text-opacity: 1;
+  color: rgb(170 170 170 / var(--tw-text-opacity, 1))
+}
+.text-\[\#eee\] {
+  --tw-text-opacity: 1;
+  color: rgb(238 238 238 / var(--tw-text-opacity, 1))
+}
+.text-\[\#ffaa00\] {
+  --tw-text-opacity: 1;
+  color: rgb(255 170 0 / var(--tw-text-opacity, 1))
 }
 .shadow {
   --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
@@ -574,6 +628,9 @@
 }
 .blur {
   --tw-blur: blur(8px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+.filter {
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
 }
 .u-line-1,

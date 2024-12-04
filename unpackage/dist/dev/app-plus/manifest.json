@@ -5,7 +5,7 @@
     "iPad"
   ],
   "id": "__UNI__A28A5A0",
-  "name": "非羁押数字监管平台",
+  "name": "非羁押监管平台",
   "version": {
     "name": "1.0.0",
     "code": "100"
@@ -17,6 +17,9 @@
     "url": ""
   },
   "permissions": {
+    "VideoPlayer": {},
+    "Camera": {},
+    "Barcode": {},
     "UniNView": {
       "description": "UniNView原生渲染"
     }
@@ -34,6 +37,7 @@
     },
     "popGesture": "close",
     "launchwebview": {
+      "render": "always",
       "id": "1",
       "kernel": "WKWebview"
     },
@@ -57,8 +61,7 @@
           "<uses-permission android:name=\"android.permission.WAKE_LOCK\"/>",
           "<uses-permission android:name=\"android.permission.FLASHLIGHT\"/>",
           "<uses-feature android:name=\"android.hardware.camera\"/>",
-          "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>",
-          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>"
+          "<uses-permission android:name=\"android.permission.WRITE_SETTINGS\"/>"
         ]
       },
       "apple": {
@@ -78,15 +81,9 @@
     "statusbar": {
       "immersed": "supportedDevice",
       "style": "dark",
-      "background": "#F8F8F8"
+      "background": "#FFFFFF"
     },
     "allowsInlineMediaPlayback": true,
-    "safearea": {
-      "background": "#ffffff",
-      "bottom": {
-        "offset": "auto"
-      }
-    },
     "uni-app": {
       "control": "uni-v3",
       "vueVersion": "3",
@@ -100,40 +97,6 @@
       "webView": {
         "minUserAgentVersion": "49.0"
       }
-    },
-    "tabBar": {
-      "position": "bottom",
-      "color": "#D5D5D5",
-      "selectedColor": "#2E3092",
-      "borderStyle": "rgba(0,0,0,0.4)",
-      "blurEffect": "none",
-      "fontSize": "10px",
-      "iconWidth": "24px",
-      "spacing": "3px",
-      "height": "50px",
-      "list": [
-        {
-          "pagePath": "pages/home/index",
-          "text": "首页",
-          "iconPath": "/static/icon/home.png",
-          "selectedIconPath": "/static/icon/home_sel.png"
-        },
-        {
-          "pagePath": "pages/message/index",
-          "text": "消息",
-          "iconPath": "/static/icon/message.png",
-          "selectedIconPath": "/static/icon/message_sel.png"
-        },
-        {
-          "pagePath": "pages/user/index",
-          "text": "我的",
-          "iconPath": "/static/icon/my.png",
-          "selectedIconPath": "/static/icon/my_sel.png"
-        }
-      ],
-      "backgroundColor": "#ffffff",
-      "selectedIndex": 0,
-      "shown": true
     }
   },
   "launch_path": "__uniappview.html"

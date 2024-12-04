@@ -105,6 +105,27 @@
 			}
 		},
 		{
+			"path": "pages/leave/list",
+			"style": {
+				"navigationBarTitleText": "待处理请假",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/call/list",
+			"style": {
+				"navigationBarTitleText": "我的传唤",
+				"navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/check/list",
+			"style": {
+				"navigationBarTitleText": "我的抽查",
+				"navigationStyle": "custom"
+			}
+		},
+		{
 			"path": "pages/user/case/index",
 			"style": {
 				"navigationBarTitleText": "典型案例"
@@ -164,45 +185,45 @@
 			"style": {
 				"navigationBarTitleText": "任务管理"
 			}
-		},
+		}
 	],
-	"tabBar": {
-			"color": "#D5D5D5",
-			"selectedColor": "#2E3092",
-			"borderStyle": "black",
-			"backgroundColor": "#ffffff",
-			"list": [{
-				"pagePath": "pages/home/index"
-				// "text": "首页",
-				// "iconPath": "static/icon/home.png",
-				// "selectedIconPath": "static/icon/home_sel.png"
+	// "tabBar": {
+	// 		"color": "#D5D5D5",
+	// 		"selectedColor": "#2E3092",
+	// 		"borderStyle": "black",
+	// 		"backgroundColor": "#ffffff",
+	// 		"list": [{
+	// 			"pagePath": "pages/home/index"
+	// 			// "text": "首页",
+	// 			// "iconPath": "static/icon/home.png",
+	// 			// "selectedIconPath": "static/icon/home_sel.png"
 	
-			}, 
-			{
-				"pagePath": "pages/message/index"
-				// "text": "消息",
-				// "iconPath": "static/icon/message.png",
-				// "selectedIconPath": "static/icon/message_sel.png"
+	// 		}, 
+	// 		{
+	// 			"pagePath": "pages/message/index"
+	// 			// "text": "消息",
+	// 			// "iconPath": "static/icon/message.png",
+	// 			// "selectedIconPath": "static/icon/message_sel.png"
 				
-			}, 
-			{
-				"pagePath": "pages/control/index"
-				// "text": "管控列表",
-				// "iconPath": "static/icon/message.png",
-				// "selectedIconPath": "static/icon/message_sel.png"
+	// 		}, 
+	// 		{
+	// 			"pagePath": "pages/control/index"
+	// 			// "text": "管控列表",
+	// 			// "iconPath": "static/icon/message.png",
+	// 			// "selectedIconPath": "static/icon/message_sel.png"
 				
-			}, 
-			{
-				"pagePath": "pages/my/index"
-				// "text": "我的",
-				// "iconPath": "static/icon/my.png",
-				// "selectedIconPath": "static/icon/my_sel.png"
-			}]
-		},
+	// 		}, 
+	// 		{
+	// 			"pagePath": "pages/my/index"
+	// 			// "text": "我的",
+	// 			// "iconPath": "static/icon/my.png",
+	// 			// "selectedIconPath": "static/icon/my_sel.png"
+	// 		}]
+	// 	},
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
 		"navigationBarTitleText": "uni-app",
-		"navigationBarBackgroundColor": "#F8F8F8",
+		"navigationBarBackgroundColor": "#FFFFFF",
 		"backgroundColor": "#F8F8F8"
 	},
 	"uniIdRouter": {}

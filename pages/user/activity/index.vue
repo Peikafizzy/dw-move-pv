@@ -1,13 +1,13 @@
 <template>
 	<view class="">
 		<view
-			class="relative text-[#666] text-[13px] bg-white rounded-[4px] border border-[#ccc] border-solid m-[10px] p-[10px]"
+			class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
 			v-for="item in list" :key="item">
 			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 				{{state.statusObj[item.type]}}
 			</view>
-			<view class="font-bold text-[16px] text-[#333]">
+			<view class="font-bold text-[18px] text-[#333]">
 				{{item.name}}
 			</view>
 			<view class="my-[10px]">
@@ -32,21 +32,21 @@
 		ref
 	} from 'vue';
 	const list = ref([{
-			name: '符合东方世界对方',
+			name: '前往养老院进行志愿活动',
 			time: '2024/11/22 11:11:11',
 			duration: '7',
 			admin:'陈正',
 			type: '0'
 		},
 		{
-			name: '符合东方世界对方',
+			name: '前往养老院进行志愿活动',
 			time: '2024/11/22 11:11:11',
 			duration: '7',
 			admin:'陈正',
 			type: '1'
 		},
 		{
-			name: '符合东方世界对方',
+			name: '前往养老院进行志愿活动',
 			time: '2024/11/22 11:11:11',
 			duration: '7',
 			admin:'陈正',

@@ -13,7 +13,7 @@
 			</template>
 		</up-navbar>
 		<image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[400px]"></image>
-		<view class="text-center my-[10px] font-bold text-[16px]">
+		<view class="text-center my-[10px] font-bold text-[18px]">
 			报警记录({{list.length}})
 		</view>
 		<view class="p-[15px]" v-for="item in list" :key="item">
@@ -67,7 +67,7 @@
 	}
 	const toRecord = () =>{
 		uni.navigateTo({
-			url:'/pages/signIn/index'
+			url:'/pages/admin/appeal/index'
 		})
 	}
 </script>

@@ -3,10 +3,10 @@
 		<view class="">
 			<image src="../../static/logo.png" mode="" class="w-[100px] h-[100px] my-[20px]"></image>
 			<view class="text-[20px]">
-				非羁押数字监管平台
+				非羁押监管平台
 			</view>
 			<view class="">
-				{{`非羁押${state.type=='1'?'':'管理'}人员`}}
+				{{`非羁押${userStore.userInfo.type=='1'?'':'管理'}人员`}}
 			</view>
 			<up-form labelPosition="left" :model="form" :rules="rules" ref="loginForm">
 				<up-form-item label="" prop="phone" borderBottom>
@@ -43,13 +43,13 @@
 				</view>
 			</up-form>
 			<view class="my-[20px] flex justify-center">
-				<view class="w-[250px]">
+				<view class="w-[250px] mt-[40px]">
 					<up-button type="primary" @click="onSubmit" shape="circle">
 						登录
 					</up-button>
 				</view>
 			</view>
-			<view class="text-[#00aaff] my-[20px]" @click="toRegister" v-if="state.type=='1'">
+			<view class="text-[#00aaff] my-[20px]" @click="toRegister" v-if="userStore.userInfo.type=='1'">
 				注册
 			</view>
 			<view class="text-[#00aaff]" @click="toRole">
@@ -65,15 +65,14 @@
 		matchMobile,
 		matchPassword
 	} from '@/utils/regExp.js'
-	import { useUserStore } from '@/stores/modules/user'
-	import {
-		onLoad
-	} from '@dcloudio/uni-app'
 	import {
 		reactive,
 		ref,
 		computed
 	} from 'vue';
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
 	const userStore = useUserStore()
 	const loginForm = ref(null); //登录
 	const form = reactive({
@@ -84,7 +83,6 @@
 	const state = reactive({
 		password: true,
 		message: false,
-		type: 0,
 	})
 
 	const rules = computed(() => {
@@ -133,9 +131,8 @@
 	const onSubmit = async () => {
 		const valid = await loginForm.value.validate();
 		if (valid)
-			userStore.userInfo.type = state.type
-			uni.switchTab({
-				url: '/pages/home/index' 
+			uni.reLaunch({
+				url: '/pages/home/index'
 			})
 	}
 	const toScan = () => {
@@ -146,10 +143,6 @@
 			}
 		});
 	}
-	onLoad((e) => {
-		console.log(e.type);
-		state.type = e.type
-	})
 	const tips = ref('');
 	const value = ref('');
 	const uCodeRef = ref(null);

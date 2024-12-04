@@ -5,13 +5,20 @@
  * @return persist
  * */
 const piniaPersistConfig = (key, paths) => {
-  const persist = {
-    key,
-    storage: localStorage,
-    // storage: sessionStorage,
-    paths
-  };
-  return persist;
+	const persist = {
+		key,
+		storage: {
+			setItem(key, value) {
+				uni.setStorageSync(key, value)
+			},
+			getItem(key) {
+				return uni.getStorageSync(key)
+			},
+		},
+		// storage: sessionStorage,
+		paths
+	};
+	return persist;
 };
 
 export default piniaPersistConfig;

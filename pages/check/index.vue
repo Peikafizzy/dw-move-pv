@@ -1,17 +1,18 @@
 <template>
 	<view class="">
+		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]" v-if="userStore.userInfo.type=='0'"></up-search>
 		<view
-			class="relative text-[#666] text-[13px] bg-white rounded-[4px] border border-[#ccc] border-solid m-[10px] p-[10px] flex items-center"
+			class="relative text-[#666] bg-white rounded-[4px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
 			v-for="item in list" :key="item">
-			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]" v-if="userStore.userInfo.type == '1'"
 				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 				{{state.statusObj[item.type]}}
 			</view>
 			<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
 			<view class="flex-1">
-				<view >
-					<text class="font-bold text-[16px] text-[#333]">{{item.name}}</text>	
-					<text> (民警)</text>
+				<view>
+					<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
+					<text v-if="userStore.userInfo.type=='1'"> (民警)</text>
 				</view>
 				<view class="my-[10px]">
 					抽查时间：{{item.time}}
@@ -31,28 +32,36 @@
 		reactive,
 		ref
 	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const list = ref([{
-			name: '符合东方世界对方',
+			name: '张伟',
 			time: '2024/11/22 11:11:11',
 			duration: '7',
-			address:'厦门检察院',
+			address: '厦门检察院',
 			type: '0'
 		},
 		{
-			name: '符合东方世界对方',
+			name: '张伟',
 			time: '2024/11/22 11:11:11',
 			duration: '7',
-			address:'厦门检察院',
+			address: '厦门检察院',
 			type: '1'
 		},
 		{
-			name: '符合东方世界对方',
+			name: '张伟',
 			time: '2024/11/22 11:11:11',
 			duration: '7',
-			address:'厦门检察院',
+			address: '厦门检察院',
 			type: '2'
 		},
 	])
+	const keyword = ref('')
 	const state = reactive({
 		colorObj: {
 			'0': '#ffaa00',
@@ -69,11 +78,17 @@
 			'1': '已处理',
 			'2': '已超时'
 		},
-		scoreObj:{
+		scoreObj: {
 			'0': '30分后超时',
 			'1': '正常 +5分',
 			'2': '已超时 -5分'
 		}
+	})
+	onLoad(() => {
+		if (userStore.userInfo.type == '0')
+			uni.setNavigationBarTitle({
+				title: '抽查记录'
+			});
 	})
 </script>
 

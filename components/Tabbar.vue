@@ -21,9 +21,19 @@
 		computed
 	} from 'vue';
 	const changeTab = (item) => {
-		uni.switchTab({
-			url: item.path
-		})
+		const pages = getCurrentPages(); // 获取当前页面栈
+		const currentPage = pages[pages.length - 1]; // 获取当前页面实例
+		const {
+			route
+		} = currentPage; // 获取当前页面的路径和参数
+		// let currentWebview = currentPage.$getAppWebview()
+		// currentWebview.setStyle({
+		// 	popGesture: 'none'
+		// })
+		if (!item.path.includes(route))
+			uni.reLaunch({
+				url: item.path
+			})
 		globalStore.setGlobalState('selectTab', item.name)
 		// setTimeout(() => {
 		// }, 500)

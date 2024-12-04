@@ -3,13 +3,14 @@
 		<view class="text-white text-center">
 			请选择您的身份
 		</view>
-		<view class="bg-white p-[20rpx] rounded-[20rpx] my-[40rpx] text-center" @click="toLogin(0)">
-			<view class="text-[20px] font-bold"> 非羁押管理人员 </view>
-			<view class="text-[#999]"> 进入非羁押管理人员端 </view>
-		</view>
-		<view class="bg-white p-[20rpx] rounded-[20rpx] text-center" @click="toLogin(1)">
+		
+		<view class="bg-white p-[20px] rounded-[10px] my-[20px] text-center" @click="toLogin(1)">
 			<view class="text-[20px] font-bold"> 非羁押人员 </view>
-			<view class="text-[#999]"> 进入非羁押人员端 </view>
+			<view class="text-[#999] my-[10px] text-[13px]"> 进入非羁押人员端 </view>
+		</view>
+		<view class="bg-white p-[20px] rounded-[10px]  text-center" @click="toLogin(0)">
+			<view class="text-[20px] font-bold"> 民警/检察官/法官 </view>
+			<view class="text-[#999] my-[10px] text-[13px]"> 进入民警/检察官/法官端 </view>
 		</view>
 	</view>
 </template>
@@ -18,20 +19,28 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
-	import { ref,computed } from 'vue';
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	import {
+		ref,
+		computed
+	} from 'vue';
+	const userStore = useUserStore()
 	const toLogin = (type) => {
+		userStore.userInfo.type = type
 		uni.navigateTo({
-			url: "/pages/login/index?type="+type,
+			url: "/pages/login/index",
 		});
 	};
 	const pageHeight = ref(0)
-	onLoad(()=>{
+	onLoad(() => {
 		uni.getSystemInfo({
 			success: (e) => {
 				pageHeight.value = e.windowHeight
 			}
 		})
-	}) 
+	})
 </script>
 
 <style></style>

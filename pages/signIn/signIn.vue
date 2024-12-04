@@ -12,14 +12,14 @@
 				</view>
 			</template>
 		</up-navbar>
-		<image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[400px]"></image>
+		<image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[450px]"></image>
 		<view class="text-center flex flex-col items-center mt-[20px]">
 			<up-steps :current="list.length" activeIcon="checkmark-circle-fill" direction="column"
-				activeColor="#969799">
+				activeColor="#00aaff">
 				<up-steps-item :title="item.time" v-for="item in list" :key="item" iconSize="20"></up-steps-item>
 			</up-steps>
-			<view class="w-[250px]">
-				<up-button type="primary" text="签到" shape="circle" disabled></up-button>
+			<view class="w-[250px] mt-[60px]">
+				<up-button type="primary" text="13:00:00 签到" shape="circle" disabled></up-button>
 				<view class="text-[#999] text-[13px] mt-[10px]">今日你还未签到</view>
 			</view>
 		</view>
@@ -31,16 +31,13 @@
 		ref
 	} from 'vue';
 	const list = ref([{
-			time: '08:00:00 ~ 11:00:00'
+			time: ' 第一次 08:00:00 ~ 11:00:00'
 		},
 		{
-			time: '08:00:00 ~ 11:00:00'
+			time: '第二次 11:00:00 ~ 13:00:00'
 		},
 		{
-			time: '08:00:00 ~ 11:00:00'
-		},
-		{
-			time: '08:00:00 ~ 11:00:00'
+			time: '第三次 13:00:00 ~ 14:00:00'
 		},
 	])
 	const back = () =>{
@@ -58,6 +55,7 @@
 <style lang="scss" scoped>
 	:deep(.u-steps-item__content--column) {
 		margin-top: 0px !important;
-		padding-bottom: 16px !important;
+		padding-bottom: 24px !important;
+		font-size: 14px;
 	}
 </style>
