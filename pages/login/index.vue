@@ -130,10 +130,12 @@
 	}
 	const onSubmit = async () => {
 		const valid = await loginForm.value.validate();
-		if (valid)
+		if (valid) {
+			userStore.setToken('143423424')
 			uni.reLaunch({
 				url: '/pages/home/index'
 			})
+		}
 	}
 	const toScan = () => {
 		uni.scanCode({

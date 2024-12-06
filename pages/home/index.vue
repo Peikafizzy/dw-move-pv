@@ -84,8 +84,11 @@
 	const userStore = useUserStore()
 	const state = reactive({
 		videoShow: false,
+		info:''
 	})
 	const fullIcon = (type) => {
+		state.info = uni.getSystemInfoSync()
+		// console.log(uni.getSystemInfoSync());
 		return '../../static/icon/' + type + '.png'
 	}
 	const menuList = computed(() => {

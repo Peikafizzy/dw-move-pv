@@ -1,34 +1,36 @@
 <template>
 	<view class="">
-		<view
-			class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-			v-for="item in list" :key="item">
-			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-				{{state.statusObj[item.type]}}
-			</view>
-			<view class="font-bold text-[18px] text-[#333]">
-				{{item.name}}
-			</view>
-			<view class="my-[10px]">
-				{{item.time}}
-			</view>
-			<view class="my-[5px]">
-				开始时间：{{item.time}}
-			</view>
-			<view class="my-[5px]">
-				结束时间：{{item.time}}
-			</view>
-			<view class="my-[5px]">
-				时长：{{item.duration}}小时
-			</view>
-			<view class="text-[#ffaa00]" v-if="userStore.userInfo.type =='1'&&item.type=='0'">
-				余飞处理中
+		<view class="pb-[50px]">
+			<view
+				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
+				v-for="item in list" :key="item" @click="toDetail">
+				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
+					{{state.statusObj[item.type]}}
+				</view>
+				<view class="font-bold text-[18px] text-[#333]">
+					{{item.name}}
+				</view>
+				<view class="my-[10px]">
+					{{item.time}}
+				</view>
+				<view class="my-[5px]">
+					开始时间：{{item.time}}
+				</view>
+				<view class="my-[5px]">
+					结束时间：{{item.time}}
+				</view>
+				<view class="my-[5px]">
+					时长：{{item.duration}}小时
+				</view>
+				<view class="text-[#ffaa00]" v-if="userStore.userInfo.type =='1'&&item.type=='0'">
+					余飞处理中
+				</view>
 			</view>
 		</view>
-		<view class="fixed bottom-[50px] w-full" v-if="userStore.userInfo.type=='1'">
+		<view class="fixed bottom-0 w-full" v-if="userStore.userInfo.type=='1'">
 			<view class="px-[20px]">
-				<up-button type="primary" text="请假申请" shape="square"></up-button>
+				<up-button type="primary" text="请假申请" shape="square" @click="toApply"></up-button>
 			</view>
 		</view>
 	</view>
@@ -82,6 +84,16 @@
 			'2': '已拒绝'
 		}
 	})
+	const toApply = () =>{
+		uni.navigateTo({
+			url:'/pages/leave/apply'
+		})
+	}
+	const toDetail = () =>{
+		uni.navigateTo({
+			url:'/pages/leave/detail'
+		})
+	}
 	onLoad(() => {
 		if (userStore.userInfo.type == '0')
 			uni.setNavigationBarTitle({

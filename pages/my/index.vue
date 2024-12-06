@@ -22,11 +22,10 @@
 			<up-cell size="large" title="活动/禁止区域" value="详情" :border="false" isLink v-if="cellAuth('1')"></up-cell>
 		</up-cell-group>
 		<view class="w-[300px] mt-[40px]">
-			<up-button shape="circle" color="#333" @click="show=true">退出登录</up-button>
+			<up-button shape="circle" color="#333" @click="logout">退出登录</up-button>
 		</view>
+		
 		<Tabbar :type="userStore.userInfo.type"></Tabbar>
-		<up-modal :show="show" title="是否退出登录" @cancel="show=false" :showCancelButton="true" content=''
-			@confirm="logout"></up-modal>
 	</view>
 </template>
 
@@ -54,15 +53,21 @@
 			url: '/pages/my/changePhone'
 		})
 	}
-	const show = ref(false)
 	const cellAuth = (type) => {
 		return type == userStore.userInfo.type
 	}
 	const logout = () => {
-		globalStore.setGlobalState('selectTab', '0')
-		show.value = false
-		uni.reLaunch({
-			url: '/pages/login/index'
+		uni.showModal({
+			content: '是否退出登录',
+			success(res) {
+				if (res.confirm) {
+					uni.reLaunch({
+						url: '/pages/login/index'
+					})
+					userStore.setToken('')
+					globalStore.setGlobalState('selectTab', '0')
+				}
+			}
 		})
 	}
 </script>

@@ -93,6 +93,18 @@
 			}
 		},
 		{
+			"path": "pages/leave/apply",
+			"style": {
+				"navigationBarTitleText": "请假申请"
+			}
+		},
+		{
+			"path": "pages/leave/detail",
+			"style": {
+				"navigationBarTitleText": "请假详情"
+			}
+		},
+		{
 			"path": "pages/call/index",
 			"style": {
 				"navigationBarTitleText": "我的传唤"
@@ -132,7 +144,25 @@
 			}
 		},
 		{
+			"path": "pages/user/case/detail",
+			"style": {
+				"navigationBarTitleText": "案例详情"
+			}
+		},
+		{
 			"path": "pages/user/learn/index",
+			"style": {
+				"navigationBarTitleText": "学习答题"
+			}
+		},
+		{
+			"path": "pages/user/learn/answer",
+			"style": {
+				"navigationBarTitleText": "学习答题"
+			}
+		},
+		{
+			"path": "pages/user/learn/result",
 			"style": {
 				"navigationBarTitleText": "学习答题"
 			}

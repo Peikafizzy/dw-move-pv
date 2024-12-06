@@ -140,8 +140,14 @@
 .relative {
   position: relative
 }
+.bottom-0 {
+  bottom: 0
+}
 .bottom-\[100px\] {
   bottom: 100px
+}
+.bottom-\[10px\] {
+  bottom: 10px
 }
 .bottom-\[50px\] {
   bottom: 50px
@@ -154,9 +160,6 @@
 }
 .top-0 {
   top: 0
-}
-.bottom-\[10px\] {
-  bottom: 10px
 }
 .z-10 {
   z-index: 10
@@ -178,13 +181,13 @@
   margin-top: 10px;
   margin-bottom: 10px
 }
+.my-\[16px\] {
+  margin-top: 16px;
+  margin-bottom: 16px
+}
 .my-\[20px\] {
   margin-top: 20px;
   margin-bottom: 20px
-}
-.my-\[40rpx\] {
-  margin-top: 1.25rem;
-  margin-bottom: 1.25rem
 }
 .my-\[5px\] {
   margin-top: 5px;
@@ -194,17 +197,17 @@
   margin-top: 60px;
   margin-bottom: 60px
 }
-.my-\[4px\] {
-  margin-top: 4px;
-  margin-bottom: 4px
-}
 .my-\[6px\] {
   margin-top: 6px;
   margin-bottom: 6px
 }
-.my-\[16px\] {
-  margin-top: 16px;
-  margin-bottom: 16px
+.my-\[40px\] {
+  margin-top: 40px;
+  margin-bottom: 40px
+}
+.my-\[30px\] {
+  margin-top: 30px;
+  margin-bottom: 30px
 }
 .mb-\[10px\] {
   margin-bottom: 10px
@@ -233,23 +236,29 @@
 .mt-\[40px\] {
   margin-top: 40px
 }
-.mt-\[50px\] {
-  margin-top: 50px
-}
 .mt-\[60px\] {
   margin-top: 60px
 }
+.mt-\[50px\] {
+  margin-top: 50px
+}
+.mt-\[80px\] {
+  margin-top: 80px
+}
+.mb-\[50px\] {
+  margin-bottom: 50px
+}
 .box-border {
   box-sizing: border-box
-}
-.block {
-  display: block
 }
 .flex {
   display: flex
 }
 .grid {
   display: grid
+}
+.h-0 {
+  height: 0
 }
 .h-\[100px\] {
   height: 100px
@@ -263,8 +272,11 @@
 .h-\[400px\] {
   height: 400px
 }
-.h-\[4px\] {
-  height: 4px
+.h-\[42px\] {
+  height: 42px
+}
+.h-\[450px\] {
+  height: 450px
 }
 .h-\[72px\] {
   height: 72px
@@ -272,17 +284,8 @@
 .h-\[80px\] {
   height: 80px
 }
-.h-\[2px\] {
-  height: 2px
-}
-.h-0 {
-  height: 0
-}
-.h-\[42px\] {
-  height: 42px
-}
-.h-\[450px\] {
-  height: 450px
+.w-0 {
+  width: 0
 }
 .w-\[100px\] {
   width: 100px
@@ -293,8 +296,8 @@
 .w-\[300px\] {
   width: 300px
 }
-.w-\[4px\] {
-  width: 4px
+.w-\[42px\] {
+  width: 42px
 }
 .w-\[72px\] {
   width: 72px
@@ -307,18 +310,6 @@
 }
 .w-full {
   width: 100%
-}
-.w-\[2px\] {
-  width: 2px
-}
-.w-0 {
-  width: 0
-}
-.w-\[90\%\] {
-  width: 90%
-}
-.w-\[42px\] {
-  width: 42px
 }
 .flex-1 {
   flex: 1 1 0%
@@ -344,32 +335,20 @@
 .gap-3 {
   gap: 0.09375rem
 }
-.gap-16 {
-  gap: 0.5rem
-}
-.overflow-hidden {
-  overflow: hidden
-}
 .rounded-\[10px\] {
   border-radius: 10px
 }
 .rounded-\[16px\] {
   border-radius: 16px
 }
-.rounded-\[20rpx\] {
-  border-radius: 0.625rem
-}
-.rounded-\[2px\] {
-  border-radius: 2px
-}
 .rounded-\[4px\] {
   border-radius: 4px
 }
-.rounded-\[8px\] {
-  border-radius: 8px
-}
 .rounded-\[6px\] {
   border-radius: 6px
+}
+.rounded-\[8px\] {
+  border-radius: 8px
 }
 .rounded-b-\[24px\] {
   border-bottom-right-radius: 24px;
@@ -381,9 +360,6 @@
 }
 .border {
   border-width: 1px
-}
-.border-2 {
-  border-width: 2px
 }
 .border-\[4px\] {
   border-width: 4px
@@ -411,6 +387,10 @@
   --tw-bg-opacity: 1;
   background-color: rgb(255 245 244 / var(--tw-bg-opacity, 1))
 }
+.bg-\[\#eee\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 238 238 / var(--tw-bg-opacity, 1))
+}
 .bg-\[\#f00\] {
   --tw-bg-opacity: 1;
   background-color: rgb(255 0 0 / var(--tw-bg-opacity, 1))
@@ -427,17 +407,9 @@
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
 }
-.bg-\[\#0ec7ff\] {
+.bg-blue-500 {
   --tw-bg-opacity: 1;
-  background-color: rgb(14 199 255 / var(--tw-bg-opacity, 1))
-}
-.bg-\[\#59fcfe\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(89 252 254 / var(--tw-bg-opacity, 1))
-}
-.bg-\[\#24e5e5\] {
-  --tw-bg-opacity: 1;
-  background-color: rgb(36 229 229 / var(--tw-bg-opacity, 1))
+  background-color: rgb(59 130 246 / var(--tw-bg-opacity, 1))
 }
 .bg-opacity-50 {
   --tw-bg-opacity: 0.5
@@ -454,14 +426,14 @@
 .p-\[20px\] {
   padding: 20px
 }
-.p-\[20rpx\] {
-  padding: 0.625rem
-}
 .p-\[2px\] {
   padding: 2px
 }
 .p-\[40px\] {
   padding: 40px
+}
+.p-\[6px\] {
+  padding: 6px
 }
 .p-\[8px\] {
   padding: 8px
@@ -470,6 +442,14 @@
   padding-left: 10px;
   padding-right: 10px
 }
+.px-\[16px\] {
+  padding-left: 16px;
+  padding-right: 16px
+}
+.px-\[20px\] {
+  padding-left: 20px;
+  padding-right: 20px
+}
 .px-\[40px\] {
   padding-left: 40px;
   padding-right: 40px
@@ -477,10 +457,6 @@
 .px-\[4px\] {
   padding-left: 4px;
   padding-right: 4px
-}
-.py-\[10px\] {
-  padding-top: 10px;
-  padding-bottom: 10px
 }
 .py-\[20px\] {
   padding-top: 20px;
@@ -502,21 +478,15 @@
   padding-top: 6px;
   padding-bottom: 6px
 }
-.px-\[20px\] {
-  padding-left: 20px;
-  padding-right: 20px
+.py-\[10px\] {
+  padding-top: 10px;
+  padding-bottom: 10px
 }
-.px-\[8px\] {
-  padding-left: 8px;
-  padding-right: 8px
+.pb-\[24px\] {
+  padding-bottom: 24px
 }
-.py-\[12px\] {
-  padding-top: 12px;
-  padding-bottom: 12px
-}
-.px-\[16px\] {
-  padding-left: 16px;
-  padding-right: 16px
+.pb-\[50px\] {
+  padding-bottom: 50px
 }
 .pl-\[10px\] {
   padding-left: 10px
@@ -524,26 +494,17 @@
 .pr-\[10px\] {
   padding-right: 10px
 }
-.pt-\[20px\] {
-  padding-top: 20px
-}
-.pt-\[50px\] {
-  padding-top: 50px
-}
-.pt-\[60px\] {
-  padding-top: 60px
-}
-.pt-\[100px\] {
-  padding-top: 100px
-}
-.pt-\[70px\] {
-  padding-top: 70px
-}
 .pt-\[10px\] {
   padding-top: 10px
 }
 .pt-\[16px\] {
   padding-top: 16px
+}
+.pt-\[20px\] {
+  padding-top: 20px
+}
+.pt-\[70px\] {
+  padding-top: 70px
 }
 .text-center {
   text-align: center
@@ -569,6 +530,9 @@
 .font-bold {
   font-weight: 700
 }
+.font-normal {
+  font-weight: 400
+}
 .text-\[\#0055ff\] {
   --tw-text-opacity: 1;
   color: rgb(0 85 255 / var(--tw-text-opacity, 1))
@@ -593,29 +557,24 @@
   --tw-text-opacity: 1;
   color: rgb(153 153 153 / var(--tw-text-opacity, 1))
 }
-.text-\[\#ccc\] {
+.text-\[\#eee\] {
   --tw-text-opacity: 1;
-  color: rgb(204 204 204 / var(--tw-text-opacity, 1))
+  color: rgb(238 238 238 / var(--tw-text-opacity, 1))
 }
 .text-\[\#f00\] {
   --tw-text-opacity: 1;
   color: rgb(255 0 0 / var(--tw-text-opacity, 1))
 }
+.text-\[\#ffaa00\] {
+  --tw-text-opacity: 1;
+  color: rgb(255 170 0 / var(--tw-text-opacity, 1))
+}
 .text-white {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1))
 }
-.text-\[\#aaa\] {
-  --tw-text-opacity: 1;
-  color: rgb(170 170 170 / var(--tw-text-opacity, 1))
-}
-.text-\[\#eee\] {
-  --tw-text-opacity: 1;
-  color: rgb(238 238 238 / var(--tw-text-opacity, 1))
-}
-.text-\[\#ffaa00\] {
-  --tw-text-opacity: 1;
-  color: rgb(255 170 0 / var(--tw-text-opacity, 1))
+.text-\[bg-\[\#00aaff\]\] {
+  color: bg-[#00aaff]
 }
 .shadow {
   --tw-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);

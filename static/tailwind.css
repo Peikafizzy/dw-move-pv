@@ -197,6 +197,16 @@
   margin-bottom: 6px
 }
 
+.my-\[40px\] {
+  margin-top: 40px;
+  margin-bottom: 40px
+}
+
+.my-\[30px\] {
+  margin-top: 30px;
+  margin-bottom: 30px
+}
+
 .mb-\[10px\] {
   margin-bottom: 10px
 }
@@ -235,6 +245,18 @@
 
 .mt-\[60px\] {
   margin-top: 60px
+}
+
+.mt-\[50px\] {
+  margin-top: 50px
+}
+
+.mt-\[80px\] {
+  margin-top: 80px
+}
+
+.mb-\[50px\] {
+  margin-bottom: 50px
 }
 
 .box-border {
@@ -420,6 +442,11 @@
   background-color: rgb(255 245 244 / var(--tw-bg-opacity, 1))
 }
 
+.bg-\[\#eee\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(238 238 238 / var(--tw-bg-opacity, 1))
+}
+
 .bg-\[\#f00\] {
   --tw-bg-opacity: 1;
   background-color: rgb(255 0 0 / var(--tw-bg-opacity, 1))
@@ -438,6 +465,11 @@
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
+}
+
+.bg-blue-500 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(59 130 246 / var(--tw-bg-opacity, 1))
 }
 
 .bg-opacity-50 {
@@ -466,6 +498,10 @@
 
 .p-\[40px\] {
   padding: 40px
+}
+
+.p-\[6px\] {
+  padding: 6px
 }
 
 .p-\[8px\] {
@@ -522,6 +558,19 @@
   padding-bottom: 6px
 }
 
+.py-\[10px\] {
+  padding-top: 10px;
+  padding-bottom: 10px
+}
+
+.pb-\[24px\] {
+  padding-bottom: 24px
+}
+
+.pb-\[50px\] {
+  padding-bottom: 50px
+}
+
 .pl-\[10px\] {
   padding-left: 10px
 }
@@ -544,18 +593,6 @@
 
 .pt-\[70px\] {
   padding-top: 70px
-}
-
-.pb-\[50px\] {
-  padding-bottom: 50px
-}
-
-.pb-\[24px\] {
-  padding-bottom: 24px
-}
-
-.pb-\[\] {
-  padding-bottom: 
 }
 
 .text-center {
@@ -588,6 +625,10 @@
 
 .font-bold {
   font-weight: 700
+}
+
+.font-normal {
+  font-weight: 400
 }
 
 .text-\[\#0055ff\] {
@@ -638,6 +679,10 @@
 .text-white {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1))
+}
+
+.text-\[bg-\[\#00aaff\]\] {
+  color: bg-[#00aaff]
 }
 
 .shadow {

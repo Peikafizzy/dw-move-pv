@@ -28,7 +28,7 @@
 	const toDetail = () =>{
 		console.log(134);
 		uni.navigateTo({
-			url:'/pages/law/detail'
+			url:'/pages/user/case/detail'
 		})
 	}
 </script>
