@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-navbar title="我的抽查">
+		<up-navbar title="我的抽查" placeholder>
 			<template #left>
 				<view class="u-nav-slot flex">
 					<up-icon name="arrow-left" size="19" @click="back"></up-icon>
@@ -12,11 +12,11 @@
 				</view>
 			</template>
 		</up-navbar>
-		<view class="pt-[70px]">
+		<view>
 			<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]"></up-search>
 			<view
 				class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] pb-[24px] flex items-center"
-				v-for="item in list" :key="item">
+				v-for="item in list" :key="item" @click="toDeal">
 				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
 				<view class="flex-1">
 					<view>
@@ -37,6 +37,8 @@
 				</view>
 			</view>
 		</view>
+		<up-modal :show="state.show" title="是否开始抽查" @cancel="state.show=false" :showCancelButton="true" content=''
+		            @confirm="onStart"></up-modal>
 	</view>
 </template>
 
@@ -87,12 +89,22 @@
 		scoreObj: {
 			'1': '开始抽查',
 			'2': '结束抽查'
-		}
+		},
+		show:false
 	})
 	const back = () => {
 		uni.navigateBack({
 			delta: 1
 		})
+	}
+	const toDeal = () =>{
+		// state.show =true
+		uni.navigateTo({
+			url: '/pages/check/finish'
+		})
+	}
+	const onStart = ()=>{
+		state.show =false
 	}
 	const toRecord = () => {
 		uni.navigateTo({

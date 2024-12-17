@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-navbar title="待处理请假">
+		<up-navbar title="待处理请假" placeholder>
 			<template #left>
 				<view class="u-nav-slot flex">
 					<up-icon name="arrow-left" size="19" @click="back"></up-icon>
@@ -12,7 +12,7 @@
 				</view>
 			</template>
 		</up-navbar>
-		<view class="pt-[70px]">
+		<view>
 			<view
 				class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
 				v-for="item in list" :key="item">

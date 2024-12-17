@@ -3,7 +3,7 @@
 		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]"></up-search>
 		<view
 			class="relative text-[#666] bg-white rounded-[4px] border border-[#ccc] border-solid m-[10px] p-[10px] flex items-center"
-			v-for="item in list" :key="item">
+			v-for="item in list" :key="item" @click="state.toArchives">
 			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 				{{state.statusObj[item.type]}}
@@ -21,8 +21,12 @@
 				</view>
 			</view>
 			<view class="flex gap-10 absolute right-[10px] bottom-[10px]">
-				<up-icon name="../../static/icon/local.png" size="24"></up-icon>
-				<up-icon name="../../static/icon/qrcode.png" size="24"></up-icon>
+				<view class="">
+					<up-icon name="../../static/icon/local.png" size="24"></up-icon>
+				</view>
+				<view class="" @click.stop="state.toCode">
+					<up-icon name="../../static/icon/qrcode.png" size="24"></up-icon>
+				</view>
 			</view>
 		</view>
 		<Tabbar :type="userStore.userInfo.type"></Tabbar>
@@ -42,20 +46,20 @@
 	const keyword = ref('')
 	const list = ref([{
 			name: '张三',
-			phone:'1355435435',
-			event:'交通肇事罪',
+			phone: '1355435435',
+			event: '交通肇事罪',
 			type: '0'
 		},
 		{
 			name: '张三',
-			phone:'1355435435',
-			event:'交通肇事罪',
+			phone: '1355435435',
+			event: '交通肇事罪',
 			type: '1'
 		},
 		{
 			name: '张三',
-			phone:'1355435435',
-			event:'交通肇事罪',
+			phone: '1355435435',
+			event: '交通肇事罪',
 			type: '2'
 		},
 	])
@@ -74,6 +78,16 @@
 			'0': '未开始监管',
 			'1': '监管结束',
 			'2': '监管中'
+		},
+		toArchives() {
+			uni.navigateTo({
+				url: '/pages/control/archives'
+			})
+		},
+		toCode() {
+			uni.navigateTo({
+				url: '/pages/control/qrcode'
+			})
 		}
 	})
 </script>

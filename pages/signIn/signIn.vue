@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-navbar title="每日签到">
+		<!-- <up-navbar title="每日签到" placeholder="">
 			<template #left>
 				<view class="u-nav-slot flex">
 					<up-icon name="arrow-left" size="19" @click="back"></up-icon>
@@ -11,9 +11,15 @@
 					签到记录
 				</view>
 			</template>
-		</up-navbar>
-		<image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[450px]"></image>
-		<view class="text-center flex flex-col items-center mt-[20px]">
+		</up-navbar> -->
+		<!-- <image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[450px]"></image> -->
+		<view class="h-[50vh] overflow-hidden">
+			<Map />
+		</view>
+		<view class="text-center flex flex-col items-center mt-[20px] relative">
+			<view class="text-[#55aaff] absolute text-[13px] bottom-[60px] right-[10px] w-[36px] h-[36px] rounded-[26px] bg-white p-[8px]" @click="toRecord">
+				签到记录
+			</view>
 			<up-steps :current="list.length" activeIcon="checkmark-circle-fill" direction="column"
 				activeColor="#00aaff">
 				<up-steps-item :title="item.time" v-for="item in list" :key="item" iconSize="20"></up-steps-item>
@@ -27,6 +33,7 @@
 </template>
 
 <script setup>
+	import Map from '../map/index'
 	import {
 		ref
 	} from 'vue';

@@ -1,25 +1,19 @@
 {
-  "hash": "e1602f69",
-  "configHash": "ec86a64b",
-  "lockfileHash": "f97889d7",
-  "browserHash": "ebce9213",
+  "hash": "b864db20",
+  "configHash": "dba4aaf3",
+  "lockfileHash": "afb2bd08",
+  "browserHash": "a82197b9",
   "optimized": {
     "pinia-plugin-persistedstate": {
       "src": "../../../../../node_modules/pinia-plugin-persistedstate/dist/index.js",
       "file": "pinia-plugin-persistedstate.js",
-      "fileHash": "361562c4",
-      "needsInterop": false
-    },
-    "vant": {
-      "src": "../../../../../node_modules/vant/es/index.mjs",
-      "file": "vant.js",
-      "fileHash": "c159f341",
+      "fileHash": "d7a92646",
       "needsInterop": false
     },
     "dayjs/esm/index": {
       "src": "../../../../../node_modules/dayjs/esm/index.js",
       "file": "dayjs_esm_index.js",
-      "fileHash": "9b7fe7ea",
+      "fileHash": "7a5c07be",
       "needsInterop": false
     }
   },

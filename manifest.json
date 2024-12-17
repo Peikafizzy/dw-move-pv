@@ -20,7 +20,10 @@
         "modules" : {
             "VideoPlayer" : {},
             "Camera" : {},
-            "Barcode" : {}
+            "Barcode" : {},
+            "Maps" : {},
+            "Geolocation" : {},
+            "FacialRecognitionVerify" : {}
         },
         /* 应用发布信息 */
         "distribute" : {
@@ -49,10 +52,42 @@
                 "dSYMs" : false
             },
             /* SDK配置 */
-            "sdkConfigs" : {}
+            "sdkConfigs" : {
+                "maps" : {
+                    "amap" : {
+                        "name" : "amapis3jKhMU",
+                        "appkey_ios" : "1b26964df358c90ef81d647a3249c5ff",
+                        "appkey_android" : "1b26964df358c90ef81d647a3249c5ff"
+                    }
+                },
+                "geolocation" : {
+                    "amap" : {
+                        "name" : "amapis3jKhMU",
+                        "__platform__" : [ "android" ],
+                        "appkey_ios" : "1b26964df358c90ef81d647a3249c5ff",
+                        "appkey_android" : "1b26964df358c90ef81d647a3249c5ff"
+                    }
+                }
+            }
         },
         "uniStatistics" : {
             "enable" : false
+        },
+        "nativePlugins" : {
+            "DC-WBH5FaceVerifyService" : {
+                "__plugin_info__" : {
+                    "name" : "DC-WBH5FaceVerifyService",
+                    "description" : "WB H5 FACEVERIFY SDK uni-app 插件",
+                    "platforms" : "Android",
+                    "url" : "",
+                    "android_package_name" : "",
+                    "ios_bundle_id" : "",
+                    "isCloud" : false,
+                    "bought" : -1,
+                    "pid" : "",
+                    "parameters" : {}
+                }
+            }
         }
     },
     /* 快应用特有相关 */
@@ -77,5 +112,16 @@
     "uniStatistics" : {
         "enable" : false
     },
-    "vueVersion" : "3"
+    "vueVersion" : "3",
+    "h5" : {
+        "sdkConfigs" : {
+            "maps" : {
+                "amap" : {
+                    "key" : "81f624b19b5944c81c52d1abfe60c304",
+                    "securityJsCode" : "dd944daf18b2ebd85cbaa3023d424603",
+                    "serviceHost" : ""
+                }
+            }
+        }
+    }
 }

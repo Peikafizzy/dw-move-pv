@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-navbar title="我的传唤" ref="navRef">
+		<up-navbar title="我的传唤" ref="navRef" placeholder>
 			<template #left>
 				<view class="u-nav-slot flex">
 					<up-icon name="arrow-left" size="19" @click="back"></up-icon>
@@ -12,10 +12,10 @@
 				</view>
 			</template>
 		</up-navbar>
-		<view class="pt-[70px]">
+		<view class="pb-[50px]">
 			<view
 				class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-				v-for="item in list" :key="item">
+				v-for="item in list" :key="item" @click="toDetail(item)">
 				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 					{{state.statusObj[item.type]}}
@@ -39,9 +39,9 @@
 				</view>
 			</view>
 		</view>
-		<view class="fixed bottom-[50px] w-full ">
+		<view class="fixed bottom-0 w-full ">
 			<view class="px-[20px]">
-				<up-button type="primary" text="发起传唤" shape="square"></up-button>
+				<up-button type="primary" text="发起传唤" shape="square" @click="toAdd"></up-button>
 			</view>
 		</view>
 	</view>
@@ -79,6 +79,11 @@
 	])
 	const marginTop = ref('')
 	const navRef = ref('')
+	const toAdd = () =>{
+		uni.navigateTo({
+			url:'/pages/call/add'
+		})
+	}
 	const state = reactive({
 		colorObj: {
 			'0': '#ffaa00',
@@ -99,6 +104,11 @@
 	const back = () => {
 		uni.navigateBack({
 			delta: 1
+		})
+	}
+	const toDetail = ()=>{
+		uni.navigateTo({
+			url:'/pages/call/detail'
 		})
 	}
 	const toRecord = () => {

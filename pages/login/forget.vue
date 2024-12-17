@@ -59,7 +59,6 @@
 		matchMobile,
 		matchPassword
 	} from '@/utils/regExp.js'
-	import uploadImg from '@/components/uploadImg';
 	import {
 		reactive,
 		ref,

@@ -5,7 +5,7 @@
 		<view class="pb-[50px]">
 			<view
 				class="relative flex-1 text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-				v-for="item in list" :key="item">
+				v-for="item in list" :key="item" @click="toDetail()">
 				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 					{{state.statusObj[item.type]}}
@@ -32,7 +32,7 @@
 		</view>
 		<view class="fixed bottom-0 w-full ">
 			<view class="px-[20px]">
-				<up-button type="primary" text="新建任务" shape="square"></up-button>
+				<up-button type="primary" text="新建任务" shape="square" @click="toPublish"></up-button>
 			</view>
 		</view>
 	</view>
@@ -93,6 +93,16 @@
 			'1': '已结束',
 		}
 	})
+	const toDetail = () =>{
+		uni.navigateTo({
+			url:'/pages/user/activity/detail'
+		})
+	}
+	const toPublish = () =>{
+		uni.navigateTo({
+			url:'/pages/admin/publish/publish'
+		})
+	}
 	const keyword = ref('')
 </script>
 

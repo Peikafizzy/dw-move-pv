@@ -6,7 +6,7 @@
 					<view class="">
 						张三
 					</view>
-					<view class="text-[#0055ff] font-normal">
+					<view class="text-[#0055ff] font-normal" @click="state.toArchives">
 						查看
 					</view>
 				</view>
@@ -22,7 +22,7 @@
 						厦门市集美区
 					</view>
 					<view class="text-[#0055ff] font-normal">
-						<u-icon name="../../static/icon/guide.png" size="24"></u-icon>
+						<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap"></u-icon>
 					</view>
 				</view>
 			</template>
@@ -32,7 +32,7 @@
 		<Description label="审批时间" value="2024/11/11 11/11" />
 		<Description label="审批结果" value="同意" />
 		<Description label="审批意见" value="这个是审批意见审批意见审批意见审批意见审批意见" />
-		<Description label="审批意见">
+		<Description label="审批意见" bold>
 			<template #value>
 				<view class="font-normal">
 					<up-textarea v-model="state.opinion" placeholder="请输入审批意见" count maxlength="200"></up-textarea>
@@ -52,7 +52,17 @@
 	} from 'vue';
 	import Description from '@/components/Description';
 	const state = reactive({
-		opinion: ''
+		opinion: '',
+		toArchives(){
+			uni.navigateTo({
+				url:'/pages/control/archives'
+			})
+		},
+		toMap(){
+			uni.navigateTo({
+				url:'/pages/map/index'
+			})
+		}
 	})
 </script>
 

@@ -1,5 +1,5 @@
 <template>
-	<view class="p-[16px]">
+	<view class="p-[16px] bg-white">
 		<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
 			<up-form-item label="申请类型" prop="applyType" borderBottom>
 				<up-input v-model="form.applyType" readonly border="bottom"></up-input>
@@ -13,8 +13,8 @@
 					placeholder="请选择结束时间"></up-datetime-picker>
 			</up-form-item>
 			<up-form-item label="目的地" prop="genderName" borderBottom required>
-				<view class="flex-1">
-					<up-input v-model="form.genderName" border="bottom" placeholder="请选择省市区"
+				<view class="flex-1" @click="form.toMap">
+					<up-input v-model="form.genderName" border="bottom" readonly placeholder="请选择省市区" style="pointer-events: none;"  
 						suffixIcon="map-fill"></up-input>
 					<up-input v-model="form.address" border="bottom" maxlength="100" placeholder="请输入详细地址"></up-input>
 				</view>
@@ -28,7 +28,7 @@
 				</view>
 			</up-form-item>
 		</up-form>
-		<view class="mt-[40px] w-full">
+		<view class="mt-[60px] w-full">
 				<up-button type="primary" text="发起申请" shape="square" @click=""></up-button>
 		</view>
 	</view>
@@ -47,7 +47,12 @@
 		genderName: '',
 		address: '',
 		phone: '',
-		admin: '余飞'
+		admin: '余飞',
+		toMap(){
+			uni.redirectTo({
+				url:'/pages/map/search'
+			})
+		}
 	})
 	const rules = ref({
 		phone: [{

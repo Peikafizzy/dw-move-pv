@@ -43,7 +43,7 @@
 			</up-form-item>
 			<template v-if="state.current=='2'">
 				<view class="flex flex-col items-center">
-					<uploadImg shape="square" class="my-[10px]" />
+					<UploadAvatar shape="square" class="my-[10px]" />
 					<view class="text-[12px]">
 						头像图片
 					</view>
@@ -87,7 +87,7 @@
 		matchMobile,
 		matchPassword
 	} from '@/utils/regExp.js'
-	import uploadImg from '@/components/uploadImg';
+	import UploadAvatar from '@/components/UploadAvatar';
 	import {
 		reactive,
 		ref,

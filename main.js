@@ -1,10 +1,6 @@
 import App from './App'
-// 1. 引入你需要的组件
-import Vant from 'vant';
 import pinia from "./stores";
 import uviewPlus from '@/uni_modules/uview-plus'
-// 2. 引入组件样式
-import 'vant/lib/index.css';
 // #ifndef VUE3
 import Vue from 'vue'
 import './uni.promisify.adaptor'
@@ -23,7 +19,9 @@ import {
 
 
 function checkToken() {
-	let token = JSON.parse(uni.getStorageSync('geeker-user')).token
+	let token
+	if (uni.getStorageSync('geeker-user'))
+		token = JSON.parse(uni.getStorageSync('geeker-user')).token
 	if (token)
 		uni.reLaunch({
 			url: '/pages/home/index'
@@ -35,7 +33,7 @@ function checkToken() {
 }
 checkToken()
 export function createApp() {
-	const app = createSSRApp(App).use(Vant).use(pinia).use(uviewPlus)
+	const app = createSSRApp(App).use(pinia).use(uviewPlus)
 	return {
 		app
 	}

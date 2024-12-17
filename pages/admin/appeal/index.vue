@@ -4,7 +4,7 @@
 		<Empty text="暂无申诉记录" v-if="false" />
 		<view
 			class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-			v-for="item in list" :key="item">
+			v-for="item in list" :key="item" @click="toDetail">
 			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 				{{state.statusObj[item.type]}}
@@ -64,6 +64,11 @@
 			'2': '已拒绝'
 		}
 	})
+	const toDetail = () =>{
+		uni.navigateTo({
+			url:'/pages/admin/appeal/detail'
+		})
+	}
 	const keyword =ref('')
 </script>
 

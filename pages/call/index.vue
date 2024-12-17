@@ -4,13 +4,13 @@
 			v-if="userStore.userInfo.type=='0'"></up-search>
 		<view
 			class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-			v-for="item in list" :key="item">
+			v-for="item in list" :key="item" @click="toDetail(item)">
 			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 				{{state.statusObj[item.type]}}
 			</view>
 			<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
-			<view class="">
+			<view class="flex-1">
 				<view v-if="userStore.userInfo.type=='1'">
 					<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
 					<text> (民警)</text>
@@ -19,18 +19,22 @@
 					<view class="font-bold text-[18px] text-[#333]">
 						传唤 张三
 					</view>
-					<!-- <view class="my-[10px]">
+					<view class="my-[10px]">
 						{{item.time}}
-					</view> -->
+					</view>
+					<view class="my-[10px]">
+						发起人：{{item.name}}
+					</view>
 				</template>
 				<view class="my-[10px]">
 					传唤时间：{{item.time}}
 				</view>
+
 				<view class="my-[10px]">
-					发起人：{{item.name}}
-				</view>
-				<view class="my-[5px]">
 					传唤地点：{{item.address}}
+				</view>
+				<view class="text-right" :style="{color: state.colorObj[item.type]}" v-if="userStore.userInfo.type=='0'" @click.stop="toEvaluate">
+					未评价
 				</view>
 			</view>
 		</view>
@@ -89,6 +93,16 @@
 			'2': '已拒绝'
 		}
 	})
+	const toDetail = ()=>{
+		uni.navigateTo({
+			url:'/pages/call/detail'
+		})
+	}
+	const toEvaluate = () =>{
+		uni.navigateTo({
+			url:'/pages/call/evaluate'
+		})
+	}
 	onLoad(() => {
 		if (userStore.userInfo.type == '0')
 			uni.setNavigationBarTitle({
