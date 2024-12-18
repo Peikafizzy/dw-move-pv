@@ -5,6 +5,9 @@ export const useUserStore = defineStore({
   id: "geeker-user",
   state: () => ({
     token: "",
+	longitude:'',
+	latitude:'',
+	mapDetail:{},
     userInfo: { name: '',email:'',avatar:'',type:'' }
   }),
   getters: {},
@@ -32,6 +35,24 @@ export const useUserStore = defineStore({
       // resetStore()
       // if (meta.confirmBeforeLeave) delete meta.confirmBeforeLeave
     },
+	getLocalAddress(){
+		let that =this
+		uni.getLocation({
+			type: 'gcj02',
+			geocode: true, //设置该参数为true可直接获取经纬度及城市信息
+			success: function(res) {
+				that.mapDetail = res
+				that.latitude = res.latitude
+				that.longitude = res.longitude
+			},
+			fail: function() {
+				uni.showToast({
+					title: '获取地址失败，将导致部分功能不可用',
+					icon: 'none'
+				});
+			}
+		});
+	}
   },
   persist: piniaPersistConfig("geeker-user")
 });

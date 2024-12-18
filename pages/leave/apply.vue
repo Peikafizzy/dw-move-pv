@@ -49,7 +49,7 @@
 		phone: '',
 		admin: '余飞',
 		toMap(){
-			uni.redirectTo({
+			uni.navigateTo({
 				url:'/pages/map/search'
 			})
 		}

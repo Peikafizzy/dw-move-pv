@@ -1,0 +1,40 @@
+
+// 系统信息
+export const systemInfo = uni.getSystemInfoSync()
+
+// // 设备信息
+// export const deviceInfo = wx.getDeviceInfo()
+
+// // 微信基础信息
+// export const wchatInfo = wx.getAppBaseInfo()
+
+console.log('系统信息', systemInfo)
+console.log(import.meta.env)
+// console.log('设备信息', deviceInfo)
+// console.log('微信基础信息', wchatInfo)
+
+// 请求地址
+export const baseUrlList = {
+  // 开发环境
+  // #ifndef H5
+  dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',
+  // #endif
+  // #ifdef H5
+  dev: '/ds-service',
+  // #endif
+  // 测试环境
+  test: 'https://iotst-tob.leelen.net',
+  // 预生产环境
+  preview: 'https://iotpre.leelen.net',
+  // 主线测试
+  pre: 'https://iottest.leelen.net',
+  // 生产环境
+  pro: 'https://iot.leelen.com'
+}
+// 环境变量
+// const env = import.meta.env.VITE_ENV
+// const cacheEnv = env === 'pre' && uni.getStorageSync('env')
+// 测试环境通过命令行配置
+export const BASE_URL = baseUrlList['dev']
+// export const baseENV = env
+console.log(`BASE_URL`, BASE_URL)

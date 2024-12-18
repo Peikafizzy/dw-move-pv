@@ -16,7 +16,7 @@
 		<view class="h-[50vh] overflow-hidden">
 			<Map />
 		</view>
-		<view class="text-center flex flex-col items-center mt-[20px] relative">
+		<view class="text-center flex flex-col items-center mt-[40px] relative">
 			<view class="text-[#55aaff] absolute text-[13px] bottom-[60px] right-[10px] w-[36px] h-[36px] rounded-[26px] bg-white p-[8px]" @click="toRecord">
 				签到记录
 			</view>

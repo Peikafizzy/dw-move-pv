@@ -8,22 +8,22 @@
 			</up-steps>
 		</view>
 		<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
-			<up-form-item label="手机号" prop="phone" borderBottom required v-if="state.current =='0'">
-				<up-input v-model="form.phone" border="bottom" type="number" maxlength="11"
+			<up-form-item label="手机号" prop="userPhone" borderBottom required v-if="state.current =='0'">
+				<up-input v-model="form.userPhone" border="bottom" type="number" maxlength="11"
 					placeholder="请输入手机号"></up-input>
 			</up-form-item>
-			<up-form-item label="验证码" prop="message" borderBottom required v-if="state.current =='0'">
-				<up-input v-model="form.message" border="bottom" type="number" placeholder="请输入验证码" maxlength="6">
+			<up-form-item label="验证码" prop="smsVerifyCode" borderBottom required v-if="state.current =='0'">
+				<up-input v-model="form.smsVerifyCode" border="bottom" type="number" placeholder="请输入验证码" maxlength="6">
 					<template #suffix>
 						<up-code :seconds="60" ref="uCodeRef" @change="codeChange"></up-code>
 						<up-button plain @tap="getCode" :text="tips" type="primary" size="mini"></up-button>
 					</template>
 				</up-input>
 			</up-form-item>
-			<up-form-item label="登录密码" prop="password" borderBottom v-if="state.current =='1'">
-				<up-input v-model="form.password" border="bottom" :password="state.password"
+			<up-form-item label="登录密码" prop="userPassword" borderBottom v-if="state.current =='1'">
+				<up-input v-model="form.userPassword" border="bottom" :password="state.password"
 					placeholder="密码长度8位须包含数字、字母、字符组合" maxlength="8">
-					<template #suffix v-if="form.password">
+					<template #suffix v-if="form.userPassword">
 						<u-icon v-if="!state.password" name="eye" size="20" @click="state.password=!state.password" />
 						<u-icon v-if="state.password" name="eye-off" size="20"
 							@click="state.password=!state.password" />
@@ -48,27 +48,32 @@
 						头像图片
 					</view>
 				</view>
-				<up-form-item label="姓名" prop="name" borderBottom required>
-					<up-input v-model="form.name" border="bottom" maxlength="20" placeholder="请输入姓名"></up-input>
+				<up-form-item label="姓名" prop="nickName" borderBottom required>
+					<up-input v-model="form.nickName" border="bottom" maxlength="20" placeholder="请输入姓名"></up-input>
 				</up-form-item>
-				<up-form-item label="性别" prop="genderName" borderBottom required @click="state.sexShow=true">
-					<up-input v-model="form.genderName" border="bottom"  placeholder="请选择性别" suffixIcon="arrow-right"></up-input>
+				<up-form-item label="性别" prop="sexName" borderBottom required @click="state.sexShow=true">
+					<up-input v-model="form.sexName" border="bottom" placeholder="请选择性别"
+						suffixIcon="arrow-right"></up-input>
 				</up-form-item>
-				<up-form-item label="身份证号" prop="phone" borderBottom required>
-					<up-input v-model="form.phone" border="bottom" type="number" maxlength="18"
+				<up-form-item label="身份证号" prop="idNumber" borderBottom required>
+					<up-input v-model="form.idNumber" border="bottom" type="number" maxlength="18"
 						placeholder="请输入身份证号"></up-input>
 				</up-form-item>
-				<up-form-item label="居住地点" prop="genderName" borderBottom required @click="state.sexShow=true">
-					<up-input v-model="form.genderName" border="bottom"  placeholder="请选择居住地" suffixIcon="arrow-right"></up-input>
+				<up-form-item label="居住地点" prop="address" borderBottom required @click="state.areaShow=true">
+					<up-input v-model="form.address" border="bottom" placeholder="请选择居住地"
+						suffixIcon="arrow-right"></up-input>
 				</up-form-item>
-				<up-form-item label="人脸采集" prop="genderName" borderBottom required labelPosition="left">
-					<view class="text-[#00aaff] text-right">
+				<up-form-item label="人脸采集" prop="sexName" borderBottom required labelPosition="left">
+					<view class="text-[#00aaff] text-right" @click="enterH5FaceVerify">
 						开始录入
 					</view>
 				</up-form-item>
 			</template>
 		</up-form>
-		<up-picker :show="state.sexShow" :columns="state.columns" keyName="label" @cancel="state.sexShow=false" @confirm="selectGender"></up-picker>
+		<up-picker :show="state.sexShow" :columns="state.columns" keyName="label" @cancel="state.sexShow=false"
+			@confirm="selectSex"></up-picker>
+		<up-picker :show="state.areaShow" :columns="state.areaColumns" keyName="label" @cancel="state.areaShow=false"
+			@confirm="selectArea"></up-picker>
 		<view class="my-[60px] flex justify-center">
 			<view class="w-[250px]">
 				<up-button type="primary" @click="onSubmit" shape="circle" v-if="state.current=='2'">
@@ -93,37 +98,46 @@
 		ref,
 		computed
 	} from 'vue';
+	// const h5FaceVerifyPlugin  = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
 	const formRef = ref(null); //登录
 	const form = reactive({
-		phone: '',
-		message: '',
-		password: '',
+		userPhone: '',
+		smsVerifyCode: '',
+		userPassword: '',
 		confirmPassword: '',
-		name: '',
-		gender: '',
-		genderName: '',
-		cardNo: '',
-		face: ''
+		nickName: '',
+		address:'',
+		idNumber:'',
+		sex: '',
+		sexName: '',
+		faceAddress: ''
 	})
 	const state = reactive({
-		current: '0',
+		current: '2',
 		password: true,
 		cpassword: true,
 		sexShow: false,
-		columns: [[{
-			label: '男',
-			id: '0'
-		}, {
-			label: '女',
-			id: '1'
-		}]]
+		areaShow: false,
+		areaColumns: [
+		  ['深圳', '厦门', '上海', '拉萨'],
+		  ['得州', '华盛顿', '纽约', '阿拉斯加']
+		],
+		columns: [
+			[{
+				label: '男',
+				id: '1'
+			}, {
+				label: '女',
+				id: '0'
+			}]
+		]
 	})
 	const rules = computed(() => {
 		return {
-			phone: [{
+			userPhone: [{
 					type: 'string',
 					required: true,
-					message: '请输入用户名/手机号',
+					message: '请输入手机号',
 					trigger: ['blur', 'change'],
 				},
 				{
@@ -131,14 +145,14 @@
 					pattern: matchMobile
 				},
 			],
-			message: [{
+			smsVerifyCode: [{
 				type: 'string',
 				required: true,
 				min: 6,
 				message: '请输入六位验证码',
 				trigger: ['blur', 'change'],
 			}],
-			password: [{
+			userPassword: [{
 					type: 'string',
 					required: true,
 					message: '请输入密码',
@@ -150,6 +164,27 @@
 					pattern: matchPassword
 				},
 			],
+			nickName: [{
+					type: 'string',
+					required: true,
+					message: '请输入姓名',
+					trigger: ['blur', 'change'],
+				},
+			],
+			sexName: [{
+					type: 'string',
+					required: true,
+					message: '请选择性别',
+					trigger: ['blur', 'change'],
+				},
+			],
+			idNumber: [{
+					type: 'number',
+					required: true,
+					message: '请输入身份证号',
+					trigger: ['blur', 'change'],
+				},
+			],
 			confirmPassword: [{
 					type: 'string',
 					required: true,
@@ -158,7 +193,7 @@
 				},
 				{
 					validator: (rule, value) => {
-						if (value != form.password)
+						if (value != form.userPassword)
 							return false
 						else return true
 					},
@@ -168,27 +203,66 @@
 		}
 	})
 	const onNext = async () => {
+		// const res = await uni.Request.getDistrict({districtCode:86})
 		const valid = await formRef.value.validate();
-		console.log(valid);
-		if (valid)
+		if (valid) {
+			if (state.current == '0') {
+				const res = await uni.Request.checkSmsVerifyCode({
+					smsVerifyCode: form.smsVerifyCode,
+					userPhone: form.userPhone
+				})
+				if (res.retCode != '000') {
+					return
+				}
+			}
 			state.current++
+		}
 	}
-	const selectGender =(e)=>{
-		state.sexShow =false
-		form.gender = e.value[0].id
-		form.genderName = e.value[0].label
+	const selectSex = (e) => {
+		state.sexShow = false
+		form.sex = e.value[0].id
+		form.sexName = e.value[0].label
+	}
+	const enterH5FaceVerify = async() => {
+		console.log(h5FaceVerifyPlugin);
+		let url = `https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service/app/user/getFaceCheckLink?userPhone=${form.userPhone}&nickName=${form.nickName}&idNumber=${form.idNumber}`; //拉起h5刷脸的url
+		let thirdurl = "/pages/my/index"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
+		const res = await h5FaceVerifyPlugin.startH5FaceVerify({
+			h5faceurl: url,
+			h5thirdurl: thirdurl
+		}, result => {
+			console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
+			h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
+			//uniapp todo 接入方自己的逻辑
+	
+		}, result => {
+			//这里是终端接受h5页面的消息回调。uniapp与h5页面两者通信可通过这个回调作为中间桥接实现。
+			//注意：约定h5页面和webView通信通过JavaScriptInterface接口和JavaScript进行交互。
+			//在H5页面中使用window.tencentApi.postMessage的方式来调用这个方法，参数为String类型。
+			//如果是jsonobject需要转String
+			console.log(result, "自定义回调");
+			//uniapp todo 接入方自己的逻辑
+		});
+		console.log(11111,res);
+		console.log("click=======意愿性刷脸====>startH5FaceVerify");
+		uni.reLaunch({
+			url:'/pages/home/index'
+		})
 	}
 	const onSubmit = async () => {
 		const valid = await formRef.value.validate();
-		if (valid){
+		if (valid) {
+			const res = await uni.Request.register({
+				...form
+			})
 			uni.reLaunch({
-				url:'/pages/login/index'
+				url: '/pages/login/index'
 			})
 			uni.showToast({
 				title: '注册成功',
 				icon: 'none'
 			})
-			}
+		}
 	}
 	const tips = ref('');
 	const value = ref('');
@@ -198,22 +272,32 @@
 		tips.value = text;
 	};
 
-	const getCode = () => {
-		if (uCodeRef.value.canGetCode) {
-			// 模拟向后端请求验证码
-			uni.showLoading({
-				title: '正在获取验证码',
-			});
-			setTimeout(() => {
-				uni.hideLoading();
-				// 这里此提示会被start()方法中的提示覆盖
-				uni.$u.toast('验证码已发送');
-				// 通知验证码组件内部开始倒计时
-				uCodeRef.value.start();
-			}, 1500);
-		} else {
-			uni.$u.toast('倒计时结束后再发送');
-		}
+	const getCode = async () => {
+		 await formRef.value.validateField('userPhone', async(res) => {
+			if (!res.length)
+				if (uCodeRef.value.canGetCode) {
+					// 模拟向后端请求验证码
+					const res = await uni.Request.sendSmsCheck({
+						userPhone: form.userPhone,
+						userType: '5',
+						smsCheckType: '1'
+					})
+					// console.log(res);
+					if (res.retCode == '000') {
+						const res = await uni.Request.getSmsVerifyCode({
+							userPhone: form.userPhone,
+						})
+						if (res.retCode == '000') {
+							uni.$u.toast('验证码已发送');
+							// 通知验证码组件内部开始倒计时
+							uCodeRef.value.start();
+						}
+					}
+				} else {
+					uni.$u.toast('倒计时结束后再发送');
+				}
+		})
+
 	};
 </script>
 

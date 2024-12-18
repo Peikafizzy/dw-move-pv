@@ -62,8 +62,8 @@
 	}
 	const enterH5FaceVerify = async() => {
 		console.log(h5FaceVerifyPlugin);
-		let url = "https://kyc1.qcloud.com/s/web/h5/#/entry"; //拉起h5刷脸的url
-		let thirdurl = "https://www.qq.com/"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
+		let url = "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/"; //拉起h5刷脸的url
+		let thirdurl = "/pages/my/index"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
 		const res = await h5FaceVerifyPlugin.startH5FaceVerify({
 			h5faceurl: url,
 			h5thirdurl: thirdurl
@@ -89,6 +89,7 @@
 	}
 	const logout = () => {
 		globalStore.setGlobalState('selectTab', '0')
+		userStore.setToken('')
 		show.value = false
 		uni.reLaunch({
 			url: '/pages/login/index'

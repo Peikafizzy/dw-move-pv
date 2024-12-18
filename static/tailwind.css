@@ -130,6 +130,10 @@
   bottom: 10px
 }
 
+.bottom-\[60px\] {
+  bottom: 60px
+}
+
 .right-0 {
   right: 0
 }
@@ -140,6 +144,10 @@
 
 .right-\[10px\] {
   right: 10px
+}
+
+.right-\[16px\] {
+  right: 16px
 }
 
 .right-\[20px\] {
@@ -156,14 +164,6 @@
 
 .top-\[20px\] {
   top: 20px
-}
-
-.bottom-\[60px\] {
-  bottom: 60px
-}
-
-.right-\[16px\] {
-  right: 16px
 }
 
 .z-10 {
@@ -278,8 +278,20 @@
   margin-top: 80px
 }
 
+.mt-\[30px\] {
+  margin-top: 30px
+}
+
 .box-border {
   box-sizing: border-box
+}
+
+.block {
+  display: block
+}
+
+.inline-block {
+  display: inline-block
 }
 
 .flex {
@@ -288,6 +300,10 @@
 
 .grid {
   display: grid
+}
+
+.hidden {
+  display: none
 }
 
 .h-0 {
@@ -310,6 +326,10 @@
   height: 30px
 }
 
+.h-\[36px\] {
+  height: 36px
+}
+
 .h-\[450px\] {
   height: 450px
 }
@@ -318,12 +338,12 @@
   height: 50px
 }
 
-.h-\[60px\] {
-  height: 60px
+.h-\[50vh\] {
+  height: 50vh
 }
 
-.h-\[60vh\] {
-  height: 60vh
+.h-\[60px\] {
+  height: 60px
 }
 
 .h-\[72px\] {
@@ -336,18 +356,6 @@
 
 .h-full {
   height: 100%
-}
-
-.h-\[50vh\] {
-  height: 50vh
-}
-
-.h-\[40px\] {
-  height: 40px
-}
-
-.h-\[36px\] {
-  height: 36px
 }
 
 .w-0 {
@@ -372,6 +380,10 @@
 
 .w-\[300px\] {
   width: 300px
+}
+
+.w-\[36px\] {
+  width: 36px
 }
 
 .w-\[50px\] {
@@ -402,16 +414,12 @@
   width: 100%
 }
 
-.w-\[40px\] {
-  width: 40px
-}
-
-.w-\[36px\] {
-  width: 36px
-}
-
 .flex-1 {
   flex: 1 1 0%
+}
+
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
 }
 
 .grid-cols-4 {
@@ -470,6 +478,10 @@
   border-radius: 25px
 }
 
+.rounded-\[26px\] {
+  border-radius: 26px
+}
+
 .rounded-\[4px\] {
   border-radius: 4px
 }
@@ -480,22 +492,6 @@
 
 .rounded-\[8px\] {
   border-radius: 8px
-}
-
-.rounded-\[20px\] {
-  border-radius: 20px
-}
-
-.rounded-\[24px\] {
-  border-radius: 24px
-}
-
-.rounded-\[28px\] {
-  border-radius: 28px
-}
-
-.rounded-\[26px\] {
-  border-radius: 26px
 }
 
 .rounded-b-\[24px\] {
@@ -692,10 +688,6 @@
   padding-right: 10px
 }
 
-.pr-\[16px\] {
-  padding-right: 16px
-}
-
 .pt-\[10px\] {
   padding-top: 10px
 }
@@ -710,10 +702,6 @@
 
 .pt-\[60px\] {
   padding-top: 60px
-}
-
-.pr-\[24px\] {
-  padding-right: 24px
 }
 
 .text-left {
@@ -750,10 +738,6 @@
 
 .text-\[24px\] {
   font-size: 24px
-}
-
-.text-\[14px\] {
-  font-size: 14px
 }
 
 .font-bold {

@@ -49,7 +49,7 @@
 					</up-button>
 				</view>
 			</view>
-			<view class="text-[#00aaff] my-[20px]" @click="toRegister" v-if="userStore.userInfo.type=='1'">
+			<view class="text-[#00aaff] my-[20px] inline-block" @click="toRegister" v-if="userStore.userInfo.type=='1'">
 				注册
 			</view>
 			<view class="text-[#00aaff]" @click="toRole">
@@ -156,16 +156,11 @@
 	const getCode = () => {
 		if (uCodeRef.value.canGetCode) {
 			// 模拟向后端请求验证码
-			uni.showLoading({
-				title: '正在获取验证码',
-			});
-			setTimeout(() => {
 				uni.hideLoading();
 				// 这里此提示会被start()方法中的提示覆盖
 				uni.$u.toast('验证码已发送');
 				// 通知验证码组件内部开始倒计时
 				uCodeRef.value.start();
-			}, 1500);
 		} else {
 			uni.$u.toast('倒计时结束后再发送');
 		}
