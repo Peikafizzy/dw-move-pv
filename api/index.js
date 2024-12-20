@@ -4,7 +4,6 @@ const http = new Http()
 const modules = import.meta.glob('./*/*.js', {
   eager: true
 })
-console.log(modules);
 const apiList = {}
 for (const path in modules) {
   const apiObj = modules[path].default
@@ -20,9 +19,8 @@ for (const path in modules) {
 // 请求对象
 const Request = {}
 for (const key in apiList) {
-	console.log(Request);
   Request[key] = async (data = {}) => {
-    const { apiLoading, apiReject, ...params } = data
+    const { apiLoading, apiReject,apiFile, ...params } = data
     let res = null
     if (apiLoading) {
       uni.showLoading({
@@ -44,7 +42,7 @@ for (const key in apiList) {
     if (
       (!apiReject ||
         (typeof apiReject === 'number' && res.code !== apiReject)) &&
-      res.reretCode !== '000' 
+      res.retCode !== '000' && !apiFile
     ) {
       console.log('rr', res)
       uni.showToast({
@@ -54,7 +52,6 @@ for (const key in apiList) {
     }
 
     const defaultConfig = http.config()
-    console.log(params)
     const logParams = {
       '[请求参数]': params,
       '[请求配置]': {
@@ -63,12 +60,11 @@ for (const key in apiList) {
         header: { ...defaultConfig.header, ...apiList[key].header }
       }
     }
-    console[res.result === '1' ? 'log' : 'error'](
+    console[res.retCode === '000' ? 'log' : 'error'](
       `${apiList[key].title}`,
       res,
       logParams
     )
-    console.log(res)
     return res
   }
 }

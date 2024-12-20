@@ -11,10 +11,10 @@
 				</view>
 			</up-sticky>
 			<view class="m-[10px] p-[15px] bg-white rounded-[10px]" v-for="item in 3" :key="item">
-				<view class="font-bold mb-[10px]" v-if="userStore.userInfo.type =='1'">
+				<view class="font-bold mb-[10px]" v-if="userStore.userInfo.type =='5'">
 					2024-11-22
 				</view>
-				<view class="font-bold mb-[10px]" v-if="userStore.userInfo.type =='0'">
+				<view class="font-bold mb-[10px]" v-if="userStore.userInfo.type =='3'">
 					张三的签到记录
 				</view>
 				<up-steps :current="state.list.length" activeIcon="checkmark-circle-fill" direction="column"
@@ -35,7 +35,7 @@
 						</template>
 					</up-steps-item>
 				</up-steps>
-				<up-collapse :border="false" v-if="userStore.userInfo.type =='0'">
+				<up-collapse :border="false" v-if="userStore.userInfo.type =='3'">
 					<up-collapse-item title="其他时间签到记录" icon="clock" :border="false">
 						<view class="flex gap-10 my-[5px]" v-for="item in 3" :key="item">
 							<u-icon name="map-fill"></u-icon>
@@ -71,11 +71,11 @@
 				</view>
 			</view>
 		</template>
-		<up-tabbar :value="state.selectTab" @change="change" v-if="userStore.userInfo.type =='1'">
+		<up-tabbar :value="state.selectTab" @change="change" v-if="userStore.userInfo.type =='5'">
 			<up-tabbar-item text="统计" icon="home" name="0"></up-tabbar-item>
 			<up-tabbar-item text="申诉" icon="email" name="1"></up-tabbar-item>
 		</up-tabbar>
-		<up-tabbar :value="state.selectTab" @change="change" v-if="userStore.userInfo.type =='0'">
+		<up-tabbar :value="state.selectTab" @change="change" v-if="userStore.userInfo.type =='3'">
 			<up-tabbar-item text="签到记录" icon="home" name="0"></up-tabbar-item>
 			<up-tabbar-item text="签到申诉" icon="email" name="1"></up-tabbar-item>
 		</up-tabbar>

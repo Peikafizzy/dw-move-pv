@@ -43,7 +43,7 @@
 			</up-form-item>
 			<template v-if="state.current=='2'">
 				<view class="flex flex-col items-center">
-					<UploadAvatar shape="square" class="my-[10px]" />
+					<UploadAvatar shape="square" class="my-[10px]" @upload="getAvatar" />
 					<view class="text-[12px]">
 						头像图片
 					</view>
@@ -59,21 +59,22 @@
 					<up-input v-model="form.idNumber" border="bottom" type="number" maxlength="18"
 						placeholder="请输入身份证号"></up-input>
 				</up-form-item>
-				<up-form-item label="居住地点" prop="address" borderBottom required @click="state.areaShow=true">
-					<up-input v-model="form.address" border="bottom" placeholder="请选择居住地"
-						suffixIcon="arrow-right"></up-input>
+				<up-form-item label="居住地点" prop="address" borderBottom required>
+					<AreaPicker v-model:value="form.address" />
 				</up-form-item>
 				<up-form-item label="人脸采集" prop="sexName" borderBottom required labelPosition="left">
-					<view class="text-[#00aaff] text-right" @click="enterH5FaceVerify">
+					<view class="text-[#00aaff]" @click="enterH5FaceVerify" v-if="!form.faceAddress">
 						开始录入
+					</view>
+					<view class="text-[#00aaff]">
+						录入完成
 					</view>
 				</up-form-item>
 			</template>
 		</up-form>
 		<up-picker :show="state.sexShow" :columns="state.columns" keyName="label" @cancel="state.sexShow=false"
 			@confirm="selectSex"></up-picker>
-		<up-picker :show="state.areaShow" :columns="state.areaColumns" keyName="label" @cancel="state.areaShow=false"
-			@confirm="selectArea"></up-picker>
+
 		<view class="my-[60px] flex justify-center">
 			<view class="w-[250px]">
 				<up-button type="primary" @click="onSubmit" shape="circle" v-if="state.current=='2'">
@@ -90,15 +91,20 @@
 <script setup>
 	import {
 		matchMobile,
-		matchPassword
+		matchPassword,
+		matchIdNumber
 	} from '@/utils/regExp.js'
+	import AreaPicker from '@/components/AreaPicker';
 	import UploadAvatar from '@/components/UploadAvatar';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
 	import {
 		reactive,
 		ref,
 		computed
 	} from 'vue';
-	// const h5FaceVerifyPlugin  = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
+	const h5FaceVerifyPlugin = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
 	const formRef = ref(null); //登录
 	const form = reactive({
 		userPhone: '',
@@ -106,22 +112,18 @@
 		userPassword: '',
 		confirmPassword: '',
 		nickName: '',
-		address:'',
-		idNumber:'',
+		address: [],
+		idNumber: '',
+		avatar: '',
 		sex: '',
 		sexName: '',
 		faceAddress: ''
 	})
 	const state = reactive({
-		current: '2',
+		current: '0',
 		password: true,
 		cpassword: true,
 		sexShow: false,
-		areaShow: false,
-		areaColumns: [
-		  ['深圳', '厦门', '上海', '拉萨'],
-		  ['得州', '华盛顿', '纽约', '阿拉斯加']
-		],
 		columns: [
 			[{
 				label: '男',
@@ -142,7 +144,8 @@
 				},
 				{
 					message: '手机号码不正确',
-					pattern: matchMobile
+					pattern: matchMobile,
+					trigger: ['blur', 'change'],
 				},
 			],
 			smsVerifyCode: [{
@@ -161,27 +164,31 @@
 				{
 					type: 'string',
 					message: '密码不正确',
-					pattern: matchPassword
+					pattern: matchPassword,
+					trigger: ['blur', 'change'],
 				},
 			],
 			nickName: [{
-					type: 'string',
-					required: true,
-					message: '请输入姓名',
-					trigger: ['blur', 'change'],
-				},
-			],
+				type: 'string',
+				required: true,
+				message: '请输入姓名',
+				trigger: ['blur', 'change'],
+			}, ],
 			sexName: [{
-					type: 'string',
-					required: true,
-					message: '请选择性别',
-					trigger: ['blur', 'change'],
-				},
-			],
+				type: 'string',
+				required: true,
+				message: '请选择性别',
+				trigger: ['blur', 'change'],
+			}, ],
 			idNumber: [{
 					type: 'number',
 					required: true,
 					message: '请输入身份证号',
+					trigger: ['blur', 'change'],
+				},
+				{
+					message: '身份证号不正确',
+					pattern: matchIdNumber,
 					trigger: ['blur', 'change'],
 				},
 			],
@@ -203,7 +210,6 @@
 		}
 	})
 	const onNext = async () => {
-		// const res = await uni.Request.getDistrict({districtCode:86})
 		const valid = await formRef.value.validate();
 		if (valid) {
 			if (state.current == '0') {
@@ -218,40 +224,71 @@
 			state.current++
 		}
 	}
-	const selectSex = (e) => {
-		state.sexShow = false
-		form.sex = e.value[0].id
+	const selectSex = async (e) => {
 		form.sexName = e.value[0].label
+		form.sex = e.value[0].id
+		formRef.value.validateField('sexName')
+		state.sexShow = false
+		// if(retCode=='000')
+		// state.areaColumns = []
 	}
-	const enterH5FaceVerify = async() => {
-		console.log(h5FaceVerifyPlugin);
-		let url = `https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service/app/user/getFaceCheckLink?userPhone=${form.userPhone}&nickName=${form.nickName}&idNumber=${form.idNumber}`; //拉起h5刷脸的url
-		let thirdurl = "/pages/my/index"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
-		const res = await h5FaceVerifyPlugin.startH5FaceVerify({
-			h5faceurl: url,
-			h5thirdurl: thirdurl
-		}, result => {
-			console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
-			h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
-			//uniapp todo 接入方自己的逻辑
-	
-		}, result => {
-			//这里是终端接受h5页面的消息回调。uniapp与h5页面两者通信可通过这个回调作为中间桥接实现。
-			//注意：约定h5页面和webView通信通过JavaScriptInterface接口和JavaScript进行交互。
-			//在H5页面中使用window.tencentApi.postMessage的方式来调用这个方法，参数为String类型。
-			//如果是jsonobject需要转String
-			console.log(result, "自定义回调");
-			//uniapp todo 接入方自己的逻辑
-		});
-		console.log(11111,res);
-		console.log("click=======意愿性刷脸====>startH5FaceVerify");
-		uni.reLaunch({
-			url:'/pages/home/index'
+	const getAvatar = (e) => {
+		form.avatar = e
+	}
+	onLoad((e) => {
+		console.log(11, e);
+	})
+	const enterH5FaceVerify = async () => {
+		const {
+			retCode,
+			result
+		} = await uni.Request.getFaceCheckLink({
+			userPhone: '13546464436',
+			nickName: form.nickName,
+			idNumber: form.idNumber
 		})
+		if (retCode == '000') {
+			let orderNo = result.match(/orderNo=([^&]+)&/)[1]
+			let url = result; //拉起h5刷脸的url
+			console.log(url);
+			let thirdurl = "http://se.rohest.cn"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
+			const res = await h5FaceVerifyPlugin.startH5FaceVerify({
+				h5faceurl: url,
+				h5thirdurl: thirdurl
+			}, result => {
+				console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
+				h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
+				 uni.Request.queryFacialVerificationResults({
+					userPhone: '13546464436',
+					orderNo: orderNo,
+					getFile: '2'
+				}).then(res=>{
+					form.faceAddress = res.result
+					console.log(res);
+				})
+				//uniapp todo 接入方自己的逻辑
+
+			}, result => {
+				//这里是终端接受h5页面的消息回调。uniapp与h5页面两者通信可通过这个回调作为中间桥接实现。
+				//注意：约定h5页面和webView通信通过JavaScriptInterface接口和JavaScript进行交互。
+				//在H5页面中使用window.tencentApi.postMessage的方式来调用这个方法，参数为String类型。
+				//如果是jsonobject需要转String
+				console.log(result, "自定义回调");
+				//uniapp todo 接入方自己的逻辑
+			});
+			console.log(11111, res);
+			console.log("click=======意愿性刷脸====>startH5FaceVerify");
+			// uni.reLaunch({
+			// 	url: '/pages/home/index'
+			// })
+		}
 	}
 	const onSubmit = async () => {
 		const valid = await formRef.value.validate();
 		if (valid) {
+			form.provinceCode = form.address[0].districtCode
+			form.cityCode = form.address[1].districtCode
+			form.areaCode = form.address[2].districtCode
 			const res = await uni.Request.register({
 				...form
 			})
@@ -273,7 +310,7 @@
 	};
 
 	const getCode = async () => {
-		 await formRef.value.validateField('userPhone', async(res) => {
+		await formRef.value.validateField('userPhone', async (res) => {
 			if (!res.length)
 				if (uCodeRef.value.canGetCode) {
 					// 模拟向后端请求验证码
@@ -301,5 +338,8 @@
 	};
 </script>
 
-<style>
+<style lang="scss">
+	:deep(.u-form-item__body__right__content__slot) {
+		justify-content: end;
+	}
 </style>

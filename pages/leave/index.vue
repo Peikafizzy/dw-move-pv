@@ -1,34 +1,36 @@
 <template>
-	<view class="">
-		<view class="pb-[50px]">
-			<view
-				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-				v-for="item in list" :key="item" @click="toDetail">
-				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-					{{state.statusObj[item.type]}}
-				</view>
-				<view class="font-bold text-[18px] text-[#333]">
-					{{item.name}}
-				</view>
-				<view class="my-[10px]">
-					{{item.time}}
-				</view>
-				<view class="my-[5px]">
-					开始时间：{{item.time}}
-				</view>
-				<view class="my-[5px]">
-					结束时间：{{item.time}}
-				</view>
-				<view class="my-[5px]">
-					时长：{{item.duration}}小时
-				</view>
-				<view class="text-[#ffaa00]" v-if="userStore.userInfo.type =='1'&&item.type=='0'">
-					余飞处理中
+	<view class="overflow-hidden">
+		<scroll-view class="h-[450px]" scroll-y @scrolltolower="scrolltolower">
+			<view>
+				<view
+					class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
+					v-for="item in list" :key="item" @click="toDetail">
+					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+						:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
+						{{state.statusObj[item.type]}}
+					</view>
+					<view class="font-bold text-[18px] text-[#333]">
+						{{item.name}}
+					</view>
+					<view class="my-[10px]">
+						{{item.time}}
+					</view>
+					<view class="my-[5px]">
+						开始时间：{{item.time}}
+					</view>
+					<view class="my-[5px]">
+						结束时间：{{item.time}}
+					</view>
+					<view class="my-[5px]">
+						时长：{{item.duration}}小时
+					</view>
+					<view class="text-[#ffaa00]" v-if="userStore.userInfo.type =='5'&&item.type=='0'">
+						余飞处理中
+					</view>
 				</view>
 			</view>
-		</view>
-		<view class="fixed bottom-0 w-full" v-if="userStore.userInfo.type=='1'">
+		</scroll-view>
+		<view class="fixed bottom-0 w-full" v-if="userStore.userInfo.type=='5'">
 			<view class="px-[20px]">
 				<up-button type="primary" text="请假申请" shape="square" @click="toApply"></up-button>
 			</view>
@@ -54,12 +56,12 @@
 			duration: '7',
 			type: '0'
 		},
-		{
-			name: '张三提交的离开限制区域请假',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '1'
-		},
+		// {
+		// 	name: '张三提交的离开限制区域请假',
+		// 	time: '2024/11/22 11:11:11',
+		// 	duration: '7',
+		// 	type: '1'
+		// },
 		{
 			name: '张三提交的离开限制区域请假',
 			time: '2024/11/22 11:11:11',
@@ -84,18 +86,25 @@
 			'2': '已拒绝'
 		}
 	})
-	const toApply = () =>{
+	const toApply = () => {
 		uni.navigateTo({
-			url:'/pages/leave/apply'
+			url: '/pages/leave/apply'
 		})
 	}
-	const toDetail = () =>{
+	const toDetail = () => {
 		uni.navigateTo({
-			url:'/pages/leave/detail'
+			url: '/pages/leave/detail'
 		})
+	}
+	const scrolltolower = () => {
+		console.log('滚动');
+	}
+	const init = async () => {
+		await uni.Request.leaveListPage()
 	}
 	onLoad(() => {
-		if (userStore.userInfo.type == '0')
+		init()
+		if (userStore.userInfo.type == '3')
 			uni.setNavigationBarTitle({
 				title: '审批记录'
 			});

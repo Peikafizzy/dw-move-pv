@@ -9,6 +9,7 @@
 	import {
 		onShow
 	} from '@dcloudio/uni-app'
+	import { getAddressByCoordinate}  from '@/utils/tools'
 	import {
 		reactive,
 		ref
@@ -53,6 +54,7 @@
 		// });
 		userStore.getLocalAddress()
 		let res = userStore.mapDetail
+		console.log(getAddressByCoordinate(res));
 		map.latitude = res.latitude
 		map.longitude = res.longitude
 		map.marker = [{

@@ -4,11 +4,11 @@
 			请选择您的身份
 		</view>
 		
-		<view class="bg-white p-[20px] rounded-[10px] my-[20px] text-center" @click="toLogin(1)">
+		<view class="bg-white p-[20px] rounded-[10px] my-[20px] text-center" @click="toLogin(5)">
 			<view class="text-[20px] font-bold"> 非羁押人员 </view>
 			<view class="text-[#999] my-[10px] text-[13px]"> 进入非羁押人员端 </view>
 		</view>
-		<view class="bg-white p-[20px] rounded-[10px]  text-center" @click="toLogin(0)">
+		<view class="bg-white p-[20px] rounded-[10px]  text-center" @click="toLogin(3)">
 			<view class="text-[20px] font-bold"> 民警/检察官/法官 </view>
 			<view class="text-[#999] my-[10px] text-[13px]"> 进入民警/检察官/法官端 </view>
 		</view>

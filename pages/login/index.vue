@@ -6,17 +6,17 @@
 				非羁押监管平台
 			</view>
 			<view class="">
-				{{`非羁押${userStore.userInfo.type=='1'?'':'管理'}人员`}}
+				{{`非羁押${userStore.userInfo.type=='5'?'':'管理'}人员`}}
 			</view>
 			<up-form labelPosition="left" :model="form" :rules="rules" ref="loginForm">
-				<up-form-item label="" prop="phone" borderBottom>
-					<up-input v-model="form.phone" border="bottom" type="number" prefixIcon="account" maxlength="11"
+				<up-form-item label="" prop="userPhone" borderBottom>
+					<up-input v-model="form.userPhone" border="bottom" type="number" prefixIcon="account" maxlength="11"
 						placeholder="手机号"></up-input>
 				</up-form-item>
-				<up-form-item label="" prop="password" borderBottom v-if="!state.message">
-					<up-input v-model="form.password" border="bottom" prefixIcon="lock" :password="state.password"
+				<up-form-item label="" prop="userPassword" borderBottom v-if="!state.message">
+					<up-input v-model="form.userPassword" border="bottom" prefixIcon="lock" :password="state.password"
 						placeholder="密码" maxlength="8">
-						<template #suffix v-if="form.password">
+						<template #suffix v-if="form.userPassword">
 							<u-icon v-if="!state.password" name="eye" size="20"
 								@click="state.password=!state.password" />
 							<u-icon v-if="state.password" name="eye-off" size="20"
@@ -24,8 +24,8 @@
 						</template>
 					</up-input>
 				</up-form-item>
-				<up-form-item label="" prop="message" borderBottom v-if="state.message">
-					<up-input v-model="form.message" border="bottom" type="number" prefixIcon="email"
+				<up-form-item label="" prop="smsVerifyCode" borderBottom v-if="state.message">
+					<up-input v-model="form.smsVerifyCode" border="bottom" type="number" prefixIcon="email"
 						placeholder="短信验证码" maxlength="6">
 						<template #suffix>
 							<up-code :seconds="60" ref="uCodeRef" @change="codeChange"></up-code>
@@ -49,7 +49,7 @@
 					</up-button>
 				</view>
 			</view>
-			<view class="text-[#00aaff] my-[20px] inline-block" @click="toRegister" v-if="userStore.userInfo.type=='1'">
+			<view class="text-[#00aaff] my-[20px] inline-block" @click="toRegister" v-if="userStore.userInfo.type=='5'">
 				注册
 			</view>
 			<view class="text-[#00aaff]" @click="toRole">
@@ -76,9 +76,9 @@
 	const userStore = useUserStore()
 	const loginForm = ref(null); //登录
 	const form = reactive({
-		phone: '',
-		message: '',
-		password: '',
+		userPhone: '',
+		smsVerifyCode: '',
+		userPassword: '',
 	})
 	const state = reactive({
 		password: true,
@@ -87,7 +87,7 @@
 
 	const rules = computed(() => {
 		return {
-			phone: [{
+			userPhone: [{
 					type: 'string',
 					required: true,
 					message: '请输入手机号',
@@ -98,13 +98,13 @@
 					pattern: matchMobile
 				},
 			],
-			password: [{
+			userPassword: [{
 				type: 'string',
 				required: true,
 				message: '请输入密码',
 				trigger: ['blur', 'change'],
 			}, ],
-			message: [{
+			smsVerifyCode: [{
 				type: 'string',
 				required: true,
 				min: 6,
@@ -131,10 +131,18 @@
 	const onSubmit = async () => {
 		const valid = await loginForm.value.validate();
 		if (valid) {
-			userStore.setToken('143423424')
-			uni.reLaunch({
-				url: '/pages/home/index'
+			const {
+				retCode,
+				result
+			} = await uni.Request.login({
+				...form,
+				userType: userStore.userInfo.type,
 			})
+			if (retCode == '000')
+				userStore.setToken(result)
+				uni.reLaunch({
+					url: '/pages/home/index'
+				})
 		}
 	}
 	const toScan = () => {
@@ -153,17 +161,31 @@
 		tips.value = text;
 	};
 
-	const getCode = () => {
-		if (uCodeRef.value.canGetCode) {
-			// 模拟向后端请求验证码
-				uni.hideLoading();
-				// 这里此提示会被start()方法中的提示覆盖
-				uni.$u.toast('验证码已发送');
-				// 通知验证码组件内部开始倒计时
-				uCodeRef.value.start();
-		} else {
-			uni.$u.toast('倒计时结束后再发送');
-		}
+	const getCode = async () => {
+		await loginForm.value.validateField('userPhone', async (res) => {
+			if (!res.length)
+				if (uCodeRef.value.canGetCode) {
+					const res = await uni.Request.sendSmsCheck({
+						userPhone: form.userPhone,
+						userType: userStore.userInfo.type,
+						smsCheckType: '0'
+					})
+					// console.log(res);
+					if (res.retCode == '000') {
+						const res = await uni.Request.getSmsVerifyCode({
+							userPhone: form.userPhone,
+						})
+						if (res.retCode == '000') {
+							uni.$u.toast('验证码已发送');
+							// 通知验证码组件内部开始倒计时
+							uCodeRef.value.start();
+						}
+					}
+				} else {
+					uni.$u.toast('倒计时结束后再发送');
+				}
+		})
+
 	};
 </script>
 

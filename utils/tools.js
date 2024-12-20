@@ -52,3 +52,45 @@ export function oneClickDownload(url) {
 		}
 	});
 }
+// 逆地理编码
+export async function getAddressByCoordinate(position) {
+	const {
+		longitude,
+		latitude
+	} = position
+	const key = '1b26964df358c90ef81d647a3249c5ff'; // 高德地图key
+	const url = `https://restapi.amap.com/v3/geocode/regeo?key=${key}&location=${longitude},${latitude}`;
+ 
+	try {
+		const data = await new Promise((resolve, reject) => {
+			uni.request({
+				url,
+				success: (res) => {
+					console.log(res);
+					// console.log(res.data.regeocode);
+					if (res.data && res.data.regeocode) {
+						const {
+							province,
+							city,
+							district,
+							township,
+							streetNumber
+						} = res.data.regeocode.addressComponent
+						let temp = province + city + district + township + streetNumber.street + streetNumber.number
+						return resolve(temp)
+					}
+				},
+				fail: (error) => {
+					reject(error)
+				}
+			});
+		})
+		return data
+	} catch (error) {
+		console.error(error)
+	}
+}
+// 将返回的流数据转换为url
+export function getObjectURL(file, type) {
+  return window.URL.createObjectURL(new Blob([file], { type }))
+}

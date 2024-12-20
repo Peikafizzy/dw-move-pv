@@ -262,6 +262,9 @@
 .mt-\[80px\] {
   margin-top: 80px
 }
+.mt-\[30px\] {
+  margin-top: 30px
+}
 .box-border {
   box-sizing: border-box
 }
@@ -4845,5 +4848,7 @@
   color: red;
 }
 body {
+  margin: 0;
+  padding: 0;
   background-color: #F7F7F7;
 }

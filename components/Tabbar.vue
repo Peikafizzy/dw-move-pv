@@ -44,28 +44,28 @@
 				title: '首页',
 				icon: 'home',
 				name: '0',
-				type: '0,1',
+				type: '3,5',
 				path: '/pages/home/index'
 			},
 			{
 				title: '消息',
 				icon: 'email',
 				name: '1',
-				type: '1',
+				type: '5',
 				path: '/pages/message/index'
 			},
 			{
 				title: '管控列表',
 				icon: 'file-text',
 				name: '2',
-				type: '0',
+				type: '3',
 				path: '/pages/control/index'
 			},
 			{
 				title: '我的',
 				icon: 'account',
 				name: '3',
-				type: '0,1',
+				type: '3,5',
 				path: '/pages/my/index'
 			},
 		].filter(item => item.type.includes(userStore.userInfo.type))

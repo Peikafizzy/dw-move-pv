@@ -32,6 +32,7 @@ if (uni.restoreGlobal) {
 (function(vue) {
   "use strict";
   const ON_SHOW = "onShow";
+  const ON_HIDE = "onHide";
   const ON_LOAD = "onLoad";
   const ON_READY = "onReady";
   function requireNativePlugin(name) {
@@ -51,6 +52,7 @@ if (uni.restoreGlobal) {
     !vue.isInSSRComponentSetup && vue.injectHook(lifecycle, hook, target);
   };
   const onShow = /* @__PURE__ */ createHook(ON_SHOW);
+  const onHide = /* @__PURE__ */ createHook(ON_HIDE);
   const onLoad = /* @__PURE__ */ createHook(ON_LOAD);
   const onReady = /* @__PURE__ */ createHook(ON_READY);
   var isVue2 = false;
@@ -1563,7 +1565,7 @@ This will fail in production.`);
     }
     return target;
   };
-  const _sfc_main$1s = {
+  const _sfc_main$1t = {
     __name: "role",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -1591,7 +1593,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$1r(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1s(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -1602,14 +1604,14 @@ This will fail in production.`);
         vue.createElementVNode("view", { class: "text-white text-center" }, " 请选择您的身份 "),
         vue.createElementVNode("view", {
           class: "bg-white p-[20px] rounded-[10px] my-[20px] text-center",
-          onClick: _cache[0] || (_cache[0] = ($event) => $setup.toLogin(1))
+          onClick: _cache[0] || (_cache[0] = ($event) => $setup.toLogin(5))
         }, [
           vue.createElementVNode("view", { class: "text-[20px] font-bold" }, " 非羁押人员 "),
           vue.createElementVNode("view", { class: "text-[#999] my-[10px] text-[13px]" }, " 进入非羁押人员端 ")
         ]),
         vue.createElementVNode("view", {
           class: "bg-white p-[20px] rounded-[10px] text-center",
-          onClick: _cache[1] || (_cache[1] = ($event) => $setup.toLogin(0))
+          onClick: _cache[1] || (_cache[1] = ($event) => $setup.toLogin(3))
         }, [
           vue.createElementVNode("view", { class: "text-[20px] font-bold" }, " 民警/检察官/法官 "),
           vue.createElementVNode("view", { class: "text-[#999] my-[10px] text-[13px]" }, " 进入民警/检察官/法官端 ")
@@ -1619,7 +1621,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const PagesLoginRole = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["render", _sfc_render$1r], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/role.vue"]]);
+  const PagesLoginRole = /* @__PURE__ */ _export_sfc(_sfc_main$1t, [["render", _sfc_render$1s], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/role.vue"]]);
   const icons = {
     "uicon-level": "",
     "uicon-column-line": "",
@@ -4475,7 +4477,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1r = {
+  const _sfc_main$1s = {
     name: "u-icon",
     data() {
       return {};
@@ -4534,7 +4536,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1q(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1r(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -4578,7 +4580,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_0$a = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["render", _sfc_render$1q], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
+  const __easycom_0$a = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["render", _sfc_render$1r], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
   const props$z = defineMixin({
     props: {
       // 文字颜色
@@ -4618,7 +4620,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1q = {
+  const _sfc_main$1r = {
     name: "u-link",
     mixins: [mpMixin, mixin, props$z],
     computed: {
@@ -4642,7 +4644,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1p(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1q(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "text",
       {
@@ -4655,7 +4657,7 @@ This will fail in production.`);
       /* TEXT, STYLE */
     );
   }
-  const __easycom_1$a = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$1p], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
+  const __easycom_1$a = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["render", _sfc_render$1q], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
   const props$y = defineMixin({
     props: {
       // 主题颜色
@@ -4840,7 +4842,7 @@ This will fail in production.`);
       }
     }
   };
-  const _sfc_main$1p = {
+  const _sfc_main$1q = {
     name: "up-text",
     mixins: [mpMixin, mixin, value, props$y],
     emits: ["click"],
@@ -4882,7 +4884,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1o(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1p(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     const _component_u_link = resolveEasycom(vue.resolveDynamicComponent("u-link"), __easycom_1$a);
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
@@ -4971,7 +4973,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1p, [["render", _sfc_render$1o], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
+  const __easycom_1$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$1p], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
   const props$x = defineMixin({
     props: {
       // 头像图片路径(不能为相对路径)
@@ -5051,7 +5053,7 @@ This will fail in production.`);
     }
   });
   const base64Avatar = "data:image/jpg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAA8AAD/4QMraHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvMDYtMTQ6NTY6MjcgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBDUzYgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjREMEQwRkY0RjgwNDExRUE5OTY2RDgxODY3NkJFODMxIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjREMEQwRkY1RjgwNDExRUE5OTY2RDgxODY3NkJFODMxIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6NEQwRDBGRjJGODA0MTFFQTk5NjZEODE4Njc2QkU4MzEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6NEQwRDBGRjNGODA0MTFFQTk5NjZEODE4Njc2QkU4MzEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz7/7gAOQWRvYmUAZMAAAAAB/9sAhAAGBAQEBQQGBQUGCQYFBgkLCAYGCAsMCgoLCgoMEAwMDAwMDBAMDg8QDw4MExMUFBMTHBsbGxwfHx8fHx8fHx8fAQcHBw0MDRgQEBgaFREVGh8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx//wAARCADIAMgDAREAAhEBAxEB/8QAcQABAQEAAwEBAAAAAAAAAAAAAAUEAQMGAgcBAQAAAAAAAAAAAAAAAAAAAAAQAAIBAwICBgkDBQAAAAAAAAABAhEDBCEFMVFBYXGREiKBscHRMkJSEyOh4XLxYjNDFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A/fAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHbHFyZ/Dam+yLA+Z2L0Pjtyj2poD4AAAAAAAAAAAAAAAAAAAAAAAAKWFs9y6lcvvwQeqj8z9wFaziY1n/HbUX9XF97A7QAGXI23EvJ1goyfzR0YEfN269jeZ+a03pNe0DIAAAAAAAAAAAAAAAAAAAACvtO3RcVkXlWutuL9YFYAAAAAOJRjKLjJVi9GmB5/csH/mu1h/in8PU+QGMAAAAAAAAAAAAAAAAAAaMDG/6MmMH8C80+xAelSSVFolwQAAAAAAAHVlWI37ErUulaPk+hgeYnCUJuElSUXRrrQHAAAAAAAAAAAAAAAAABa2Oz4bM7r4zdF2ICmAAAAAAAAAg7zZ8GX41wuJP0rRgYAAAAAAAAAAAAAAAAAD0m2R8ODaXU33tsDSAAAAAAAAAlb9HyWZcnJd9PcBHAAAAAAAAAAAAAAAAAPS7e64Vn+KA0AAAAAAAAAJm+v8Ftf3ewCKAAAAAAAAAAAAAAAAAX9muqeGo9NttP06+0DcAAAAAAAAAjb7dTu2ra+VOT9P8AQCWAAAAAAAAAAAAAAAAAUNmyPt5Ltv4bui/kuAF0AAAAAAADiUlGLlJ0SVW+oDzOXfd/Ind6JPRdS0QHSAAAAAAAAAAAAAAAAAE2nVaNcGB6Lbs6OTao9LsF51z60BrAAAAAABJ3jOVHjW3r/sa9QEgAAAAAAAAAAAAAAAAAAAPu1duWriuW34ZR4MC9hbnZyEoy8l36XwfYBsAAADaSq9EuLAlZ+7xSdrGdW9Hc5dgEdtt1erfFgAAAAAAAAAAAAAAAAADVjbblX6NR8MH80tEBRs7HYivyzlN8lovaBPzduvY0m6eK10TXtAyAarO55lpJK54orolr+4GqO/Xaea1FvqbXvA+Z77kNeW3GPbV+4DJfzcm/pcm3H6Vou5AdAFLC2ed2Pjv1txa8sV8T6wOL+yZEKu1JXFy4MDBOE4ScZxcZLinoB8gAAAAAAAAAAAB242LeyJ+C3GvN9C7QLmJtePYpKS+5c+p8F2IDYAANJqj1T4oCfk7Nj3G5Wn9qXJax7gJ93Z82D8sVNc4v30A6Xg5i42Z+iLfqARwcyT0sz9MWvWBps7LlTf5Grce9/oBTxdtxseklHxT+uWr9AGoAB138ezfj4bsFJdD6V2MCPm7RdtJzs1uW1xXzL3gTgAAAAAAAAADRhYc8q74I6RWs5ckB6GxYtWLat21SK731sDsAAAAAAAAAAAAAAAASt021NO/YjrxuQXT1oCOAAAAAAABzGLlJRSq26JAelwsWONYjbXxcZvmwO8AAAAAAAAAAAAAAAAAAef3TEWPkVivx3NY9T6UBiAAAAAABo2+VmGXblddIJ8eivRUD0oAAAAAAAAAAAAAAAAAAAYt4tKeFKVNYNSXfRgefAAAAAAAAr7VuSSWPedKaW5v1MCsAAAAAAAAAAAAAAAAAAIe6bj96Ts2n+JPzSXzP3ATgAAAAAAAAFbbt1UUrOQ9FpC4/UwK6aaqtU+DAAAAAAAAAAAAAAA4lKMIuUmoxWrb4ARNx3R3q2rLpa4Sl0y/YCcAAAAAAAAAAANmFud7G8r89r6X0dgFvGzLGRGtuWvTF6NAdwAAAAAAAAAAAy5W442PVN+K59EePp5ARMvOv5MvO6QXCC4AZwAAAAAAAAAAAAAcxlKLUotprg1owN+PvORborq+7Hnwl3gUbO74VzRydt8pKn68ANcJwmqwkpLmnUDkAAAAfNy9atqtyagut0AxXt5xIV8Fbj6lRd7Am5G65V6qUvtwfyx94GMAAAAAAAAAAAAAAAAAAAOU2nVOj5gdsc3LiqRvTpyqwOxbnnrhdfpSfrQB7pnv/AGvuS9gHXPMy5/Fem1yq0v0A6W29XqwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//Z";
-  const _sfc_main$1o = {
+  const _sfc_main$1p = {
     name: "u-avatar",
     mixins: [mpMixin, mixin, props$x],
     data() {
@@ -5125,7 +5127,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1n(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1o(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$9);
     return vue.openBlock(), vue.createElementBlock(
@@ -5176,7 +5178,365 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$1n], ["__scopeId", "data-v-34d954f9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-avatar/u-avatar.vue"]]);
+  const __easycom_0$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1p, [["render", _sfc_render$1o], ["__scopeId", "data-v-34d954f9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-avatar/u-avatar.vue"]]);
+  var commonjsGlobal = typeof globalThis !== "undefined" ? globalThis : typeof window !== "undefined" ? window : typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : {};
+  function getDefaultExportFromCjs(x) {
+    return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, "default") ? x["default"] : x;
+  }
+  var dayjs_min = { exports: {} };
+  (function(module, exports) {
+    !function(t, e) {
+      module.exports = e();
+    }(commonjsGlobal, function() {
+      var t = 1e3, e = 6e4, n = 36e5, r = "millisecond", i = "second", s = "minute", u = "hour", a = "day", o = "week", c = "month", f = "quarter", h = "year", d = "date", l = "Invalid Date", $ = /^(\d{4})[-/]?(\d{1,2})?[-/]?(\d{0,2})[Tt\s]*(\d{1,2})?:?(\d{1,2})?:?(\d{1,2})?[.:]?(\d+)?$/, y = /\[([^\]]+)]|Y{1,4}|M{1,4}|D{1,2}|d{1,4}|H{1,2}|h{1,2}|a|A|m{1,2}|s{1,2}|Z{1,2}|SSS/g, M2 = { name: "en", weekdays: "Sunday_Monday_Tuesday_Wednesday_Thursday_Friday_Saturday".split("_"), months: "January_February_March_April_May_June_July_August_September_October_November_December".split("_"), ordinal: function(t2) {
+        var e2 = ["th", "st", "nd", "rd"], n2 = t2 % 100;
+        return "[" + t2 + (e2[(n2 - 20) % 10] || e2[n2] || e2[0]) + "]";
+      } }, m = function(t2, e2, n2) {
+        var r2 = String(t2);
+        return !r2 || r2.length >= e2 ? t2 : "" + Array(e2 + 1 - r2.length).join(n2) + t2;
+      }, v = { s: m, z: function(t2) {
+        var e2 = -t2.utcOffset(), n2 = Math.abs(e2), r2 = Math.floor(n2 / 60), i2 = n2 % 60;
+        return (e2 <= 0 ? "+" : "-") + m(r2, 2, "0") + ":" + m(i2, 2, "0");
+      }, m: function t2(e2, n2) {
+        if (e2.date() < n2.date())
+          return -t2(n2, e2);
+        var r2 = 12 * (n2.year() - e2.year()) + (n2.month() - e2.month()), i2 = e2.clone().add(r2, c), s2 = n2 - i2 < 0, u2 = e2.clone().add(r2 + (s2 ? -1 : 1), c);
+        return +(-(r2 + (n2 - i2) / (s2 ? i2 - u2 : u2 - i2)) || 0);
+      }, a: function(t2) {
+        return t2 < 0 ? Math.ceil(t2) || 0 : Math.floor(t2);
+      }, p: function(t2) {
+        return { M: c, y: h, w: o, d: a, D: d, h: u, m: s, s: i, ms: r, Q: f }[t2] || String(t2 || "").toLowerCase().replace(/s$/, "");
+      }, u: function(t2) {
+        return void 0 === t2;
+      } }, g = "en", D2 = {};
+      D2[g] = M2;
+      var p = "$isDayjsObject", S2 = function(t2) {
+        return t2 instanceof _ || !(!t2 || !t2[p]);
+      }, w = function t2(e2, n2, r2) {
+        var i2;
+        if (!e2)
+          return g;
+        if ("string" == typeof e2) {
+          var s2 = e2.toLowerCase();
+          D2[s2] && (i2 = s2), n2 && (D2[s2] = n2, i2 = s2);
+          var u2 = e2.split("-");
+          if (!i2 && u2.length > 1)
+            return t2(u2[0]);
+        } else {
+          var a2 = e2.name;
+          D2[a2] = e2, i2 = a2;
+        }
+        return !r2 && i2 && (g = i2), i2 || !r2 && g;
+      }, O = function(t2, e2) {
+        if (S2(t2))
+          return t2.clone();
+        var n2 = "object" == typeof e2 ? e2 : {};
+        return n2.date = t2, n2.args = arguments, new _(n2);
+      }, b = v;
+      b.l = w, b.i = S2, b.w = function(t2, e2) {
+        return O(t2, { locale: e2.$L, utc: e2.$u, x: e2.$x, $offset: e2.$offset });
+      };
+      var _ = function() {
+        function M3(t2) {
+          this.$L = w(t2.locale, null, true), this.parse(t2), this.$x = this.$x || t2.x || {}, this[p] = true;
+        }
+        var m2 = M3.prototype;
+        return m2.parse = function(t2) {
+          this.$d = function(t3) {
+            var e2 = t3.date, n2 = t3.utc;
+            if (null === e2)
+              return /* @__PURE__ */ new Date(NaN);
+            if (b.u(e2))
+              return /* @__PURE__ */ new Date();
+            if (e2 instanceof Date)
+              return new Date(e2);
+            if ("string" == typeof e2 && !/Z$/i.test(e2)) {
+              var r2 = e2.match($);
+              if (r2) {
+                var i2 = r2[2] - 1 || 0, s2 = (r2[7] || "0").substring(0, 3);
+                return n2 ? new Date(Date.UTC(r2[1], i2, r2[3] || 1, r2[4] || 0, r2[5] || 0, r2[6] || 0, s2)) : new Date(r2[1], i2, r2[3] || 1, r2[4] || 0, r2[5] || 0, r2[6] || 0, s2);
+              }
+            }
+            return new Date(e2);
+          }(t2), this.init();
+        }, m2.init = function() {
+          var t2 = this.$d;
+          this.$y = t2.getFullYear(), this.$M = t2.getMonth(), this.$D = t2.getDate(), this.$W = t2.getDay(), this.$H = t2.getHours(), this.$m = t2.getMinutes(), this.$s = t2.getSeconds(), this.$ms = t2.getMilliseconds();
+        }, m2.$utils = function() {
+          return b;
+        }, m2.isValid = function() {
+          return !(this.$d.toString() === l);
+        }, m2.isSame = function(t2, e2) {
+          var n2 = O(t2);
+          return this.startOf(e2) <= n2 && n2 <= this.endOf(e2);
+        }, m2.isAfter = function(t2, e2) {
+          return O(t2) < this.startOf(e2);
+        }, m2.isBefore = function(t2, e2) {
+          return this.endOf(e2) < O(t2);
+        }, m2.$g = function(t2, e2, n2) {
+          return b.u(t2) ? this[e2] : this.set(n2, t2);
+        }, m2.unix = function() {
+          return Math.floor(this.valueOf() / 1e3);
+        }, m2.valueOf = function() {
+          return this.$d.getTime();
+        }, m2.startOf = function(t2, e2) {
+          var n2 = this, r2 = !!b.u(e2) || e2, f2 = b.p(t2), l2 = function(t3, e3) {
+            var i2 = b.w(n2.$u ? Date.UTC(n2.$y, e3, t3) : new Date(n2.$y, e3, t3), n2);
+            return r2 ? i2 : i2.endOf(a);
+          }, $2 = function(t3, e3) {
+            return b.w(n2.toDate()[t3].apply(n2.toDate("s"), (r2 ? [0, 0, 0, 0] : [23, 59, 59, 999]).slice(e3)), n2);
+          }, y2 = this.$W, M4 = this.$M, m3 = this.$D, v2 = "set" + (this.$u ? "UTC" : "");
+          switch (f2) {
+            case h:
+              return r2 ? l2(1, 0) : l2(31, 11);
+            case c:
+              return r2 ? l2(1, M4) : l2(0, M4 + 1);
+            case o:
+              var g2 = this.$locale().weekStart || 0, D3 = (y2 < g2 ? y2 + 7 : y2) - g2;
+              return l2(r2 ? m3 - D3 : m3 + (6 - D3), M4);
+            case a:
+            case d:
+              return $2(v2 + "Hours", 0);
+            case u:
+              return $2(v2 + "Minutes", 1);
+            case s:
+              return $2(v2 + "Seconds", 2);
+            case i:
+              return $2(v2 + "Milliseconds", 3);
+            default:
+              return this.clone();
+          }
+        }, m2.endOf = function(t2) {
+          return this.startOf(t2, false);
+        }, m2.$set = function(t2, e2) {
+          var n2, o2 = b.p(t2), f2 = "set" + (this.$u ? "UTC" : ""), l2 = (n2 = {}, n2[a] = f2 + "Date", n2[d] = f2 + "Date", n2[c] = f2 + "Month", n2[h] = f2 + "FullYear", n2[u] = f2 + "Hours", n2[s] = f2 + "Minutes", n2[i] = f2 + "Seconds", n2[r] = f2 + "Milliseconds", n2)[o2], $2 = o2 === a ? this.$D + (e2 - this.$W) : e2;
+          if (o2 === c || o2 === h) {
+            var y2 = this.clone().set(d, 1);
+            y2.$d[l2]($2), y2.init(), this.$d = y2.set(d, Math.min(this.$D, y2.daysInMonth())).$d;
+          } else
+            l2 && this.$d[l2]($2);
+          return this.init(), this;
+        }, m2.set = function(t2, e2) {
+          return this.clone().$set(t2, e2);
+        }, m2.get = function(t2) {
+          return this[b.p(t2)]();
+        }, m2.add = function(r2, f2) {
+          var d2, l2 = this;
+          r2 = Number(r2);
+          var $2 = b.p(f2), y2 = function(t2) {
+            var e2 = O(l2);
+            return b.w(e2.date(e2.date() + Math.round(t2 * r2)), l2);
+          };
+          if ($2 === c)
+            return this.set(c, this.$M + r2);
+          if ($2 === h)
+            return this.set(h, this.$y + r2);
+          if ($2 === a)
+            return y2(1);
+          if ($2 === o)
+            return y2(7);
+          var M4 = (d2 = {}, d2[s] = e, d2[u] = n, d2[i] = t, d2)[$2] || 1, m3 = this.$d.getTime() + r2 * M4;
+          return b.w(m3, this);
+        }, m2.subtract = function(t2, e2) {
+          return this.add(-1 * t2, e2);
+        }, m2.format = function(t2) {
+          var e2 = this, n2 = this.$locale();
+          if (!this.isValid())
+            return n2.invalidDate || l;
+          var r2 = t2 || "YYYY-MM-DDTHH:mm:ssZ", i2 = b.z(this), s2 = this.$H, u2 = this.$m, a2 = this.$M, o2 = n2.weekdays, c2 = n2.months, f2 = n2.meridiem, h2 = function(t3, n3, i3, s3) {
+            return t3 && (t3[n3] || t3(e2, r2)) || i3[n3].slice(0, s3);
+          }, d2 = function(t3) {
+            return b.s(s2 % 12 || 12, t3, "0");
+          }, $2 = f2 || function(t3, e3, n3) {
+            var r3 = t3 < 12 ? "AM" : "PM";
+            return n3 ? r3.toLowerCase() : r3;
+          };
+          return r2.replace(y, function(t3, r3) {
+            return r3 || function(t4) {
+              switch (t4) {
+                case "YY":
+                  return String(e2.$y).slice(-2);
+                case "YYYY":
+                  return b.s(e2.$y, 4, "0");
+                case "M":
+                  return a2 + 1;
+                case "MM":
+                  return b.s(a2 + 1, 2, "0");
+                case "MMM":
+                  return h2(n2.monthsShort, a2, c2, 3);
+                case "MMMM":
+                  return h2(c2, a2);
+                case "D":
+                  return e2.$D;
+                case "DD":
+                  return b.s(e2.$D, 2, "0");
+                case "d":
+                  return String(e2.$W);
+                case "dd":
+                  return h2(n2.weekdaysMin, e2.$W, o2, 2);
+                case "ddd":
+                  return h2(n2.weekdaysShort, e2.$W, o2, 3);
+                case "dddd":
+                  return o2[e2.$W];
+                case "H":
+                  return String(s2);
+                case "HH":
+                  return b.s(s2, 2, "0");
+                case "h":
+                  return d2(1);
+                case "hh":
+                  return d2(2);
+                case "a":
+                  return $2(s2, u2, true);
+                case "A":
+                  return $2(s2, u2, false);
+                case "m":
+                  return String(u2);
+                case "mm":
+                  return b.s(u2, 2, "0");
+                case "s":
+                  return String(e2.$s);
+                case "ss":
+                  return b.s(e2.$s, 2, "0");
+                case "SSS":
+                  return b.s(e2.$ms, 3, "0");
+                case "Z":
+                  return i2;
+              }
+              return null;
+            }(t3) || i2.replace(":", "");
+          });
+        }, m2.utcOffset = function() {
+          return 15 * -Math.round(this.$d.getTimezoneOffset() / 15);
+        }, m2.diff = function(r2, d2, l2) {
+          var $2, y2 = this, M4 = b.p(d2), m3 = O(r2), v2 = (m3.utcOffset() - this.utcOffset()) * e, g2 = this - m3, D3 = function() {
+            return b.m(y2, m3);
+          };
+          switch (M4) {
+            case h:
+              $2 = D3() / 12;
+              break;
+            case c:
+              $2 = D3();
+              break;
+            case f:
+              $2 = D3() / 3;
+              break;
+            case o:
+              $2 = (g2 - v2) / 6048e5;
+              break;
+            case a:
+              $2 = (g2 - v2) / 864e5;
+              break;
+            case u:
+              $2 = g2 / n;
+              break;
+            case s:
+              $2 = g2 / e;
+              break;
+            case i:
+              $2 = g2 / t;
+              break;
+            default:
+              $2 = g2;
+          }
+          return l2 ? $2 : b.a($2);
+        }, m2.daysInMonth = function() {
+          return this.endOf(c).$D;
+        }, m2.$locale = function() {
+          return D2[this.$L];
+        }, m2.locale = function(t2, e2) {
+          if (!t2)
+            return this.$L;
+          var n2 = this.clone(), r2 = w(t2, e2, true);
+          return r2 && (n2.$L = r2), n2;
+        }, m2.clone = function() {
+          return b.w(this.$d, this);
+        }, m2.toDate = function() {
+          return new Date(this.valueOf());
+        }, m2.toJSON = function() {
+          return this.isValid() ? this.toISOString() : null;
+        }, m2.toISOString = function() {
+          return this.$d.toISOString();
+        }, m2.toString = function() {
+          return this.$d.toUTCString();
+        }, M3;
+      }(), k = _.prototype;
+      return O.prototype = k, [["$ms", r], ["$s", i], ["$m", s], ["$H", u], ["$W", a], ["$M", c], ["$y", h], ["$D", d]].forEach(function(t2) {
+        k[t2[1]] = function(e2) {
+          return this.$g(e2, t2[0], t2[1]);
+        };
+      }), O.extend = function(t2, e2) {
+        return t2.$i || (t2(e2, _, O), t2.$i = true), O;
+      }, O.locale = w, O.isDayjs = S2, O.unix = function(t2) {
+        return O(1e3 * t2);
+      }, O.en = D2[g], O.Ls = D2, O.p = {}, O;
+    });
+  })(dayjs_min);
+  var dayjs_minExports = dayjs_min.exports;
+  const dayjs$1 = /* @__PURE__ */ getDefaultExportFromCjs(dayjs_minExports);
+  const moment = (time, type2 = 1) => {
+    let format2;
+    if (type2 === 1)
+      format2 = "YYYY-MM-DD HH:mm:ss";
+    else if (type2 === 2)
+      format2 = "YYYY-MM-DD";
+    else if (type2 === 3)
+      format2 = "HH:mm:ss";
+    else if (type2 === 4)
+      format2 = "HH:mm";
+    else if (type2 === 5)
+      format2 = "YYYY-MM-DD HH";
+    else if (type2 === 6)
+      format2 = "MM月DD日";
+    else
+      format2 = type2;
+    const result = dayjs$1(time).format(format2);
+    return result !== "Invalid date" ? result : "--";
+  };
+  const getDayOfWeek = (time) => {
+    const dayOfWeek = ["日", "一", "二", "三", "四", "五", "六"];
+    let dayIndex = dayjs$1(time).day();
+    return `星期${dayOfWeek[dayIndex]}`;
+  };
+  async function getAddressByCoordinate(position) {
+    const {
+      longitude,
+      latitude
+    } = position;
+    const key = "1b26964df358c90ef81d647a3249c5ff";
+    const url2 = `https://restapi.amap.com/v3/geocode/regeo?key=${key}&location=${longitude},${latitude}`;
+    try {
+      const data = await new Promise((resolve, reject) => {
+        uni.request({
+          url: url2,
+          success: (res) => {
+            formatAppLog("log", "at utils/tools.js:69", res);
+            if (res.data && res.data.regeocode) {
+              const {
+                province,
+                city,
+                district,
+                township,
+                streetNumber
+              } = res.data.regeocode.addressComponent;
+              let temp = province + city + district + township + streetNumber.street + streetNumber.number;
+              return resolve(temp);
+            }
+          },
+          fail: (error2) => {
+            reject(error2);
+          }
+        });
+      });
+      return data;
+    } catch (error2) {
+      formatAppLog("error", "at utils/tools.js:90", error2);
+    }
+  }
+  function getObjectURL(file, type2) {
+    return window.URL.createObjectURL(new Blob([file], { type: type2 }));
+  }
   const props$w = defineMixin({
     props: {
       // 是否显示圆点
@@ -5254,7 +5614,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1n = {
+  const _sfc_main$1o = {
     name: "u-badge",
     mixins: [mpMixin, props$w, mixin],
     computed: {
@@ -5300,7 +5660,7 @@ This will fail in production.`);
       addStyle
     }
   };
-  function _sfc_render$1m(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1n(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show && ((Number(_ctx.value) === 0 ? _ctx.showZero : true) || _ctx.isDot) ? (vue.openBlock(), vue.createElementBlock(
       "text",
       {
@@ -5313,7 +5673,7 @@ This will fail in production.`);
       /* TEXT, CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1n, [["render", _sfc_render$1m], ["__scopeId", "data-v-06cca9b7"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-badge/u-badge.vue"]]);
+  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$1n], ["__scopeId", "data-v-06cca9b7"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-badge/u-badge.vue"]]);
   const props$v = defineMixin({
     props: {
       // item标签的名称，作为与u-tabbar的value参数匹配的标识符
@@ -5348,7 +5708,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1m = {
+  const _sfc_main$1n = {
     name: "u-tabbar-item",
     mixins: [mpMixin, mixin, props$v],
     data() {
@@ -5400,7 +5760,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1l(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1m(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     const _component_u_badge = resolveEasycom(vue.resolveDynamicComponent("u-badge"), __easycom_1$8);
     return vue.openBlock(), vue.createElementBlock(
@@ -5454,11 +5814,11 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_7 = /* @__PURE__ */ _export_sfc(_sfc_main$1m, [["render", _sfc_render$1l], ["__scopeId", "data-v-e01cdc2c"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar-item/u-tabbar-item.vue"]]);
+  const __easycom_7 = /* @__PURE__ */ _export_sfc(_sfc_main$1n, [["render", _sfc_render$1m], ["__scopeId", "data-v-e01cdc2c"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar-item/u-tabbar-item.vue"]]);
   const props$u = defineMixin({
     props: {}
   });
-  const _sfc_main$1l = {
+  const _sfc_main$1m = {
     name: "u-safe-bottom",
     mixins: [mpMixin, mixin, props$u],
     data() {
@@ -5476,7 +5836,7 @@ This will fail in production.`);
     mounted() {
     }
   };
-  function _sfc_render$1k(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1l(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5488,7 +5848,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_3$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1l, [["render", _sfc_render$1k], ["__scopeId", "data-v-f3d22cfe"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-safe-bottom/u-safe-bottom.vue"]]);
+  const __easycom_3$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1m, [["render", _sfc_render$1l], ["__scopeId", "data-v-f3d22cfe"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-safe-bottom/u-safe-bottom.vue"]]);
   const props$t = defineMixin({
     props: {
       // 当前匹配项的name
@@ -5533,7 +5893,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1k = {
+  const _sfc_main$1l = {
     name: "u-tabbar",
     mixins: [mpMixin, mixin, props$t],
     data() {
@@ -5585,7 +5945,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1j(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1k(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_safe_bottom = resolveEasycom(vue.resolveDynamicComponent("u-safe-bottom"), __easycom_3$4);
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-tabbar" }, [
       vue.createElementVNode(
@@ -5620,7 +5980,7 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const __easycom_8 = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-b9276d10"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar/u-tabbar.vue"]]);
+  const __easycom_8 = /* @__PURE__ */ _export_sfc(_sfc_main$1l, [["render", _sfc_render$1k], ["__scopeId", "data-v-b9276d10"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar/u-tabbar.vue"]]);
   const useGlobalStore = defineStore({
     id: "geeker-global",
     // 修改默认值之后，需清除 localStorage 数据
@@ -5693,7 +6053,7 @@ This will fail in production.`);
     }
   };
   uni.addInterceptor("reLaunch", navigateToInterceptor);
-  const _sfc_main$1j = {
+  const _sfc_main$1k = {
     __name: "Tabbar",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -5717,28 +6077,28 @@ This will fail in production.`);
             title: "首页",
             icon: "home",
             name: "0",
-            type: "0,1",
+            type: "3,5",
             path: "/pages/home/index"
           },
           {
             title: "消息",
             icon: "email",
             name: "1",
-            type: "1",
+            type: "5",
             path: "/pages/message/index"
           },
           {
             title: "管控列表",
             icon: "file-text",
             name: "2",
-            type: "0",
+            type: "3",
             path: "/pages/control/index"
           },
           {
             title: "我的",
             icon: "account",
             name: "3",
-            type: "0,1",
+            type: "3,5",
             path: "/pages/my/index"
           }
         ].filter((item) => item.type.includes(userStore.userInfo.type));
@@ -5752,7 +6112,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$1i(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1j(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_tabbar_item = resolveEasycom(vue.resolveDynamicComponent("up-tabbar-item"), __easycom_7);
     const _component_up_tabbar = resolveEasycom(vue.resolveDynamicComponent("up-tabbar"), __easycom_8);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
@@ -5781,149 +6141,94 @@ This will fail in production.`);
       }, 8, ["value"])
     ]);
   }
-  const Tabbar = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$1i], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Tabbar.vue"]]);
-  const codeImg = "/static/image/green.png";
-  const defaultImg = "/static/image/defaultPeople.png";
-  const _sfc_main$1i = {
+  const Tabbar = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Tabbar.vue"]]);
+  const _sfc_main$1j = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
       const userStore = useUserStore();
       const state = vue.reactive({
         videoShow: false,
-        info: ""
+        info: "",
+        currentTime: "",
+        currentDate: "",
+        codeImg: "",
+        timer: "",
+        menuList: []
       });
       const fullIcon = (type2) => {
         state.info = uni.getSystemInfoSync();
         return "../../static/icon/" + type2 + ".png";
       };
-      const menuList = vue.computed(() => {
-        return [
-          {
-            icon: "calendar",
-            name: "每日签到",
-            type: "1",
-            path: "/pages/signIn/signIn"
-          },
-          {
-            icon: "calendar",
-            name: "每日签到",
-            type: "0",
-            path: "/pages/signIn/index"
-          },
-          {
-            icon: "apply",
-            name: "请假申请",
-            type: "1",
-            path: "/pages/leave/index"
-          },
-          {
-            icon: "apply",
-            name: "请假申请",
-            type: "0",
-            path: "/pages/leave/list"
-          },
-          {
-            icon: "paper",
-            name: "我的传唤",
-            type: "1",
-            path: "/pages/call/index"
-          },
-          {
-            icon: "paper",
-            name: "传唤",
-            type: "0",
-            path: "/pages/call/list"
-          },
-          {
-            icon: "file1",
-            name: "我的抽查",
-            type: "1",
-            path: "/pages/check/index"
-          },
-          {
-            icon: "file1",
-            name: "抽查",
-            type: "0",
-            path: "/pages/check/list"
-          },
-          {
-            icon: "file3",
-            name: "典型案例",
-            type: "1",
-            path: "/pages/user/case/index"
-          },
-          {
-            icon: "learn",
-            name: "学习答题",
-            type: "1",
-            path: "/pages/user/learn/index"
-          },
-          {
-            icon: "file2",
-            name: "法律法规",
-            type: "1",
-            path: "/pages/user/law/index"
-          },
-          {
-            icon: "activity",
-            name: "活动任务",
-            type: "1",
-            path: "/pages/user/activity/index"
-          },
-          {
-            icon: "location",
-            name: "我的轨迹",
-            type: "1",
-            path: "/pages/user/trace/index"
-          },
-          {
-            icon: "error",
-            name: "异常报告",
-            type: "0",
-            path: "/pages/admin/exceptionReport/index"
-          },
-          {
-            icon: "warn",
-            name: "同案接触告警",
-            type: "0",
-            path: "/pages/admin/touchWarn/index"
-          },
-          {
-            icon: "edit",
-            name: "申诉管理",
-            type: "0",
-            path: "/pages/admin/appeal/index"
-          },
-          {
-            icon: "upload",
-            name: "任务发布",
-            type: "0",
-            path: "/pages/admin/publish/index"
-          }
-        ].filter((item) => item.type.includes(userStore.userInfo.type));
-      });
       const onJump = (path) => {
         uni.navigateTo({
           url: path
         });
       };
-      const __returned__ = { userStore, state, fullIcon, menuList, onJump, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
+      const init = async () => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.getUserAppResource();
+        if (retCode == "000")
+          state.menuList = result;
+        let api = {
+          3: uni.Request.getChargeOperateVideo,
+          5: uni.Request.getNonCustodialOperateVideo
+        };
+        const res = await api[userStore.userInfo.type]();
+        if (res.retCode == "000")
+          formatAppLog("log", "at pages/home/index.vue:125", res.result);
+        if (userStore.userInfo.type == "5") {
+          const res1 = await uni.Request.generateCodeToStream({
+            apiFile: 111
+          });
+          if (res1.retCode == "000") {
+            state.codeImg = res1.result;
+          }
+        }
+      };
+      const getNowTime = () => {
+        state.currentTime = moment(void 0, 4);
+        state.currentDate = moment(void 0, 6) + " " + getDayOfWeek();
+      };
+      const getImage = (e) => {
+        formatAppLog("log", "at pages/home/index.vue:142", e);
+      };
+      onShow(() => {
+        getNowTime();
+        state.timer = setInterval(() => {
+          getNowTime();
+        }, 6e4);
+      });
+      onHide(() => {
+        clearInterval(state.timer);
+      });
+      onLoad(async () => {
+        init();
+      });
+      const __returned__ = { userStore, state, fullIcon, onJump, init, getNowTime, getImage, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
         return useUserStore;
       }, get onLoad() {
         return onLoad;
+      }, get onShow() {
+        return onShow;
+      }, get onHide() {
+        return onHide;
+      }, get moment() {
+        return moment;
+      }, get getDayOfWeek() {
+        return getDayOfWeek;
+      }, get getObjectURL() {
+        return getObjectURL;
       }, get Tabbar() {
         return Tabbar;
-      }, get codeImg() {
-        return codeImg;
-      }, get defaultImg() {
-        return defaultImg;
       } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
   };
-  function _sfc_render$1h(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1i(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_0$a);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
@@ -5932,30 +6237,42 @@ This will fail in production.`);
       vue.createElementVNode("view", { class: "p-[16px]" }, [
         vue.createElementVNode("view", { class: "flex items-center m-[10px]" }, [
           vue.createVNode(_component_up_avatar, {
-            src: $setup.defaultImg,
+            src: "",
             size: 60
-          }, null, 8, ["src"]),
+          }),
           vue.createElementVNode("view", { class: "p-[10px] z-10" }, [
             vue.createElementVNode("view", { class: "text-white py-[5px]" }, " 张三 "),
             vue.createElementVNode(
               "view",
               { class: "text-[#eee]" },
-              vue.toDisplayString($setup.userStore.userInfo.type == "1" ? "非羁押人员" : "检察官"),
+              vue.toDisplayString($setup.userStore.userInfo.type == "5" ? "非羁押人员" : "检察官"),
               1
               /* TEXT */
             )
           ])
         ]),
         vue.createElementVNode("view", { class: "bg-[#0055ff] text-white mt-[40px] mx-[10px] p-[10px] rounded-t-[10rpx] flex justify-between z-10 relative" }, [
-          vue.createElementVNode("view", { class: "" }, " 12:00 "),
-          vue.createElementVNode("view", { class: "" }, " 11月13日 星期三 ")
+          vue.createElementVNode(
+            "view",
+            { class: "" },
+            vue.toDisplayString($setup.state.currentTime),
+            1
+            /* TEXT */
+          ),
+          vue.createElementVNode(
+            "view",
+            { class: "" },
+            vue.toDisplayString($setup.state.currentDate),
+            1
+            /* TEXT */
+          )
         ]),
         vue.createCommentVNode(" 金刚区 "),
         vue.createElementVNode("view", { class: "bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid grid grid-cols-4 gap-3 z-10 relative" }, [
           (vue.openBlock(true), vue.createElementBlock(
             vue.Fragment,
             null,
-            vue.renderList($setup.menuList, (item) => {
+            vue.renderList($setup.state.menuList, (item) => {
               return vue.openBlock(), vue.createElementBlock("view", {
                 class: "flex flex-col items-center",
                 key: item.name,
@@ -5978,17 +6295,17 @@ This will fail in production.`);
             /* KEYED_FRAGMENT */
           ))
         ]),
-        $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock("view", {
+        $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", {
           key: 0,
           class: "mt-[10px] bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid text-center"
         }, [
-          vue.createElementVNode("image", {
-            src: $setup.codeImg,
-            mode: "",
-            class: "w-[250px] h-[250px]"
-          }, null, 8, ["src"])
+          vue.createElementVNode("img", {
+            src: $setup.state.codeImg,
+            class: "w-[250px] h-[250px]",
+            onError: $setup.getImage
+          }, null, 40, ["src"])
         ])) : vue.createCommentVNode("v-if", true),
-        $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createElementBlock("view", {
+        $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createElementBlock("view", {
           key: 1,
           class: "my-[20px]"
         }, [
@@ -6043,7 +6360,7 @@ This will fail in production.`);
       }, null, 8, ["type"])
     ]);
   }
-  const PagesHomeIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$1h], ["__scopeId", "data-v-4978fed5"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/home/index.vue"]]);
+  const PagesHomeIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$1i], ["__scopeId", "data-v-4978fed5"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/home/index.vue"]]);
   const props$s = defineMixin({
     props: {
       color: {
@@ -6077,7 +6394,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1h = {
+  const _sfc_main$1i = {
     name: "u-line",
     mixins: [mpMixin, mixin, props$s],
     computed: {
@@ -6102,7 +6419,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1g(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1h(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -6114,7 +6431,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_0$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1h, [["render", _sfc_render$1g], ["__scopeId", "data-v-72791e59"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line/u-line.vue"]]);
+  const __easycom_0$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$1h], ["__scopeId", "data-v-72791e59"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line/u-line.vue"]]);
   const props$r = defineMixin({
     props: {
       // 标题
@@ -6225,7 +6542,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1g = {
+  const _sfc_main$1h = {
     name: "u-cell",
     data() {
       return {};
@@ -6252,7 +6569,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1f(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1g(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     return vue.openBlock(), vue.createElementBlock("view", {
@@ -6356,7 +6673,7 @@ This will fail in production.`);
       _ctx.border ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true)
     ], 14, ["hover-class"]);
   }
-  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1g, [["render", _sfc_render$1f], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
+  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1h, [["render", _sfc_render$1g], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
   const props$q = defineMixin({
     props: {
       // 分组标题
@@ -6371,14 +6688,14 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1f = {
+  const _sfc_main$1g = {
     name: "u-cell-group",
     mixins: [mpMixin, mixin, props$q],
     methods: {
       addStyle
     }
   };
-  function _sfc_render$1e(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1f(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     return vue.openBlock(), vue.createElementBlock(
       "view",
@@ -6410,7 +6727,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_2$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1f, [["render", _sfc_render$1e], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
+  const __easycom_2$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1g, [["render", _sfc_render$1f], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
   const props$p = defineMixin({
     props: {
       // 是否显示组件
@@ -6580,7 +6897,7 @@ This will fail in production.`);
     rgbToHex,
     colorToRgba
   };
-  const _sfc_main$1e = {
+  const _sfc_main$1f = {
     name: "u-loading-icon",
     mixins: [mpMixin, mixin, props$p],
     data() {
@@ -6642,7 +6959,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1d(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1e(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -6705,7 +7022,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["render", _sfc_render$1d], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
+  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1f, [["render", _sfc_render$1e], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
   const props$o = defineMixin({
     props: {
       // 是否细边框
@@ -6881,7 +7198,7 @@ This will fail in production.`);
       }, wait);
     }
   }
-  const _sfc_main$1d = {
+  const _sfc_main$1e = {
     name: "u-button",
     mixins: [mpMixin, mixin, props$o],
     data() {
@@ -7011,7 +7328,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1c(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1d(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     return vue.openBlock(), vue.createElementBlock("button", {
@@ -7090,7 +7407,7 @@ This will fail in production.`);
       ))
     ], 46, ["hover-start-time", "hover-stay-time", "form-type", "open-type", "app-parameter", "hover-stop-propagation", "send-message-title", "send-message-path", "lang", "data-name", "session-from", "send-message-img", "show-message-card", "hover-class"]);
   }
-  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$1c], ["__scopeId", "data-v-5ce41ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-button/u-button.vue"]]);
+  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["render", _sfc_render$1d], ["__scopeId", "data-v-5ce41ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-button/u-button.vue"]]);
   const props$n = defineMixin({
     props: {
       // 是否展示组件
@@ -7173,7 +7490,7 @@ This will fail in production.`);
       }
     }
   };
-  const _sfc_main$1c = {
+  const _sfc_main$1d = {
     name: "u-transition",
     data() {
       return {
@@ -7217,7 +7534,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1b(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1c(_ctx, _cache, $props, $setup, $data, $options) {
     return $data.inited ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -7235,7 +7552,7 @@ This will fail in production.`);
       /* CLASS, STYLE, NEED_HYDRATION */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_4$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1c, [["render", _sfc_render$1b], ["__scopeId", "data-v-5cec8177"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-transition/u-transition.vue"]]);
+  const __easycom_4$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$1c], ["__scopeId", "data-v-5cec8177"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-transition/u-transition.vue"]]);
   const props$m = defineMixin({
     props: {
       // 是否显示遮罩
@@ -7260,7 +7577,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1b = {
+  const _sfc_main$1c = {
     name: "u-overlay",
     mixins: [mpMixin, mixin, props$m],
     computed: {
@@ -7284,7 +7601,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1a(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1b(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_transition = resolveEasycom(vue.resolveDynamicComponent("u-transition"), __easycom_4$3);
     return vue.openBlock(), vue.createBlock(_component_u_transition, {
       show: _ctx.show,
@@ -7300,7 +7617,7 @@ This will fail in production.`);
       /* FORWARDED */
     }, 8, ["show", "duration", "custom-style", "onClick"]);
   }
-  const __easycom_0$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1b, [["render", _sfc_render$1a], ["__scopeId", "data-v-9112bed9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-overlay/u-overlay.vue"]]);
+  const __easycom_0$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1c, [["render", _sfc_render$1b], ["__scopeId", "data-v-9112bed9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-overlay/u-overlay.vue"]]);
   const props$l = defineMixin({
     props: {
       bgColor: {
@@ -7309,7 +7626,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1a = {
+  const _sfc_main$1b = {
     name: "u-status-bar",
     mixins: [mpMixin, mixin, props$l],
     data() {
@@ -7324,7 +7641,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$19(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1a(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -7338,7 +7655,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_0$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1a, [["render", _sfc_render$19], ["__scopeId", "data-v-eb8e0cdd"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-status-bar/u-status-bar.vue"]]);
+  const __easycom_0$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1b, [["render", _sfc_render$1a], ["__scopeId", "data-v-eb8e0cdd"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-status-bar/u-status-bar.vue"]]);
   const props$k = defineMixin({
     props: {
       // 是否展示弹窗
@@ -7418,7 +7735,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$19 = {
+  const _sfc_main$1a = {
     name: "u-popup",
     mixins: [mpMixin, mixin, props$k],
     data() {
@@ -7534,7 +7851,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$18(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$19(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_overlay = resolveEasycom(vue.resolveDynamicComponent("u-overlay"), __easycom_0$7);
     const _component_u_status_bar = resolveEasycom(vue.resolveDynamicComponent("u-status-bar"), __easycom_0$6);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
@@ -7608,7 +7925,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$19, [["render", _sfc_render$18], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
+  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$1a, [["render", _sfc_render$19], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
   const props$j = defineMixin({
     props: {
       // 是否展示modal
@@ -7698,7 +8015,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$18 = {
+  const _sfc_main$19 = {
     name: "u-modal",
     mixins: [mpMixin, mixin, props$j],
     data() {
@@ -7742,7 +8059,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$17(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$18(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
     const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$2);
@@ -7899,13 +8216,31 @@ This will fail in production.`);
       /* FORWARDED */
     }, 8, ["zoom", "show", "class", "customStyle", "closeOnClickOverlay", "onClick"]);
   }
-  const __easycom_3$3 = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$17], ["__scopeId", "data-v-f667648f"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-modal/u-modal.vue"]]);
-  const _sfc_main$17 = {
+  const __easycom_3$3 = /* @__PURE__ */ _export_sfc(_sfc_main$19, [["render", _sfc_render$18], ["__scopeId", "data-v-f667648f"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-modal/u-modal.vue"]]);
+  var define_import_meta_env_default = { VITE_CJS_IGNORE_WARNING: "true", VITE_ROOT_DIR: "C:/Users/admin/Desktop/work/ds-move", VITE_USER_NODE_ENV: "development", BASE_URL: "/", MODE: "development", DEV: true, PROD: false, SSR: false };
+  const systemInfo = uni.getSystemInfoSync();
+  formatAppLog("log", "at config/index.js:11", "系统信息", systemInfo);
+  formatAppLog("log", "at config/index.js:12", define_import_meta_env_default);
+  const baseUrlList = {
+    // 开发环境
+    dev: "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service",
+    // 测试环境
+    test: "https://iotst-tob.leelen.net",
+    // 预生产环境
+    preview: "https://iotpre.leelen.net",
+    // 主线测试
+    pre: "https://iottest.leelen.net",
+    // 生产环境
+    pro: "https://iot.leelen.com"
+  };
+  const BASE_URL = baseUrlList["dev"];
+  formatAppLog("log", "at config/index.js:40", `BASE_URL`, BASE_URL);
+  const _sfc_main$18 = {
     __name: "UploadAvatar",
     props: {
       url: {
         type: String,
-        default: defaultImg
+        default: ""
       },
       size: {
         type: String,
@@ -7916,11 +8251,14 @@ This will fail in production.`);
         default: "circle"
       }
     },
-    setup(__props, { expose: __expose }) {
+    emits: "upload",
+    setup(__props, { expose: __expose, emit: __emit }) {
       __expose();
+      const emit = __emit;
       const props2 = __props;
       const state = vue.reactive({
         show: false,
+        url: "",
         actList: [{
           name: "从相册选择",
           key: "0"
@@ -7935,39 +8273,55 @@ This will fail in production.`);
           // 默认选择一张图片
           success: function(res) {
             const tempFilePaths = res.tempFilePaths;
-            formatAppLog("log", "at components/UploadAvatar.vue:42", "选择的图片路径：", tempFilePaths[0]);
+            formatAppLog("log", "at components/UploadAvatar.vue:44", "选择的图片路径：", res, tempFilePaths[0]);
+            uni.uploadFile({
+              url: BASE_URL + "/sys/common/upload/5",
+              filePath: tempFilePaths[0],
+              name: "file",
+              success: function(res2) {
+                let newData = JSON.parse(res2.data);
+                if (newData.retCode === "000") {
+                  state.url = tempFilePaths[0];
+                  emit("upload", state.url);
+                } else {
+                  wx.showToast({
+                    title: newData.retMessage,
+                    icon: "none"
+                  });
+                }
+              }
+            });
           },
           fail: function(err) {
-            formatAppLog("log", "at components/UploadAvatar.vue:46", "打开相册失败", err);
+            formatAppLog("log", "at components/UploadAvatar.vue:65", "打开相册失败", err);
           }
         });
       };
-      const __returned__ = { props: props2, state, openImagePicker, reactive: vue.reactive, get defaultImg() {
-        return defaultImg;
+      const __returned__ = { emit, props: props2, state, openImagePicker, reactive: vue.reactive, get BASE_URL() {
+        return BASE_URL;
       } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
   };
-  function _sfc_render$16(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$17(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(_component_up_avatar, {
-        src: $props.url,
+        src: $setup.state.url || $props.url,
         size: $props.size,
         shape: $props.shape,
         onClick: $setup.openImagePicker
       }, null, 8, ["src", "size", "shape"])
     ]);
   }
-  const UploadAvatar = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$16], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/UploadAvatar.vue"]]);
-  const _sfc_main$16 = {
+  const UploadAvatar = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$17], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/UploadAvatar.vue"]]);
+  const _sfc_main$17 = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
       const globalStore = useGlobalStore();
       const userStore = useUserStore();
-      const h5FaceVerifyPlugin2 = requireNativePlugin("DC-WBH5FaceVerifyService");
       const info = vue.ref({
         url: "@/static/icon/people.png"
       });
@@ -7981,15 +8335,15 @@ This will fail in production.`);
         return type2 == userStore.userInfo.type;
       };
       const enterH5FaceVerify = async () => {
-        formatAppLog("log", "at pages/my/index.vue:64", h5FaceVerifyPlugin2);
-        let url2 = "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/";
+        formatAppLog("log", "at pages/my/index.vue:64", h5FaceVerifyPlugin);
+        let url2 = "https://kyc1.qcloud.com/api/web/login?appId=TIDAlVSg&version=1.0.0&nonce=7hppt3l3ftn5820dkhkk49iu0908s73e&orderNo=p9hiksb3fqcuqzm0fozb34nlhzc9rc8l&faceId=tx1196444169965d7cf3816095010926&url=http://se.rohest.cn&from=App&userId=512ccfabf286a320facf6d1b4962a6f1&sign=AB7FC5E52979A78ECC717443079AF133C119F662&redirectType=1";
         let thirdurl = "/pages/my/index";
-        const res = await h5FaceVerifyPlugin2.startH5FaceVerify({
+        const res = await h5FaceVerifyPlugin.startH5FaceVerify({
           h5faceurl: url2,
           h5thirdurl: thirdurl
         }, (result) => {
           formatAppLog("log", "at pages/my/index.vue:72", result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
-          h5FaceVerifyPlugin2.destroyH5Activity(null);
+          h5FaceVerifyPlugin.destroyH5Activity(null);
         }, (result) => {
           formatAppLog("log", "at pages/my/index.vue:81", result, "自定义回调");
         });
@@ -8007,7 +8361,7 @@ This will fail in production.`);
           url: "/pages/login/index"
         });
       };
-      const __returned__ = { globalStore, userStore, h5FaceVerifyPlugin: h5FaceVerifyPlugin2, info, show, changePhone, cellAuth, enterH5FaceVerify, logout, reactive: vue.reactive, ref: vue.ref, computed: vue.computed, get Tabbar() {
+      const __returned__ = { globalStore, userStore, info, show, changePhone, cellAuth, enterH5FaceVerify, logout, reactive: vue.reactive, ref: vue.ref, computed: vue.computed, get Tabbar() {
         return Tabbar;
       }, get UploadAvatar() {
         return UploadAvatar;
@@ -8020,7 +8374,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$15(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$16(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$7);
     const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$3);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5);
@@ -8043,21 +8397,21 @@ This will fail in production.`);
             value: "男",
             border: false
           }),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 0,
             size: "large",
             title: "身份证号",
             value: "35215442154215235",
             border: false
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("0") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("3") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 1,
             size: "large",
             title: "单位",
             value: "厦门市人民检察院",
             border: false
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("0") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("3") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 2,
             size: "large",
             title: "职务",
@@ -8072,14 +8426,14 @@ This will fail in production.`);
             isLink: "",
             onClick: $setup.changePhone
           }),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 3,
             size: "large",
             title: "居住地点",
             value: "厦门集美区",
             border: false
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 4,
             size: "large",
             title: "人脸采集",
@@ -8088,28 +8442,28 @@ This will fail in production.`);
             isLink: "",
             onClick: $setup.enterH5FaceVerify
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 5,
             size: "large",
             title: "决定机关",
             value: "厦门市人民检察院",
             border: false
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 6,
             size: "large",
             title: "监管人",
             value: "余飞",
             border: false
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 7,
             size: "large",
             title: "取保候审周期",
             value: "2024/11/1-2024/11/30",
             border: false
           })) : vue.createCommentVNode("v-if", true),
-          $setup.cellAuth("1") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
+          $setup.cellAuth("5") ? (vue.openBlock(), vue.createBlock(_component_up_cell, {
             key: 8,
             size: "large",
             title: "活动/禁止区域",
@@ -8147,7 +8501,7 @@ This will fail in production.`);
       }, null, 8, ["type"])
     ]);
   }
-  const PagesMyIndex = /* @__PURE__ */ _export_sfc(_sfc_main$16, [["render", _sfc_render$15], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/my/index.vue"]]);
+  const PagesMyIndex = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$16], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/my/index.vue"]]);
   const props$i = defineMixin({
     props: {
       // 绑定的值
@@ -8351,7 +8705,7 @@ This will fail in production.`);
       }, wait);
     }
   }
-  const _sfc_main$15 = {
+  const _sfc_main$16 = {
     name: "u-input",
     mixins: [mpMixin, mixin, props$i],
     data() {
@@ -8521,7 +8875,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$14(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$15(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
@@ -8610,7 +8964,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0$5 = /* @__PURE__ */ _export_sfc(_sfc_main$15, [["render", _sfc_render$14], ["__scopeId", "data-v-df79975b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-input/u-input.vue"]]);
+  const __easycom_0$5 = /* @__PURE__ */ _export_sfc(_sfc_main$16, [["render", _sfc_render$15], ["__scopeId", "data-v-df79975b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-input/u-input.vue"]]);
   const props$h = defineMixin({
     props: {
       // input的label提示语
@@ -8664,7 +9018,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$14 = {
+  const _sfc_main$15 = {
     name: "u-form-item",
     mixins: [mpMixin, mixin, props$h],
     data() {
@@ -8743,7 +9097,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$13(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$14(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     return vue.openBlock(), vue.createElementBlock(
@@ -8852,7 +9206,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$14, [["render", _sfc_render$13], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
+  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$15, [["render", _sfc_render$14], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
   const props$g = defineMixin({
     props: {
       // 倒计时总秒数
@@ -8887,7 +9241,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$13 = {
+  const _sfc_main$14 = {
     name: "u-code",
     mixins: [mpMixin, mixin, props$g],
     data() {
@@ -8977,12 +9331,12 @@ This will fail in production.`);
       this.timer = null;
     }
   };
-  function _sfc_render$12(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$13(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-code" }, [
       vue.createCommentVNode(" 此组件功能由js完成，无需写html逻辑 ")
     ]);
   }
-  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["render", _sfc_render$12], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
+  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$14, [["render", _sfc_render$13], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
   const props$f = defineMixin({
     props: {
       // 当前form的需要验证字段的集合
@@ -9922,7 +10276,7 @@ This will fail in production.`);
   Schema.messages = messages;
   Schema.warning = function() {
   };
-  const _sfc_main$12 = {
+  const _sfc_main$13 = {
     name: "u-form",
     mixins: [mpMixin, mixin, props$f],
     provide() {
@@ -10109,25 +10463,26 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$11(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$12(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-form" }, [
       vue.renderSlot(_ctx.$slots, "default")
     ]);
   }
-  const __easycom_4$2 = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["render", _sfc_render$11], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form/u-form.vue"]]);
+  const __easycom_4$2 = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["render", _sfc_render$12], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form/u-form.vue"]]);
   const matchMobile = /^1[3456789]\d{9}$/;
   const matchPassword = /^(?=.*[a-zA-Z])(?=.*\d)(?=.*[\W_]).{8}$/;
+  const matchIdNumber = /^[1-9]\d{5}[1-9]\d{3}((0\d)|(1[0-2]))(([0|1|2]\d)|3[0-1])\d{3}([0-9]|X)$/;
   const _imports_0$2 = "/static/logo.png";
-  const _sfc_main$11 = {
+  const _sfc_main$12 = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
       const userStore = useUserStore();
       const loginForm = vue.ref(null);
       const form = vue.reactive({
-        phone: "",
-        message: "",
-        password: ""
+        userPhone: "",
+        smsVerifyCode: "",
+        userPassword: ""
       });
       const state = vue.reactive({
         password: true,
@@ -10135,7 +10490,7 @@ This will fail in production.`);
       });
       const rules2 = vue.computed(() => {
         return {
-          phone: [
+          userPhone: [
             {
               type: "string",
               required: true,
@@ -10147,13 +10502,13 @@ This will fail in production.`);
               pattern: matchMobile
             }
           ],
-          password: [{
+          userPassword: [{
             type: "string",
             required: true,
             message: "请输入密码",
             trigger: ["blur", "change"]
           }],
-          message: [{
+          smsVerifyCode: [{
             type: "string",
             required: true,
             min: 6,
@@ -10180,7 +10535,15 @@ This will fail in production.`);
       const onSubmit = async () => {
         const valid = await loginForm.value.validate();
         if (valid) {
-          userStore.setToken("143423424");
+          const {
+            retCode,
+            result
+          } = await uni.Request.login({
+            ...form,
+            userType: userStore.userInfo.type
+          });
+          if (retCode == "000")
+            userStore.setToken(result);
           uni.reLaunch({
             url: "/pages/home/index"
           });
@@ -10199,14 +10562,28 @@ This will fail in production.`);
       const codeChange = (text) => {
         tips.value = text;
       };
-      const getCode = () => {
-        if (uCodeRef.value.canGetCode) {
-          uni.hideLoading();
-          uni.$u.toast("验证码已发送");
-          uCodeRef.value.start();
-        } else {
-          uni.$u.toast("倒计时结束后再发送");
-        }
+      const getCode = async () => {
+        await loginForm.value.validateField("userPhone", async (res) => {
+          if (!res.length)
+            if (uCodeRef.value.canGetCode) {
+              const res2 = await uni.Request.sendSmsCheck({
+                userPhone: form.userPhone,
+                userType: userStore.userInfo.type,
+                smsCheckType: "0"
+              });
+              if (res2.retCode == "000") {
+                const res3 = await uni.Request.getSmsVerifyCode({
+                  userPhone: form.userPhone
+                });
+                if (res3.retCode == "000") {
+                  uni.$u.toast("验证码已发送");
+                  uCodeRef.value.start();
+                }
+              }
+            } else {
+              uni.$u.toast("倒计时结束后再发送");
+            }
+        });
       };
       const __returned__ = { userStore, loginForm, form, state, rules: rules2, toRole, toRegister, toForget, onSubmit, toScan, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
         return matchMobile;
@@ -10219,7 +10596,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$10(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$11(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$5);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
@@ -10237,7 +10614,7 @@ This will fail in production.`);
         vue.createElementVNode(
           "view",
           { class: "" },
-          vue.toDisplayString(`非羁押${$setup.userStore.userInfo.type == "1" ? "" : "管理"}人员`),
+          vue.toDisplayString(`非羁押${$setup.userStore.userInfo.type == "5" ? "" : "管理"}人员`),
           1
           /* TEXT */
         ),
@@ -10250,13 +10627,13 @@ This will fail in production.`);
           default: vue.withCtx(() => [
             vue.createVNode(_component_up_form_item, {
               label: "",
-              prop: "phone",
+              prop: "userPhone",
               borderBottom: ""
             }, {
               default: vue.withCtx(() => [
                 vue.createVNode(_component_up_input, {
-                  modelValue: $setup.form.phone,
-                  "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.phone = $event),
+                  modelValue: $setup.form.userPhone,
+                  "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.userPhone = $event),
                   border: "bottom",
                   type: "number",
                   prefixIcon: "account",
@@ -10270,13 +10647,13 @@ This will fail in production.`);
             !$setup.state.message ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
               key: 0,
               label: "",
-              prop: "password",
+              prop: "userPassword",
               borderBottom: ""
             }, {
               default: vue.withCtx(() => [
                 vue.createVNode(_component_up_input, {
-                  modelValue: $setup.form.password,
-                  "onUpdate:modelValue": _cache[3] || (_cache[3] = ($event) => $setup.form.password = $event),
+                  modelValue: $setup.form.userPassword,
+                  "onUpdate:modelValue": _cache[3] || (_cache[3] = ($event) => $setup.form.userPassword = $event),
                   border: "bottom",
                   prefixIcon: "lock",
                   password: $setup.state.password,
@@ -10286,7 +10663,7 @@ This will fail in production.`);
                   _: 2
                   /* DYNAMIC */
                 }, [
-                  $setup.form.password ? {
+                  $setup.form.userPassword ? {
                     name: "suffix",
                     fn: vue.withCtx(() => [
                       !$setup.state.password ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
@@ -10312,13 +10689,13 @@ This will fail in production.`);
             $setup.state.message ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
               key: 1,
               label: "",
-              prop: "message",
+              prop: "smsVerifyCode",
               borderBottom: ""
             }, {
               default: vue.withCtx(() => [
                 vue.createVNode(_component_up_input, {
-                  modelValue: $setup.form.message,
-                  "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.message = $event),
+                  modelValue: $setup.form.smsVerifyCode,
+                  "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.smsVerifyCode = $event),
                   border: "bottom",
                   type: "number",
                   prefixIcon: "email",
@@ -10388,7 +10765,7 @@ This will fail in production.`);
             })
           ])
         ]),
-        $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock("view", {
+        $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", {
           key: 0,
           class: "text-[#00aaff] my-[20px] inline-block",
           onClick: $setup.toRegister
@@ -10401,7 +10778,7 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesLoginIndex = /* @__PURE__ */ _export_sfc(_sfc_main$11, [["render", _sfc_render$10], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/index.vue"]]);
+  const PagesLoginIndex = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["render", _sfc_render$11], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/index.vue"]]);
   const props$e = defineMixin({
     props: {
       // 标题
@@ -10431,7 +10808,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$10 = {
+  const _sfc_main$11 = {
     name: "u-steps-item",
     mixins: [mpMixin, mixin, props$e],
     data() {
@@ -10557,7 +10934,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$$(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$10(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_0$a);
     const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$9);
     return vue.openBlock(), vue.createElementBlock(
@@ -10675,7 +11052,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_3$2 = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$$], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
+  const __easycom_3$2 = /* @__PURE__ */ _export_sfc(_sfc_main$11, [["render", _sfc_render$10], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
   const props$d = defineMixin({
     props: {
       // 排列方向
@@ -10715,7 +11092,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$$ = {
+  const _sfc_main$10 = {
     name: "u-steps",
     mixins: [mpMixin, mixin, props$d],
     data() {
@@ -10754,7 +11131,7 @@ This will fail in production.`);
       virtualHost: false
     }
   };
-  function _sfc_render$_(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$$(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -10767,7 +11144,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$$, [["render", _sfc_render$_], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
+  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$$], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
   const props$c = defineMixin({
     props: {
       // 是否展示工具条
@@ -10807,7 +11184,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$_ = {
+  const _sfc_main$$ = {
     name: "u-toolbar",
     mixins: [mpMixin, mixin, props$c],
     emits: ["confirm", "cancel"],
@@ -10824,7 +11201,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$Z(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$_(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -10889,7 +11266,7 @@ This will fail in production.`);
       /* NEED_HYDRATION */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_0$4 = /* @__PURE__ */ _export_sfc(_sfc_main$_, [["render", _sfc_render$Z], ["__scopeId", "data-v-eadae74e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-toolbar/u-toolbar.vue"]]);
+  const __easycom_0$4 = /* @__PURE__ */ _export_sfc(_sfc_main$$, [["render", _sfc_render$_], ["__scopeId", "data-v-eadae74e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-toolbar/u-toolbar.vue"]]);
   const props$b = defineMixin({
     props: {
       modelValue: {
@@ -10991,7 +11368,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$Z = {
+  const _sfc_main$_ = {
     name: "u-picker",
     mixins: [mpMixin, mixin, props$b],
     data() {
@@ -11166,7 +11543,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$Y(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$Z(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_toolbar = resolveEasycom(vue.resolveDynamicComponent("u-toolbar"), __easycom_0$4);
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
     const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$2);
@@ -11272,11 +11649,156 @@ This will fail in production.`);
       }, 8, ["show", "mode", "onClose"])
     ]);
   }
-  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$Z, [["render", _sfc_render$Y], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
+  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$_, [["render", _sfc_render$Z], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
+  const _sfc_main$Z = {
+    __name: "AreaPicker",
+    props: {
+      value: {
+        type: Array,
+        default: []
+      },
+      suffixIcon: {
+        type: String,
+        default: "arrow-right"
+      }
+    },
+    emits: ["update:value"],
+    setup(__props, { expose: __expose, emit: __emit }) {
+      __expose();
+      const props2 = __props;
+      const emits = __emit;
+      const uPickerRef = vue.ref("");
+      const state = vue.reactive({
+        areaShow: false,
+        loading: false,
+        address: "",
+        areaColumns: [],
+        async openPicker() {
+          formatAppLog("log", "at components/AreaPicker.vue:35", props2.suffixIcon);
+          state.areaShow = true;
+          const res = await uni.Request.getDistrict({
+            districtCode: 86
+          });
+          if (res.retCode == "000") {
+            const {
+              retCode,
+              result
+            } = await uni.Request.getSubDistrict({
+              districtCode: res.result[0].districtCode
+            });
+            if (retCode == "000") {
+              res.result.forEach((item) => {
+                item.id = item.districtCode;
+                item.label = item.districtName;
+              });
+              result.forEach((item) => {
+                item.id = item.districtCode;
+                item.label = item.districtName;
+                item.children.forEach((subItem) => {
+                  subItem.id = subItem.districtCode;
+                  subItem.label = subItem.districtName;
+                });
+              });
+              state.areaColumns = [res.result, result, result[0].children];
+            }
+          }
+        },
+        async changeHandler(e) {
+          const {
+            columnIndex,
+            index: index2,
+            value: value2
+          } = e;
+          if (columnIndex == "0") {
+            state.loading = true;
+            const {
+              retCode,
+              result
+            } = await uni.Request.getSubDistrict({
+              districtCode: value2[0].districtCode
+            });
+            if (retCode == "000") {
+              result.forEach((item) => {
+                item.id = item.districtCode;
+                item.label = item.districtName;
+                item.children.forEach((subItem) => {
+                  subItem.id = subItem.districtCode;
+                  subItem.label = subItem.districtName;
+                });
+              });
+              uPickerRef.value.setColumnValues(1, result);
+              uPickerRef.value.setColumnValues(2, result[0].children);
+              state.loading = false;
+            }
+          } else if (columnIndex == "1") {
+            state.loading = true;
+            const {
+              retCode,
+              result
+            } = await uni.Request.getDistrict({
+              districtCode: value2[1].districtCode
+            });
+            if (retCode == "000") {
+              result.forEach((item) => {
+                item.id = item.districtCode;
+                item.label = item.districtName;
+              });
+              uPickerRef.value.setColumnValues(2, result);
+              state.loading = false;
+            }
+          }
+        },
+        selectArea(e) {
+          state.address = e.value.reduce((acc, cur) => {
+            if (acc)
+              return acc + "/" + cur.districtName;
+            else
+              return acc + cur.districtName;
+          }, "");
+          state.areaShow = false;
+          emits("update:value", e.value);
+          formatAppLog("log", "at components/AreaPicker.vue:116", e);
+        }
+      });
+      const __returned__ = { props: props2, emits, uPickerRef, state, reactive: vue.reactive, ref: vue.ref, watch: vue.watch };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$Y(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$5);
+    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_1$4);
+    return vue.openBlock(), vue.createElementBlock("view", {
+      class: "flex-1",
+      onClick: _cache[2] || (_cache[2] = (...args) => $setup.state.openPicker && $setup.state.openPicker(...args))
+    }, [
+      vue.createVNode(_component_up_input, {
+        modelValue: $setup.state.address,
+        "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.address = $event),
+        border: "bottom",
+        placeholder: "请选择居住地",
+        suffixIcon: $props.suffixIcon,
+        readonly: "",
+        style: { "pointer-events": "none" }
+      }, null, 8, ["modelValue", "suffixIcon"]),
+      vue.createVNode(_component_up_picker, {
+        show: $setup.state.areaShow,
+        ref: "uPickerRef",
+        columns: $setup.state.areaColumns,
+        loading: $setup.state.loading,
+        keyName: "label",
+        onCancel: _cache[1] || (_cache[1] = ($event) => $setup.state.areaShow = false),
+        onConfirm: $setup.state.selectArea,
+        onChange: $setup.state.changeHandler
+      }, null, 8, ["show", "columns", "loading", "onConfirm", "onChange"])
+    ]);
+  }
+  const AreaPicker = /* @__PURE__ */ _export_sfc(_sfc_main$Z, [["render", _sfc_render$Y], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/AreaPicker.vue"]]);
   const _sfc_main$Y = {
     __name: "register",
     setup(__props, { expose: __expose }) {
       __expose();
+      const h5FaceVerifyPlugin2 = requireNativePlugin("DC-WBH5FaceVerifyService");
       const formRef = vue.ref(null);
       const form = vue.reactive({
         userPhone: "",
@@ -11284,22 +11806,18 @@ This will fail in production.`);
         userPassword: "",
         confirmPassword: "",
         nickName: "",
-        address: "",
+        address: [],
         idNumber: "",
+        avatar: "",
         sex: "",
         sexName: "",
         faceAddress: ""
       });
       const state = vue.reactive({
-        current: "2",
+        current: "0",
         password: true,
         cpassword: true,
         sexShow: false,
-        areaShow: false,
-        areaColumns: [
-          ["深圳", "厦门", "上海", "拉萨"],
-          ["得州", "华盛顿", "纽约", "阿拉斯加"]
-        ],
         columns: [
           [{
             label: "男",
@@ -11321,7 +11839,8 @@ This will fail in production.`);
             },
             {
               message: "手机号码不正确",
-              pattern: matchMobile
+              pattern: matchMobile,
+              trigger: ["blur", "change"]
             }
           ],
           smsVerifyCode: [{
@@ -11341,30 +11860,32 @@ This will fail in production.`);
             {
               type: "string",
               message: "密码不正确",
-              pattern: matchPassword
-            }
-          ],
-          nickName: [
-            {
-              type: "string",
-              required: true,
-              message: "请输入姓名",
+              pattern: matchPassword,
               trigger: ["blur", "change"]
             }
           ],
-          sexName: [
-            {
-              type: "string",
-              required: true,
-              message: "请选择性别",
-              trigger: ["blur", "change"]
-            }
-          ],
+          nickName: [{
+            type: "string",
+            required: true,
+            message: "请输入姓名",
+            trigger: ["blur", "change"]
+          }],
+          sexName: [{
+            type: "string",
+            required: true,
+            message: "请选择性别",
+            trigger: ["blur", "change"]
+          }],
           idNumber: [
             {
               type: "number",
               required: true,
               message: "请输入身份证号",
+              trigger: ["blur", "change"]
+            },
+            {
+              message: "身份证号不正确",
+              pattern: matchIdNumber,
               trigger: ["blur", "change"]
             }
           ],
@@ -11402,33 +11923,59 @@ This will fail in production.`);
           state.current++;
         }
       };
-      const selectSex = (e) => {
-        state.sexShow = false;
-        form.sex = e.value[0].id;
+      const selectSex = async (e) => {
         form.sexName = e.value[0].label;
+        form.sex = e.value[0].id;
+        formRef.value.validateField("sexName");
+        state.sexShow = false;
       };
+      const getAvatar = (e) => {
+        form.avatar = e;
+      };
+      onLoad((e) => {
+        formatAppLog("log", "at pages/login/register.vue:239", 11, e);
+      });
       const enterH5FaceVerify = async () => {
-        formatAppLog("log", "at pages/login/register.vue:227", h5FaceVerifyPlugin);
-        let url2 = `https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service/app/user/getFaceCheckLink?userPhone=${form.userPhone}&nickName=${form.nickName}&idNumber=${form.idNumber}`;
-        let thirdurl = "/pages/my/index";
-        const res = await h5FaceVerifyPlugin.startH5FaceVerify({
-          h5faceurl: url2,
-          h5thirdurl: thirdurl
-        }, (result) => {
-          formatAppLog("log", "at pages/login/register.vue:234", result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
-          h5FaceVerifyPlugin.destroyH5Activity(null);
-        }, (result) => {
-          formatAppLog("log", "at pages/login/register.vue:243", result, "自定义回调");
+        const {
+          retCode,
+          result
+        } = await uni.Request.getFaceCheckLink({
+          userPhone: "13546464436",
+          nickName: form.nickName,
+          idNumber: form.idNumber
         });
-        formatAppLog("log", "at pages/login/register.vue:246", 11111, res);
-        formatAppLog("log", "at pages/login/register.vue:247", "click=======意愿性刷脸====>startH5FaceVerify");
-        uni.reLaunch({
-          url: "/pages/home/index"
-        });
+        if (retCode == "000") {
+          let orderNo = result.match(/orderNo=([^&]+)&/)[1];
+          let url2 = result;
+          formatAppLog("log", "at pages/login/register.vue:253", url2);
+          let thirdurl = "http://se.rohest.cn";
+          const res = await h5FaceVerifyPlugin2.startH5FaceVerify({
+            h5faceurl: url2,
+            h5thirdurl: thirdurl
+          }, (result2) => {
+            formatAppLog("log", "at pages/login/register.vue:259", result2, "H5刷脸后跳转到thirdurl所在h5页面的回调");
+            h5FaceVerifyPlugin2.destroyH5Activity(null);
+            uni.Request.queryFacialVerificationResults({
+              userPhone: "13546464436",
+              orderNo,
+              getFile: "2"
+            }).then((res2) => {
+              form.faceAddress = res2.result;
+              formatAppLog("log", "at pages/login/register.vue:267", res2);
+            });
+          }, (result2) => {
+            formatAppLog("log", "at pages/login/register.vue:276", result2, "自定义回调");
+          });
+          formatAppLog("log", "at pages/login/register.vue:279", 11111, res);
+          formatAppLog("log", "at pages/login/register.vue:280", "click=======意愿性刷脸====>startH5FaceVerify");
+        }
       };
       const onSubmit = async () => {
         const valid = await formRef.value.validate();
         if (valid) {
+          form.provinceCode = form.address[0].districtCode;
+          form.cityCode = form.address[1].districtCode;
+          form.areaCode = form.address[2].districtCode;
           await uni.Request.register({
             ...form
           });
@@ -11470,12 +12017,18 @@ This will fail in production.`);
             }
         });
       };
-      const __returned__ = { formRef, form, state, rules: rules2, onNext, selectSex, enterH5FaceVerify, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
+      const __returned__ = { h5FaceVerifyPlugin: h5FaceVerifyPlugin2, formRef, form, state, rules: rules2, onNext, selectSex, getAvatar, enterH5FaceVerify, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
         return matchMobile;
       }, get matchPassword() {
         return matchPassword;
+      }, get matchIdNumber() {
+        return matchIdNumber;
+      }, get AreaPicker() {
+        return AreaPicker;
       }, get UploadAvatar() {
         return UploadAvatar;
+      }, get onLoad() {
+        return onLoad;
       }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
@@ -11665,7 +12218,8 @@ This will fail in production.`);
               vue.createElementVNode("view", { class: "flex flex-col items-center" }, [
                 vue.createVNode($setup["UploadAvatar"], {
                   shape: "square",
-                  class: "my-[10px]"
+                  class: "my-[10px]",
+                  onUpload: $setup.getAvatar
                 }),
                 vue.createElementVNode("view", { class: "text-[12px]" }, " 头像图片 ")
               ]),
@@ -11729,17 +12283,13 @@ This will fail in production.`);
                 label: "居住地点",
                 prop: "address",
                 borderBottom: "",
-                required: "",
-                onClick: _cache[13] || (_cache[13] = ($event) => $setup.state.areaShow = true)
+                required: ""
               }, {
                 default: vue.withCtx(() => [
-                  vue.createVNode(_component_up_input, {
-                    modelValue: $setup.form.address,
-                    "onUpdate:modelValue": _cache[12] || (_cache[12] = ($event) => $setup.form.address = $event),
-                    border: "bottom",
-                    placeholder: "请选择居住地",
-                    suffixIcon: "arrow-right"
-                  }, null, 8, ["modelValue"])
+                  vue.createVNode($setup["AreaPicker"], {
+                    value: $setup.form.address,
+                    "onUpdate:value": _cache[12] || (_cache[12] = ($event) => $setup.form.address = $event)
+                  }, null, 8, ["value"])
                 ]),
                 _: 1
                 /* STABLE */
@@ -11752,10 +12302,12 @@ This will fail in production.`);
                 labelPosition: "left"
               }, {
                 default: vue.withCtx(() => [
-                  vue.createElementVNode("view", {
-                    class: "text-[#00aaff] text-right",
+                  !$setup.form.faceAddress ? (vue.openBlock(), vue.createElementBlock("view", {
+                    key: 0,
+                    class: "text-[#00aaff]",
                     onClick: $setup.enterH5FaceVerify
-                  }, " 开始录入 ")
+                  }, " 开始录入 ")) : vue.createCommentVNode("v-if", true),
+                  vue.createElementVNode("view", { class: "text-[#00aaff]" }, " 录入完成 ")
                 ]),
                 _: 1
                 /* STABLE */
@@ -11772,16 +12324,9 @@ This will fail in production.`);
         show: $setup.state.sexShow,
         columns: $setup.state.columns,
         keyName: "label",
-        onCancel: _cache[14] || (_cache[14] = ($event) => $setup.state.sexShow = false),
+        onCancel: _cache[13] || (_cache[13] = ($event) => $setup.state.sexShow = false),
         onConfirm: $setup.selectSex
       }, null, 8, ["show", "columns"]),
-      vue.createVNode(_component_up_picker, {
-        show: $setup.state.areaShow,
-        columns: $setup.state.areaColumns,
-        keyName: "label",
-        onCancel: _cache[15] || (_cache[15] = ($event) => $setup.state.areaShow = false),
-        onConfirm: _ctx.selectArea
-      }, null, 8, ["show", "columns", "onConfirm"]),
       vue.createElementVNode("view", { class: "my-[60px] flex justify-center" }, [
         vue.createElementVNode("view", { class: "w-[250px]" }, [
           $setup.state.current == "2" ? (vue.openBlock(), vue.createBlock(_component_up_button, {
@@ -11816,11 +12361,12 @@ This will fail in production.`);
     __name: "forget",
     setup(__props, { expose: __expose }) {
       __expose();
+      const userStore = useUserStore();
       const formRef = vue.ref(null);
       const form = vue.reactive({
-        phone: "",
-        message: "",
-        password: "",
+        userPhone: "",
+        smsVerifyCode: "",
+        userPassword: "",
         confirmPassword: ""
       });
       const state = vue.reactive({
@@ -11830,7 +12376,7 @@ This will fail in production.`);
       });
       const rules2 = vue.computed(() => {
         return {
-          phone: [
+          userPhone: [
             {
               type: "string",
               required: true,
@@ -11842,14 +12388,14 @@ This will fail in production.`);
               pattern: matchMobile
             }
           ],
-          message: [{
+          smsVerifyCode: [{
             type: "string",
             required: true,
             min: 6,
             message: "请输入六位验证码",
             trigger: ["blur", "change"]
           }],
-          password: [
+          userPassword: [
             {
               type: "string",
               required: true,
@@ -11871,7 +12417,7 @@ This will fail in production.`);
             },
             {
               validator: (rule, value3) => {
-                if (value3 != form.password)
+                if (value3 != form.userPassword)
                   return false;
                 else
                   return true;
@@ -11883,20 +12429,36 @@ This will fail in production.`);
       });
       const onNext = async () => {
         const valid = await formRef.value.validate();
-        formatAppLog("log", "at pages/login/forget.vue:130", valid);
-        if (valid)
+        if (valid) {
+          const res = await uni.Request.checkSmsVerifyCode({
+            smsVerifyCode: form.smsVerifyCode,
+            userPhone: form.userPhone
+          });
+          if (res.retCode != "000") {
+            return;
+          }
           state.current++;
+        }
       };
       const onSubmit = async () => {
         const valid = await formRef.value.validate();
         if (valid) {
-          uni.reLaunch({
-            url: "/pages/login/index"
+          const {
+            retCode,
+            result
+          } = await uni.Request.forgotPassword({
+            ...form,
+            userType: userStore.userInfo.type
           });
-          uni.showToast({
-            title: "设置密码成功",
-            icon: "none"
-          });
+          if (retCode == "000") {
+            uni.reLaunch({
+              url: "/pages/login/index"
+            });
+            uni.showToast({
+              title: "设置密码成功",
+              icon: "none"
+            });
+          }
         }
       };
       const tips = vue.ref("");
@@ -11905,25 +12467,36 @@ This will fail in production.`);
       const codeChange = (text) => {
         tips.value = text;
       };
-      const getCode = () => {
-        if (uCodeRef.value.canGetCode) {
-          uni.showLoading({
-            title: "正在获取验证码"
-          });
-          setTimeout(() => {
-            uni.hideLoading();
-            uni.$u.toast("验证码已发送");
-            uCodeRef.value.start();
-          }, 1500);
-        } else {
-          uni.$u.toast("倒计时结束后再发送");
-        }
+      const getCode = async () => {
+        await formRef.value.validateField("userPhone", async (res) => {
+          if (!res.length)
+            if (uCodeRef.value.canGetCode) {
+              const res2 = await uni.Request.sendSmsCheck({
+                userPhone: form.userPhone,
+                userType: userStore.userInfo.type,
+                smsCheckType: "0"
+              });
+              if (res2.retCode == "000") {
+                const res3 = await uni.Request.getSmsVerifyCode({
+                  userPhone: form.userPhone
+                });
+                if (res3.retCode == "000") {
+                  uni.$u.toast("验证码已发送");
+                  uCodeRef.value.start();
+                }
+              }
+            } else {
+              uni.$u.toast("倒计时结束后再发送");
+            }
+        });
       };
-      const __returned__ = { formRef, form, state, rules: rules2, onNext, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
+      const __returned__ = { userStore, formRef, form, state, rules: rules2, onNext, onSubmit, tips, value: value2, uCodeRef, codeChange, getCode, get matchMobile() {
         return matchMobile;
       }, get matchPassword() {
         return matchPassword;
-      }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed };
+      }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed, get useUserStore() {
+        return useUserStore;
+      } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
@@ -11961,14 +12534,14 @@ This will fail in production.`);
           $setup.state.current == "0" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
             key: 0,
             label: "手机号",
-            prop: "phone",
+            prop: "userPhone",
             borderBottom: "",
             required: ""
           }, {
             default: vue.withCtx(() => [
               vue.createVNode(_component_up_input, {
-                modelValue: $setup.form.phone,
-                "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.phone = $event),
+                modelValue: $setup.form.userPhone,
+                "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.userPhone = $event),
                 border: "bottom",
                 type: "number",
                 maxlength: "11",
@@ -11981,14 +12554,14 @@ This will fail in production.`);
           $setup.state.current == "0" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
             key: 1,
             label: "验证码",
-            prop: "message",
+            prop: "smsVerifyCode",
             borderBottom: "",
             required: ""
           }, {
             default: vue.withCtx(() => [
               vue.createVNode(_component_up_input, {
-                modelValue: $setup.form.message,
-                "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.message = $event),
+                modelValue: $setup.form.smsVerifyCode,
+                "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.smsVerifyCode = $event),
                 border: "bottom",
                 type: "number",
                 placeholder: "请输入验证码",
@@ -12024,13 +12597,13 @@ This will fail in production.`);
           $setup.state.current == "1" ? (vue.openBlock(), vue.createBlock(_component_up_form_item, {
             key: 2,
             label: "登录密码",
-            prop: "password",
+            prop: "userPassword",
             borderBottom: ""
           }, {
             default: vue.withCtx(() => [
               vue.createVNode(_component_up_input, {
-                modelValue: $setup.form.password,
-                "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.password = $event),
+                modelValue: $setup.form.userPassword,
+                "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.userPassword = $event),
                 border: "bottom",
                 password: $setup.state.password,
                 placeholder: "密码长度8位须包含数字、字母、字符组合",
@@ -12039,7 +12612,7 @@ This will fail in production.`);
                 _: 2
                 /* DYNAMIC */
               }, [
-                $setup.form.password ? {
+                $setup.form.userPassword ? {
                   name: "suffix",
                   fn: vue.withCtx(() => [
                     !$setup.state.password ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
@@ -12774,6 +13347,7 @@ This will fail in production.`);
     ]);
   }
   const PagesControlIndex = /* @__PURE__ */ _export_sfc(_sfc_main$U, [["render", _sfc_render$T], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/index.vue"]]);
+  const defaultImg = "/static/image/defaultPeople.png";
   const _sfc_main$T = {
     __name: "archives",
     setup(__props, { expose: __expose }) {
@@ -13174,6 +13748,7 @@ This will fail in production.`);
       onShow(() => {
         userStore.getLocalAddress();
         let res = userStore.mapDetail;
+        formatAppLog("log", "at pages/map/index.vue:57", getAddressByCoordinate(res));
         map.latitude = res.latitude;
         map.longitude = res.longitude;
         map.marker = [{
@@ -13195,6 +13770,8 @@ This will fail in production.`);
       });
       const __returned__ = { userStore, map, get onShow() {
         return onShow;
+      }, get getAddressByCoordinate() {
+        return getAddressByCoordinate;
       }, reactive: vue.reactive, ref: vue.ref, get iconImg() {
         return iconImg;
       }, get useUserStore() {
@@ -13241,8 +13818,16 @@ This will fail in production.`);
           url: "/pages/signIn/index"
         });
       };
-      const __returned__ = { list, back, toRecord, get Map() {
+      const init = async () => {
+        await uni.Request.listUserTodaySign();
+      };
+      onLoad(() => {
+        init();
+      });
+      const __returned__ = { list, back, toRecord, init, get Map() {
         return PagesMapIndex;
+      }, get onLoad() {
+        return onLoad;
       }, ref: vue.ref };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
@@ -14944,11 +15529,11 @@ This will fail in production.`);
                 class: "m-[10px] p-[15px] bg-white rounded-[10px]",
                 key: item
               }, [
-                $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock("view", {
+                $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", {
                   key: 0,
                   class: "font-bold mb-[10px]"
                 }, " 2024-11-22 ")) : vue.createCommentVNode("v-if", true),
-                $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createElementBlock("view", {
+                $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createElementBlock("view", {
                   key: 1,
                   class: "font-bold mb-[10px]"
                 }, " 张三的签到记录 ")) : vue.createCommentVNode("v-if", true),
@@ -15009,7 +15594,7 @@ This will fail in production.`);
                   _: 2
                   /* DYNAMIC */
                 }, 1032, ["current"]),
-                $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createBlock(
+                $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(
                   _component_up_collapse,
                   {
                     key: 2,
@@ -15112,7 +15697,7 @@ This will fail in production.`);
         128
         /* KEYED_FRAGMENT */
       )) : vue.createCommentVNode("v-if", true),
-      $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createBlock(_component_up_tabbar, {
+      $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createBlock(_component_up_tabbar, {
         key: 2,
         value: $setup.state.selectTab,
         onChange: $setup.change
@@ -15132,7 +15717,7 @@ This will fail in production.`);
         _: 1
         /* STABLE */
       }, 8, ["value"])) : vue.createCommentVNode("v-if", true),
-      $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createBlock(_component_up_tabbar, {
+      $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_tabbar, {
         key: 3,
         value: $setup.state.selectTab,
         onChange: $setup.change
@@ -15600,12 +16185,12 @@ This will fail in production.`);
           duration: "7",
           type: "0"
         },
-        {
-          name: "张三提交的离开限制区域请假",
-          time: "2024/11/22 11:11:11",
-          duration: "7",
-          type: "1"
-        },
+        // {
+        // 	name: '张三提交的离开限制区域请假',
+        // 	time: '2024/11/22 11:11:11',
+        // 	duration: '7',
+        // 	type: '1'
+        // },
         {
           name: "张三提交的离开限制区域请假",
           time: "2024/11/22 11:11:11",
@@ -15640,13 +16225,20 @@ This will fail in production.`);
           url: "/pages/leave/detail"
         });
       };
+      const scrolltolower = () => {
+        formatAppLog("log", "at pages/leave/index.vue:100", "滚动");
+      };
+      const init = async () => {
+        await uni.Request.leaveListPage();
+      };
       onLoad(() => {
-        if (userStore.userInfo.type == "0")
+        init();
+        if (userStore.userInfo.type == "3")
           uni.setNavigationBarTitle({
             title: "审批记录"
           });
       });
-      const __returned__ = { userStore, list, state, toApply, toDetail, reactive: vue.reactive, ref: vue.ref, get useUserStore() {
+      const __returned__ = { userStore, list, state, toApply, toDetail, scrolltolower, init, reactive: vue.reactive, ref: vue.ref, get useUserStore() {
         return useUserStore;
       }, get onLoad() {
         return onLoad;
@@ -15657,73 +16249,85 @@ This will fail in production.`);
   };
   function _sfc_render$E(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5);
-    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      vue.createElementVNode("view", { class: "pb-[50px]" }, [
-        (vue.openBlock(true), vue.createElementBlock(
-          vue.Fragment,
-          null,
-          vue.renderList($setup.list, (item) => {
-            return vue.openBlock(), vue.createElementBlock("view", {
-              class: "relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]",
-              key: item,
-              onClick: $setup.toDetail
-            }, [
-              vue.createElementVNode(
-                "view",
-                {
-                  class: "absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]",
-                  style: vue.normalizeStyle({ color: $setup.state.colorObj[item.type], background: $setup.state.bgcolorObj[item.type] })
-                },
-                vue.toDisplayString($setup.state.statusObj[item.type]),
-                5
-                /* TEXT, STYLE */
-              ),
-              vue.createElementVNode(
-                "view",
-                { class: "font-bold text-[18px] text-[#333]" },
-                vue.toDisplayString(item.name),
-                1
-                /* TEXT */
-              ),
-              vue.createElementVNode(
-                "view",
-                { class: "my-[10px]" },
-                vue.toDisplayString(item.time),
-                1
-                /* TEXT */
-              ),
-              vue.createElementVNode(
-                "view",
-                { class: "my-[5px]" },
-                " 开始时间：" + vue.toDisplayString(item.time),
-                1
-                /* TEXT */
-              ),
-              vue.createElementVNode(
-                "view",
-                { class: "my-[5px]" },
-                " 结束时间：" + vue.toDisplayString(item.time),
-                1
-                /* TEXT */
-              ),
-              vue.createElementVNode(
-                "view",
-                { class: "my-[5px]" },
-                " 时长：" + vue.toDisplayString(item.duration) + "小时 ",
-                1
-                /* TEXT */
-              ),
-              $setup.userStore.userInfo.type == "1" && item.type == "0" ? (vue.openBlock(), vue.createElementBlock("view", {
-                key: 0,
-                class: "text-[#ffaa00]"
-              }, " 余飞处理中 ")) : vue.createCommentVNode("v-if", true)
-            ]);
-          }),
-          128
-          /* KEYED_FRAGMENT */
-        ))
-      ]),
-      $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock("view", {
+    return vue.openBlock(), vue.createElementBlock("view", { class: "overflow-hidden" }, [
+      vue.createElementVNode(
+        "scroll-view",
+        {
+          class: "h-[450px]",
+          "scroll-y": "",
+          onScrolltolower: $setup.scrolltolower
+        },
+        [
+          vue.createElementVNode("view", null, [
+            (vue.openBlock(true), vue.createElementBlock(
+              vue.Fragment,
+              null,
+              vue.renderList($setup.list, (item) => {
+                return vue.openBlock(), vue.createElementBlock("view", {
+                  class: "relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]",
+                  key: item,
+                  onClick: $setup.toDetail
+                }, [
+                  vue.createElementVNode(
+                    "view",
+                    {
+                      class: "absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]",
+                      style: vue.normalizeStyle({ color: $setup.state.colorObj[item.type], background: $setup.state.bgcolorObj[item.type] })
+                    },
+                    vue.toDisplayString($setup.state.statusObj[item.type]),
+                    5
+                    /* TEXT, STYLE */
+                  ),
+                  vue.createElementVNode(
+                    "view",
+                    { class: "font-bold text-[18px] text-[#333]" },
+                    vue.toDisplayString(item.name),
+                    1
+                    /* TEXT */
+                  ),
+                  vue.createElementVNode(
+                    "view",
+                    { class: "my-[10px]" },
+                    vue.toDisplayString(item.time),
+                    1
+                    /* TEXT */
+                  ),
+                  vue.createElementVNode(
+                    "view",
+                    { class: "my-[5px]" },
+                    " 开始时间：" + vue.toDisplayString(item.time),
+                    1
+                    /* TEXT */
+                  ),
+                  vue.createElementVNode(
+                    "view",
+                    { class: "my-[5px]" },
+                    " 结束时间：" + vue.toDisplayString(item.time),
+                    1
+                    /* TEXT */
+                  ),
+                  vue.createElementVNode(
+                    "view",
+                    { class: "my-[5px]" },
+                    " 时长：" + vue.toDisplayString(item.duration) + "小时 ",
+                    1
+                    /* TEXT */
+                  ),
+                  $setup.userStore.userInfo.type == "5" && item.type == "0" ? (vue.openBlock(), vue.createElementBlock("view", {
+                    key: 0,
+                    class: "text-[#ffaa00]"
+                  }, " 余飞处理中 ")) : vue.createCommentVNode("v-if", true)
+                ]);
+              }),
+              128
+              /* KEYED_FRAGMENT */
+            ))
+          ])
+        ],
+        32
+        /* NEED_HYDRATION */
+      ),
+      $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", {
         key: 0,
         class: "fixed bottom-0 w-full"
       }, [
@@ -16085,6 +16689,27 @@ This will fail in production.`);
           time: "2024/11/22 11:11:11",
           duration: "7",
           address: "厦门检察院",
+          type: "1"
+        },
+        {
+          name: "张伟",
+          time: "2024/11/22 11:11:11",
+          duration: "7",
+          address: "厦门检察院",
+          type: "1"
+        },
+        {
+          name: "张伟",
+          time: "2024/11/22 11:11:11",
+          duration: "7",
+          address: "厦门检察院",
+          type: "1"
+        },
+        {
+          name: "张伟",
+          time: "2024/11/22 11:11:11",
+          duration: "7",
+          address: "厦门检察院",
           type: "2"
         }
       ]);
@@ -16117,7 +16742,7 @@ This will fail in production.`);
         });
       };
       onLoad(() => {
-        if (userStore.userInfo.type == "0")
+        if (userStore.userInfo.type == "3")
           uni.setNavigationBarTitle({
             title: "传唤记录"
           });
@@ -16133,8 +16758,8 @@ This will fail in production.`);
   };
   function _sfc_render$B(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$3);
-    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
+    return vue.openBlock(), vue.createElementBlock("view", { class: "overflow-hidden" }, [
+      $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
         key: 0,
         placeholder: "取保候审人姓名",
         modelValue: $setup.keyword,
@@ -16167,7 +16792,7 @@ This will fail in production.`);
               class: "w-[72px] h-[72px] rounded-[4px] mr-[10px]"
             }),
             vue.createElementVNode("view", { class: "flex-1" }, [
-              $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock("view", { key: 0 }, [
+              $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", { key: 0 }, [
                 vue.createElementVNode(
                   "text",
                   { class: "font-bold text-[18px] text-[#333]" },
@@ -16177,7 +16802,7 @@ This will fail in production.`);
                 ),
                 vue.createElementVNode("text", null, " (民警)")
               ])) : vue.createCommentVNode("v-if", true),
-              $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createElementBlock(
+              $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createElementBlock(
                 vue.Fragment,
                 { key: 1 },
                 [
@@ -16214,7 +16839,7 @@ This will fail in production.`);
                 1
                 /* TEXT */
               ),
-              $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createElementBlock(
+              $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createElementBlock(
                 "view",
                 {
                   key: 2,
@@ -16292,7 +16917,7 @@ This will fail in production.`);
         }
       });
       onLoad(() => {
-        if (userStore.userInfo.type == "0")
+        if (userStore.userInfo.type == "3")
           uni.setNavigationBarTitle({
             title: "抽查记录"
           });
@@ -16309,7 +16934,7 @@ This will fail in production.`);
   function _sfc_render$A(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
+      $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
         key: 0,
         placeholder: "取保候审人姓名",
         modelValue: $setup.keyword,
@@ -16326,7 +16951,7 @@ This will fail in production.`);
             key: item,
             onClick: $setup.toDetail
           }, [
-            $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock(
+            $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock(
               "view",
               {
                 key: 0,
@@ -16351,7 +16976,7 @@ This will fail in production.`);
                   1
                   /* TEXT */
                 ),
-                $setup.userStore.userInfo.type == "1" ? (vue.openBlock(), vue.createElementBlock("text", { key: 0 }, " (民警)")) : vue.createCommentVNode("v-if", true)
+                $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("text", { key: 0 }, " (民警)")) : vue.createCommentVNode("v-if", true)
               ]),
               vue.createElementVNode(
                 "view",
@@ -22169,7 +22794,7 @@ This will fail in production.`);
   function _sfc_render$4(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      $setup.userStore.userInfo.type == "0" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
+      $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
         key: 0,
         placeholder: "取保候审人姓名",
         modelValue: $setup.keyword,
@@ -24449,60 +25074,16 @@ This will fail in production.`);
     install
   };
   const index$2 = {
-    // applyRevokeBuka1: {
-    //   title: '获取人脸链接',
-    //   url: '/app/user/getFaceCheckLink',
-    //   method: 'post'
-    // },
-    // leaveApply: {
-    //   title: '申请请假',
-    //   url: '/wx/os/leave/leaveApply',
-    //   method: 'post'
-    // },
-    // applyRevokeLeave: {
-    //   title: '申请请假-撤回',
-    //   url: '/wx/os/leave/applyRevoke',
-    //   method: 'post'
-    // },
-    // getLeaveCategoryList: {
-    //   title: '获取假类',
-    //   url: '/wx/os/leave/getLeaveCategoryList',
-    //   method: 'post'
-    // },
-    // findLeaveList: {
-    //   title: '请假记录',
-    //   url: '/wx/os/leave/findLeaveList',
-    //   method: 'post'
-    // },
-    // findLeaveDetailById: {
-    //   title: '请假详情',
-    //   url: '/wx/os/leave/findLeaveDetailById',
-    //   method: 'post'
-    // },
-    // findRetroactiveList: {
-    //   title: '补卡记录',
-    //   url: '/wx/os/retroactive/findRetroactiveList',
-    //   method: 'post'
-    // },
-    // faceCollection: {
-    //   title: '人脸采集',
-    //   url: '/wx/os/user/faceCollection',
-    //   method: 'post'
-    // },
-    // faceCheck: {
-    //   title: '人脸检验',
-    //   url: '/wx/os/common/faceCheck',
-    //   method: 'post',
-    //   timeout: 20000
-    //   // header: {
-    //   //   'Content-Type': 'multipart/form-data'
-    //   // }
-    // },
-    // getSmsVerifyCode: {
-    //   title: '获取短信验证码',
-    //   url: '/wx/os/common/getSmsVerifyCode',
-    //   method: 'post'
-    // }
+    getChargeOperateVideo: {
+      title: "获取非羁押端操作视频",
+      url: "/app/basicConfig/getChargeOperateVideo",
+      method: "get"
+    },
+    getChargeOperateVideo: {
+      title: "获取关联非羁押人员列表",
+      url: "/app/noncustodial/account/listByChargeUserId",
+      method: "get"
+    }
   };
   const __vite_glob_0_0 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
     __proto__: null,
@@ -24512,6 +25093,21 @@ This will fail in production.`);
     register: {
       title: "注册",
       url: "/app/user/register",
+      method: "post"
+    },
+    login: {
+      title: "登录",
+      url: "/app/user/login",
+      method: "post"
+    },
+    forgotPassword: {
+      title: "忘记密码",
+      url: "/app/user/forgotPassword",
+      method: "post"
+    },
+    getFaceCheckLink: {
+      title: "获取非羁押端操作视频",
+      url: "/app/user/getFaceCheckLink",
       method: "post"
     },
     getSmsVerifyCode: {
@@ -24529,6 +25125,11 @@ This will fail in production.`);
       url: "/app/user/getFaceCheckLink",
       method: "post"
     },
+    queryFacialVerificationResults: {
+      title: "查询人脸核身结果",
+      url: "/app/user/queryFacialVerificationResults",
+      method: "post"
+    },
     checkSmsVerifyCode: {
       title: "校验验证码是否正确",
       url: "/app/user/checkSmsVerifyCode",
@@ -24538,243 +25139,97 @@ This will fail in production.`);
       title: "根据地区编码获取地区列表",
       url: "/sys/common/getDistrict",
       method: "get"
+    },
+    getSubDistrict: {
+      title: "根据省份编码获取市区列表",
+      url: "/sys/common/getSubDistrict",
+      method: "get"
+    },
+    getUserAppResource: {
+      title: "获取菜单配置",
+      url: "/app/appResource/getUserAppResource",
+      method: "get"
     }
-    // apply: {
-    //   title: '申请加入',
-    //   url: '/wx/os/user/apply',
-    //   method: 'post'
-    // },
-    // getStaffDetail: {
-    //   title: '个人信息',
-    //   url: '/wx/os/user/getStaffDetail',
-    //   method: 'get'
-    // },
-    // findCompanyList: {
-    //   title: '公司列表',
-    //   url: '/wx/os/company/findCompanyList',
-    //   method: 'get'
-    // },
-    // optionCompany: {
-    //   title: '切换企业',
-    //   url: '/wx/os/company/switchCompany',
-    //   method: 'post'
-    // },
-    // statistic: {
-    //   title: '考勤统计',
-    //   url: '/wx/os/attendance/statistic',
-    //   method: 'post'
-    // },
-    // findAttendanceList: {
-    //   title: '考勤记录',
-    //   url: '/wx/os/attendance/findAttendanceList',
-    //   method: 'post'
-    // },
-    // retroactiveApply: {
-    //   title: '申请补签',
-    //   url: '/wx/os/retroactive/retroactiveApply',
-    //   method: 'post'
-    // },
-    // findRetroactiveDetailById: {
-    //   title: '补签详情',
-    //   url: '/wx/os/retroactive/findRetroactiveDetailById',
-    //   method: 'post'
-    // },
-    // applyRevokeBuka: {
-    //   title: '申请补签-撤回',
-    //   url: '/wx/os/retroactive/applyRevoke',
-    //   method: 'post'
-    // },
-    // leaveApply: {
-    //   title: '申请请假',
-    //   url: '/wx/os/leave/leaveApply',
-    //   method: 'post'
-    // },
-    // applyRevokeLeave: {
-    //   title: '申请请假-撤回',
-    //   url: '/wx/os/leave/applyRevoke',
-    //   method: 'post'
-    // },
-    // getLeaveCategoryList: {
-    //   title: '获取假类',
-    //   url: '/wx/os/leave/getLeaveCategoryList',
-    //   method: 'post'
-    // },
-    // findLeaveList: {
-    //   title: '请假记录',
-    //   url: '/wx/os/leave/findLeaveList',
-    //   method: 'post'
-    // },
-    // findLeaveDetailById: {
-    //   title: '请假详情',
-    //   url: '/wx/os/leave/findLeaveDetailById',
-    //   method: 'post'
-    // },
-    // findRetroactiveList: {
-    //   title: '补卡记录',
-    //   url: '/wx/os/retroactive/findRetroactiveList',
-    //   method: 'post'
-    // },
-    // faceCollection: {
-    //   title: '人脸采集',
-    //   url: '/wx/os/user/faceCollection',
-    //   method: 'post'
-    // },
-    // faceCheck: {
-    //   title: '人脸检验',
-    //   url: '/wx/os/common/faceCheck',
-    //   method: 'post',
-    //   timeout: 20000
-    //   // header: {
-    //   //   'Content-Type': 'multipart/form-data'
-    //   // }
-    // },
-    // getSmsVerifyCode: {
-    //   title: '获取短信验证码',
-    //   url: '/wx/os/common/getSmsVerifyCode',
-    //   method: 'post'
-    // }
   };
   const __vite_glob_0_1 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
     __proto__: null,
     default: index$1
   }, Symbol.toStringTag, { value: "Module" }));
   const index = {
-    // getFaceCheckLink: {
-    //   title: '获取人脸链接',
-    //   url: '/app/user/getFaceCheckLink',
-    //   method: 'post'
-    // },
-    // applyCheck: {
-    //   title: '验证码前校验',
-    //   url: '/wx/os/user/applyCheck',
-    //   method: 'post'
-    // },
-    // apply: {
-    //   title: '申请加入',
-    //   url: '/wx/os/user/apply',
-    //   method: 'post'
-    // },
-    // getStaffDetail: {
-    //   title: '个人信息',
-    //   url: '/wx/os/user/getStaffDetail',
-    //   method: 'get'
-    // },
-    // findCompanyList: {
-    //   title: '公司列表',
-    //   url: '/wx/os/company/findCompanyList',
-    //   method: 'get'
-    // },
-    // optionCompany: {
-    //   title: '切换企业',
-    //   url: '/wx/os/company/switchCompany',
-    //   method: 'post'
-    // },
-    // statistic: {
-    //   title: '考勤统计',
-    //   url: '/wx/os/attendance/statistic',
-    //   method: 'post'
-    // },
-    // findAttendanceList: {
-    //   title: '考勤记录',
-    //   url: '/wx/os/attendance/findAttendanceList',
-    //   method: 'post'
-    // },
-    // retroactiveApply: {
-    //   title: '申请补签',
-    //   url: '/wx/os/retroactive/retroactiveApply',
-    //   method: 'post'
-    // },
-    // findRetroactiveDetailById: {
-    //   title: '补签详情',
-    //   url: '/wx/os/retroactive/findRetroactiveDetailById',
-    //   method: 'post'
-    // },
-    // applyRevokeBuka: {
-    //   title: '申请补签-撤回',
-    //   url: '/wx/os/retroactive/applyRevoke',
-    //   method: 'post'
-    // },
-    // leaveApply: {
-    //   title: '申请请假',
-    //   url: '/wx/os/leave/leaveApply',
-    //   method: 'post'
-    // },
-    // applyRevokeLeave: {
-    //   title: '申请请假-撤回',
-    //   url: '/wx/os/leave/applyRevoke',
-    //   method: 'post'
-    // },
-    // getLeaveCategoryList: {
-    //   title: '获取假类',
-    //   url: '/wx/os/leave/getLeaveCategoryList',
-    //   method: 'post'
-    // },
-    // findLeaveList: {
-    //   title: '请假记录',
-    //   url: '/wx/os/leave/findLeaveList',
-    //   method: 'post'
-    // },
-    // findLeaveDetailById: {
-    //   title: '请假详情',
-    //   url: '/wx/os/leave/findLeaveDetailById',
-    //   method: 'post'
-    // },
-    // findRetroactiveList: {
-    //   title: '补卡记录',
-    //   url: '/wx/os/retroactive/findRetroactiveList',
-    //   method: 'post'
-    // },
-    // faceCollection: {
-    //   title: '人脸采集',
-    //   url: '/wx/os/user/faceCollection',
-    //   method: 'post'
-    // },
-    // faceCheck: {
-    //   title: '人脸检验',
-    //   url: '/wx/os/common/faceCheck',
-    //   method: 'post',
-    //   timeout: 20000
-    //   // header: {
-    //   //   'Content-Type': 'multipart/form-data'
-    //   // }
-    // },
-    // getSmsVerifyCode: {
-    //   title: '获取短信验证码',
-    //   url: '/wx/os/common/getSmsVerifyCode',
-    //   method: 'post'
-    // }
+    getNonCustodialOperateVideo: {
+      title: "获取非羁押端操作视频",
+      url: "/app/basicConfig/getNonCustodialOperateVideo",
+      method: "get"
+    },
+    listChargeUserByAccountId: {
+      title: "获取管理人员列表",
+      url: "/app/noncustodial/account/listChargeUserByAccountId",
+      method: "get"
+    },
+    generateCodeToStream: {
+      title: "生成二维码文件流",
+      url: "/app/user/generateCodeToStream",
+      method: "get"
+    },
+    listUserTodaySign: {
+      title: "当天签到列表",
+      url: "/app/sign/listUserTodaySign",
+      method: "get"
+    },
+    listSignPage: {
+      title: "签到记录分页列表",
+      url: "/app/sign/listSignPage",
+      method: "get"
+    },
+    getPoliceInfo: {
+      title: "获取民警信息",
+      url: "/app/user/getPoliceInfo",
+      method: "get"
+    },
+    saveSignAppeal: {
+      title: "发起申诉",
+      url: "/app/signAppeal/saveSignAppeal",
+      method: "post"
+    },
+    listSignAppealPage: {
+      title: "签到申诉分页列表",
+      url: "/app/signAppeal/listSignAppealPage",
+      method: "get"
+    },
+    getSignAppealInfo: {
+      title: "签到申诉详情",
+      url: "/app/signAppeal/getSignAppealInfo",
+      method: "get"
+    },
+    leaveListPage: {
+      title: "获取请假申请分页列表",
+      url: "/app/nonCustodial/leaveAuditRecord/listPage",
+      method: "get"
+    },
+    leaveSubmit: {
+      title: "提交请假申请",
+      url: "/app/nonCustodial/leaveAuditRecord/submit",
+      method: "post"
+    },
+    leaveDetail: {
+      title: "获取请假申请详情",
+      url: "/app/nonCustodial/leaveAuditRecord/getDetail",
+      method: "get"
+    }
   };
   const __vite_glob_0_2 = /* @__PURE__ */ Object.freeze(/* @__PURE__ */ Object.defineProperty({
     __proto__: null,
     default: index
   }, Symbol.toStringTag, { value: "Module" }));
-  var define_import_meta_env_default = { VITE_CJS_IGNORE_WARNING: "true", VITE_ROOT_DIR: "C:/Users/admin/Desktop/work/ds-move", VITE_USER_NODE_ENV: "development", BASE_URL: "/", MODE: "development", DEV: true, PROD: false, SSR: false };
-  const systemInfo = uni.getSystemInfoSync();
-  formatAppLog("log", "at config/index.js:11", "系统信息", systemInfo);
-  formatAppLog("log", "at config/index.js:12", define_import_meta_env_default);
-  const baseUrlList = {
-    // 开发环境
-    dev: "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service",
-    // 测试环境
-    test: "https://iotst-tob.leelen.net",
-    // 预生产环境
-    preview: "https://iotpre.leelen.net",
-    // 主线测试
-    pre: "https://iottest.leelen.net",
-    // 生产环境
-    pro: "https://iot.leelen.com"
-  };
-  const BASE_URL = baseUrlList["dev"];
-  formatAppLog("log", "at config/index.js:40", `BASE_URL`, BASE_URL);
   class Http {
     config() {
-      useUserStore();
+      const userStore = useUserStore();
       const config2 = {
         // 超时
         timeout: 1e4,
         header: {
-          "Content-Type": "application/json"
-          // token: userStore.token,
+          "Content-Type": "application/json",
+          Authorization: userStore.token
           // account: '13045951949',
           // companyId: '7542624237258260480'
         }
@@ -24792,7 +25247,6 @@ This will fail in production.`);
       if (!/^http/.test(requestOptions.url)) {
         requestOptions.url = `${BASE_URL}${requestOptions.url || ""}`;
       }
-      formatAppLog("log", "at utils/request.js:34", requestOptions.url);
       return new Promise(function(resolve, reject) {
         uni.request({
           ...requestOptions,
@@ -24812,7 +25266,6 @@ This will fail in production.`);
     "./common/index.js": __vite_glob_0_1,
     "./user/index.js": __vite_glob_0_2
   });
-  formatAppLog("log", "at api/index.js:7", modules);
   const apiList = {};
   for (const path in modules) {
     const apiObj = modules[path].default;
@@ -24829,9 +25282,8 @@ This will fail in production.`);
   }
   const Request = {};
   for (const key in apiList) {
-    formatAppLog("log", "at api/index.js:23", Request);
     Request[key] = async (data = {}) => {
-      const { apiLoading, apiReject, ...params } = data;
+      const { apiLoading, apiReject, apiFile, ...params } = data;
       let res = null;
       if (apiLoading) {
         uni.showLoading({
@@ -24849,15 +25301,14 @@ This will fail in production.`);
       } finally {
         apiLoading && uni.hideLoading();
       }
-      if ((!apiReject || typeof apiReject === "number" && res.code !== apiReject) && res.reretCode !== "000") {
-        formatAppLog("log", "at api/index.js:49", "rr", res);
+      if ((!apiReject || typeof apiReject === "number" && res.code !== apiReject) && res.retCode !== "000" && !apiFile) {
+        formatAppLog("log", "at api/index.js:47", "rr", res);
         uni.showToast({
           icon: "none",
           title: res.retMessage
         });
       }
       const defaultConfig = http.config();
-      formatAppLog("log", "at api/index.js:57", params);
       const logParams = {
         "[请求参数]": params,
         "[请求配置]": {
@@ -24866,12 +25317,11 @@ This will fail in production.`);
           header: { ...defaultConfig.header, ...apiList[key].header }
         }
       };
-      console[res.result === "1" ? "log" : "error"](
+      console[res.retCode === "000" ? "log" : "error"](
         `${apiList[key].title}`,
         res,
         logParams
       );
-      formatAppLog("log", "at api/index.js:71", res);
       return res;
     };
   }

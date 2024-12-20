@@ -9,18 +9,18 @@
 			</view>
 			<up-cell size="large" title="姓名" value="张伟" :border="false"></up-cell>
 			<up-cell size="large" title="性别" value="男" :border="false"></up-cell>
-			<up-cell size="large" title="身份证号" value="35215442154215235" :border="false" v-if="cellAuth('1')"></up-cell>
-			<up-cell size="large" title="单位" value="厦门市人民检察院" :border="false" v-if="cellAuth('0')"></up-cell>
-			<up-cell size="large" title="职务" value="检察官" :border="false" v-if="cellAuth('0')"></up-cell>
+			<up-cell size="large" title="身份证号" value="35215442154215235" :border="false" v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="单位" value="厦门市人民检察院" :border="false" v-if="cellAuth('3')"></up-cell>
+			<up-cell size="large" title="职务" value="检察官" :border="false" v-if="cellAuth('3')"></up-cell>
 			<up-cell size="large" title="手机号" value="13445445344" :border="false" isLink @click="changePhone"></up-cell>
-			<up-cell size="large" title="居住地点" value="厦门集美区" :border="false" v-if="cellAuth('1')"></up-cell>
-			<up-cell size="large" title="人脸采集" value="未录入" :border="false" isLink v-if="cellAuth('1')"
+			<up-cell size="large" title="居住地点" value="厦门集美区" :border="false" v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="人脸采集" value="未录入" :border="false" isLink v-if="cellAuth('5')"
 				@click="enterH5FaceVerify"></up-cell>
-			<up-cell size="large" title="决定机关" value="厦门市人民检察院" :border="false" v-if="cellAuth('1')"></up-cell>
-			<up-cell size="large" title="监管人" value="余飞" :border="false" v-if="cellAuth('1')"></up-cell>
+			<up-cell size="large" title="决定机关" value="厦门市人民检察院" :border="false" v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="监管人" value="余飞" :border="false" v-if="cellAuth('5')"></up-cell>
 			<up-cell size="large" title="取保候审周期" value="2024/11/1-2024/11/30" :border="false"
-				v-if="cellAuth('1')"></up-cell>
-			<up-cell size="large" title="活动/禁止区域" value="详情" :border="false" isLink v-if="cellAuth('1')"></up-cell>
+				v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="活动/禁止区域" value="详情" :border="false" isLink v-if="cellAuth('5')"></up-cell>
 		</up-cell-group>
 		<view class="w-[300px] mt-[40px]">
 			<up-button shape="circle" color="#333" @click="show=true">退出登录</up-button>
@@ -47,7 +47,7 @@
 	} from '@/stores/modules/global'
 	const globalStore = useGlobalStore()
 	const userStore = useUserStore()
-	const h5FaceVerifyPlugin  = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
+	// const h5FaceVerifyPlugin  = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
 	const info = ref({
 		url: '@/static/icon/people.png'
 	})
@@ -62,7 +62,7 @@
 	}
 	const enterH5FaceVerify = async() => {
 		console.log(h5FaceVerifyPlugin);
-		let url = "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/"; //拉起h5刷脸的url
+		let url = "https://kyc1.qcloud.com/api/web/login?appId=TIDAlVSg&version=1.0.0&nonce=7hppt3l3ftn5820dkhkk49iu0908s73e&orderNo=p9hiksb3fqcuqzm0fozb34nlhzc9rc8l&faceId=tx1196444169965d7cf3816095010926&url=http://se.rohest.cn&from=App&userId=512ccfabf286a320facf6d1b4962a6f1&sign=AB7FC5E52979A78ECC717443079AF133C119F662&redirectType=1"; //拉起h5刷脸的url
 		let thirdurl = "/pages/my/index"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
 		const res = await h5FaceVerifyPlugin.startH5FaceVerify({
 			h5faceurl: url,

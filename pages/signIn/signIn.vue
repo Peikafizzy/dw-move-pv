@@ -35,6 +35,9 @@
 <script setup>
 	import Map from '../map/index'
 	import {
+		onLoad,
+	} from '@dcloudio/uni-app'
+	import {
 		ref
 	} from 'vue';
 	const list = ref([{
@@ -57,6 +60,12 @@
 			url:'/pages/signIn/index'
 		})
 	}
+	const init = async() =>{
+		const {retCode,result} = await uni.Request.listUserTodaySign()
+	}
+	onLoad(()=>{
+		init()
+	})
 </script>
 
 <style lang="scss" scoped>

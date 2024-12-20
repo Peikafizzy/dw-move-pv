@@ -7,22 +7,22 @@
 			</up-steps>
 		</view>
 		<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
-			<up-form-item label="手机号" prop="phone" borderBottom required v-if="state.current =='0'">
-				<up-input v-model="form.phone" border="bottom" type="number" maxlength="11"
+			<up-form-item label="手机号" prop="userPhone" borderBottom required v-if="state.current =='0'">
+				<up-input v-model="form.userPhone" border="bottom" type="number" maxlength="11"
 					placeholder="请输入手机号"></up-input>
 			</up-form-item>
-			<up-form-item label="验证码" prop="message" borderBottom required v-if="state.current =='0'">
-				<up-input v-model="form.message" border="bottom" type="number" placeholder="请输入验证码" maxlength="6">
+			<up-form-item label="验证码" prop="smsVerifyCode" borderBottom required v-if="state.current =='0'">
+				<up-input v-model="form.smsVerifyCode" border="bottom" type="number" placeholder="请输入验证码" maxlength="6">
 					<template #suffix>
 						<up-code :seconds="60" ref="uCodeRef" @change="codeChange"></up-code>
 						<up-button plain @tap="getCode" :text="tips" type="primary" size="mini"></up-button>
 					</template>
 				</up-input>
 			</up-form-item>
-			<up-form-item label="登录密码" prop="password" borderBottom v-if="state.current =='1'">
-				<up-input v-model="form.password" border="bottom" :password="state.password"
+			<up-form-item label="登录密码" prop="userPassword" borderBottom v-if="state.current =='1'">
+				<up-input v-model="form.userPassword" border="bottom" :password="state.password"
 					placeholder="密码长度8位须包含数字、字母、字符组合" maxlength="8">
-					<template #suffix v-if="form.password">
+					<template #suffix v-if="form.userPassword">
 						<u-icon v-if="!state.password" name="eye" size="20" @click="state.password=!state.password" />
 						<u-icon v-if="state.password" name="eye-off" size="20"
 							@click="state.password=!state.password" />
@@ -64,11 +64,15 @@
 		ref,
 		computed
 	} from 'vue';
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const formRef = ref(null); //登录
 	const form = reactive({
-		phone: '',
-		message: '',
-		password: '',
+		userPhone: '',
+		smsVerifyCode: '',
+		userPassword: '',
 		confirmPassword: '',
 	})
 	const state = reactive({
@@ -78,7 +82,7 @@
 	})
 	const rules = computed(() => {
 		return {
-			phone: [{
+			userPhone: [{
 					type: 'string',
 					required: true,
 					message: '请输入用户名/手机号',
@@ -89,14 +93,14 @@
 					pattern: matchMobile
 				},
 			],
-			message: [{
+			smsVerifyCode: [{
 				type: 'string',
 				required: true,
 				min: 6,
 				message: '请输入六位验证码',
 				trigger: ['blur', 'change'],
 			}],
-			password: [{
+			userPassword: [{
 					type: 'string',
 					required: true,
 					message: '请输入密码',
@@ -116,7 +120,7 @@
 				},
 				{
 					validator: (rule, value) => {
-						if (value != form.password)
+						if (value != form.userPassword)
 							return false
 						else return true
 					},
@@ -127,21 +131,37 @@
 	})
 	const onNext = async () => {
 		const valid = await formRef.value.validate();
-		console.log(valid);
-		if (valid)
+		if (valid) {
+			const res = await uni.Request.checkSmsVerifyCode({
+				smsVerifyCode: form.smsVerifyCode,
+				userPhone: form.userPhone
+			})
+			if (res.retCode != '000') {
+				return
+			}
 			state.current++
+		}
 	}
 	const onSubmit = async () => {
 		const valid = await formRef.value.validate();
-		if (valid){
-			uni.reLaunch({
-				url:'/pages/login/index'
+		if (valid) {
+			const {
+				retCode,
+				result
+			} = await uni.Request.forgotPassword({
+				...form,
+				userType: userStore.userInfo.type,
 			})
-			uni.showToast({
-				title: '设置密码成功',
-				icon: 'none'
-			})
+			if (retCode == '000') {
+				uni.reLaunch({
+					url: '/pages/login/index'
+				})
+				uni.showToast({
+					title: '设置密码成功',
+					icon: 'none'
+				})
 			}
+		}
 	}
 	const tips = ref('');
 	const value = ref('');
@@ -151,22 +171,31 @@
 		tips.value = text;
 	};
 
-	const getCode = () => {
-		if (uCodeRef.value.canGetCode) {
-			// 模拟向后端请求验证码
-			uni.showLoading({
-				title: '正在获取验证码',
-			});
-			setTimeout(() => {
-				uni.hideLoading();
-				// 这里此提示会被start()方法中的提示覆盖
-				uni.$u.toast('验证码已发送');
-				// 通知验证码组件内部开始倒计时
-				uCodeRef.value.start();
-			}, 1500);
-		} else {
-			uni.$u.toast('倒计时结束后再发送');
-		}
+	const getCode = async () => {
+		await formRef.value.validateField('userPhone', async (res) => {
+			if (!res.length)
+				if (uCodeRef.value.canGetCode) {
+					// 模拟向后端请求验证码
+					const res = await uni.Request.sendSmsCheck({
+						userPhone: form.userPhone,
+						userType: userStore.userInfo.type,
+						smsCheckType: '0'
+					})
+					// console.log(res);
+					if (res.retCode == '000') {
+						const res = await uni.Request.getSmsVerifyCode({
+							userPhone: form.userPhone,
+						})
+						if (res.retCode == '000') {
+							uni.$u.toast('验证码已发送');
+							// 通知验证码组件内部开始倒计时
+							uCodeRef.value.start();
+						}
+					}
+				} else {
+					uni.$u.toast('倒计时结束后再发送');
+				}
+		})
 	};
 </script>
 

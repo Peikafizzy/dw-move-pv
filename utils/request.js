@@ -10,7 +10,7 @@ class Http {
       timeout: 10000,
       header: {
         'Content-Type': 'application/json',
-        // token: userStore.token,
+        Authorization: userStore.token,
         // account: '13045951949',
         // companyId: '7542624237258260480'
       }
@@ -31,7 +31,6 @@ class Http {
     if (!/^http/.test(requestOptions.url)) {
       requestOptions.url = `${BASE_URL}${requestOptions.url || ''}`
     }
-	console.log(requestOptions.url);
     // 通过sid判断初始化是否成功，如果未成功则拦截所有请求
     let timeout = 0
     // while (

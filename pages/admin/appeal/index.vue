@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]" v-if="userStore.userInfo.type=='0'"></up-search>
+		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]" v-if="userStore.userInfo.type=='3'"></up-search>
 		<Empty text="暂无申诉记录" v-if="false" />
 		<view
 			class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"

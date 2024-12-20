@@ -4,39 +4,39 @@
 		</view>
 		<view class="p-[16px]">
 			<view class="flex items-center m-[10px]">
-				<up-avatar :src="defaultImg" :size="60"></up-avatar>
+				<up-avatar src="" :size="60"></up-avatar>
 				<view class="p-[10px] z-10">
 					<view class="text-white py-[5px]">
 						张三
 					</view>
 					<view class="text-[#eee]">
-						{{userStore.userInfo.type =='1'?'非羁押人员':'检察官'}}
+						{{userStore.userInfo.type =='5'?'非羁押人员':'检察官'}}
 					</view>
 				</view>
 			</view>
 			<view
 				class="bg-[#0055ff] text-white mt-[40px] mx-[10px] p-[10px] rounded-t-[10rpx] flex justify-between z-10 relative">
 				<view class="">
-					12:00
+					{{state.currentTime}}
 				</view>
 				<view class="">
-					11月13日 星期三
+					{{state.currentDate}}
 				</view>
 			</view>
 			<!-- 金刚区 -->
 			<view
 				class="bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid grid grid-cols-4 gap-3 z-10 relative">
-				<view class="flex flex-col items-center" v-for="item in menuList" :key="item.name"
+				<view class="flex flex-col items-center" v-for="item in state.menuList" :key="item.name"
 					@click="onJump(item.path)">
 					<up-icon :name="fullIcon(item.icon)" size="32"></up-icon>
 					<view class="text-[13px] my-[6px]">{{item.name}}</view>
 				</view>
 			</view>
 			<view class="mt-[10px] bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid text-center"
-				v-if="userStore.userInfo.type=='1'">
-				<image :src="codeImg" mode="" class="w-[250px] h-[250px]"></image>
+				v-if="userStore.userInfo.type=='5'">
+				<img :src="state.codeImg" class="w-[250px] h-[250px]" @error="getImage"></img>
 			</view>
-			<view class="my-[20px]" v-if="userStore.userInfo.type=='0'">
+			<view class="my-[20px]" v-if="userStore.userInfo.type=='3'">
 				<text class="ml-[10px]">待办审批</text>
 				<view class="text-[13px] bg-white rounded-[8px] border border-[#ccc] border-solid my-[10px] p-[10px]">
 					<view class="flex gap-3 items-center py-[6px]" v-for="item in 3" :key="item">
@@ -76,125 +76,83 @@
 		useUserStore
 	} from '@/stores/modules/user'
 	import {
-		onLoad
+		onLoad,
+		onShow,
+		onHide
 	} from '@dcloudio/uni-app'
+	import {
+		moment,
+		getDayOfWeek
+	} from '@/utils/day';
+	import {
+		getObjectURL
+	} from '@/utils/tools';
 	import Tabbar from '@/components/Tabbar';
-	import codeImg from '@/static/image/green.png'
-	import defaultImg from '@/static/image/defaultPeople.png'
 	const userStore = useUserStore()
 	const state = reactive({
 		videoShow: false,
-		info:''
+		info: '',
+		currentTime: '',
+		currentDate: '',
+		codeImg: '',
+		timer: '',
+		menuList: []
 	})
 	const fullIcon = (type) => {
 		state.info = uni.getSystemInfoSync()
-		// console.log(uni.getSystemInfoSync());
 		return '../../static/icon/' + type + '.png'
 	}
-	const menuList = computed(() => {
-		return [{
-				icon: 'calendar',
-				name: '每日签到',
-				type: '1',
-				path: '/pages/signIn/signIn'
-			},
-			{
-				icon: 'calendar',
-				name: '每日签到',
-				type: '0',
-				path: '/pages/signIn/index'
-			}, {
-				icon: 'apply',
-				name: '请假申请',
-				type: '1',
-				path: '/pages/leave/index'
-			}, 
-			{
-				icon: 'apply',
-				name: '请假申请',
-				type: '0',
-				path: '/pages/leave/list'
-			},
-			{
-				icon: 'paper',
-				name: '我的传唤',
-				type: '1',
-				path: '/pages/call/index'
-			},{
-				icon: 'paper',
-				name: '传唤',
-				type: '0',
-				path: '/pages/call/list'
-			}, {
-				icon: 'file1',
-				name: '我的抽查',
-				type: '1',
-				path: '/pages/check/index'
-			}, 
-			{
-				icon: 'file1',
-				name: '抽查',
-				type: '0',
-				path: '/pages/check/list'
-			},{
-				icon: 'file3',
-				name: '典型案例',
-				type: '1',
-				path: '/pages/user/case/index'
-			}, {
-				icon: 'learn',
-				name: '学习答题',
-				type: '1',
-				path: '/pages/user/learn/index'
-			}, {
-				icon: 'file2',
-				name: '法律法规',
-				type: '1',
-				path: '/pages/user/law/index'
-			},
-			{
-				icon: 'activity',
-				name: '活动任务',
-				type: '1',
-				path: '/pages/user/activity/index'
-			},
-			{
-				icon: 'location',
-				name: '我的轨迹',
-				type: '1',
-				path: '/pages/user/trace/index'
-			},
-			{
-				icon: 'error',
-				name: '异常报告',
-				type: '0',
-				path: '/pages/admin/exceptionReport/index'
-			},
-			{
-				icon: 'warn',
-				name: '同案接触告警',
-				type: '0',
-				path: '/pages/admin/touchWarn/index'
-			},
-			{
-				icon: 'edit',
-				name: '申诉管理',
-				type: '0',
-				path: '/pages/admin/appeal/index'
-			},
-			{
-				icon: 'upload',
-				name: '任务发布',
-				type: '0',
-				path: '/pages/admin/publish/index'
-			},
-		].filter(item => item.type.includes(userStore.userInfo.type))
-	})
 	const onJump = (path) => {
 		uni.navigateTo({
 			url: path
 		})
 	}
+	const init = async () => {
+		//获取菜单列表
+		const {
+			retCode,
+			result
+		} = await uni.Request.getUserAppResource()
+		if (retCode == '000')
+			state.menuList = result
+		//获取视频
+		let api = {
+			3: uni.Request.getChargeOperateVideo,
+			5: uni.Request.getNonCustodialOperateVideo
+		}
+		const res = await api[userStore.userInfo.type]()
+		if (res.retCode == '000')
+			console.log(res.result);
+		//获取二维码
+		if (userStore.userInfo.type == '5') {
+			const res1 = await uni.Request.generateCodeToStream({
+				apiFile: 111
+			})
+			if (res1.retCode == '000') {
+				state.codeImg = res1.result
+			}
+			// state.codeImg = getObjectURL(res1,'image/png');
+		}
+	}
+	const getNowTime = () => {
+		state.currentTime = moment(undefined, 4)
+		state.currentDate = moment(undefined, 6) + ' ' + getDayOfWeek()
+	}
+	const getImage = (e) => {
+		console.log(e);
+	}
+	onShow(() => {
+		getNowTime()
+		state.timer = setInterval(() => {
+			getNowTime()
+		}, 60000)
+	})
+	onHide(() => {
+		clearInterval(state.timer)
+	})
+	onLoad(async () => {
+		init()
+	})
 </script>
 
 <style scoped>
