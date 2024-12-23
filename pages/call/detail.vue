@@ -87,6 +87,9 @@
 		ref,
 		reactive
 	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
 	import Upload from '@/components/Upload';
 	import Description from '@/components/Description';
 	const form = reactive({
@@ -113,6 +116,16 @@
 		})
 	}
 	const onSubmit = () => {}
+	onLoad(async (e) => {
+		const {
+			retCode,
+			result
+		} = await uni.Request.callDetail({
+			leaveAuditRecordId: e.id
+		})
+		if (retCode == '000')
+			detailInfo.value = result
+	})
 </script>
 
 <style>

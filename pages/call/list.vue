@@ -77,7 +77,6 @@
 			type: '2'
 		},
 	])
-	const marginTop = ref('')
 	const navRef = ref('')
 	const toAdd = () =>{
 		uni.navigateTo({
@@ -85,6 +84,9 @@
 		})
 	}
 	const state = reactive({
+		list: [],
+		pageNum:1,
+		loadStatus: 'loadmore',
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
@@ -106,6 +108,29 @@
 			delta: 1
 		})
 	}
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		const {
+			retCode,
+			result
+		} = await uni.Request.listPendingPage({
+			pageSize: '6',
+			pageNumber: state.pageNum
+		})
+		if (retCode == '000') {
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
+			}
+		}
+	}
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
+	}
 	const toDetail = ()=>{
 		uni.navigateTo({
 			url:'/pages/call/detail'
@@ -117,10 +142,10 @@
 		})
 
 	}
+	
 	onReady(() => {
+		getList()
 		// setTimeout(() => {
-		marginTop.value = navRef.value.height
-		console.log(marginTop.value);
 		// }, 500)
 	})
 </script>

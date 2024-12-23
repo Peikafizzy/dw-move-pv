@@ -14,6 +14,16 @@ export default {
 		url: '/app/user/forgotPassword',
 		method: 'post'
 	},
+	getUserDetail: {
+		title: '获取个人信息',
+		url: '/app/user/getUserDetail',
+		method: 'post'
+	},
+	updateUser: {
+		title: '修改个人信息',
+		url: '/app/user/updateUser',
+		method: 'post'
+	},
 	getFaceCheckLink: {
 		title: '获取非羁押端操作视频',
 		url: '/app/user/getFaceCheckLink',

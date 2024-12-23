@@ -269,18 +269,10 @@
 				//uniapp todo 接入方自己的逻辑
 
 			}, result => {
-				//这里是终端接受h5页面的消息回调。uniapp与h5页面两者通信可通过这个回调作为中间桥接实现。
-				//注意：约定h5页面和webView通信通过JavaScriptInterface接口和JavaScript进行交互。
-				//在H5页面中使用window.tencentApi.postMessage的方式来调用这个方法，参数为String类型。
 				//如果是jsonobject需要转String
 				console.log(result, "自定义回调");
 				//uniapp todo 接入方自己的逻辑
 			});
-			console.log(11111, res);
-			console.log("click=======意愿性刷脸====>startH5FaceVerify");
-			// uni.reLaunch({
-			// 	url: '/pages/home/index'
-			// })
 		}
 	}
 	const onSubmit = async () => {

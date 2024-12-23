@@ -4,21 +4,21 @@
 			<up-form-item label="取保候审人" prop="applyType" borderBottom>
 				<up-input v-model="form.applyType" readonly border="bottom"></up-input>
 			</up-form-item>
-			<up-form-item label="传唤时间" prop="beginTime" borderBottom required>
-				<up-datetime-picker hasInput v-model="form.beginTime" title="传唤时间" mode="datetime"
+			<up-form-item label="传唤时间" prop="callTime" borderBottom required>
+				<up-datetime-picker hasInput v-model="form.callTime" title="传唤时间" mode="datetime"
 					placeholder="请选择传唤时间"></up-datetime-picker>
 			</up-form-item>
-			<up-form-item label="传唤地点" prop="genderName" borderBottom required>
-				<view class="flex-1" @click="form.genderName=3213">
-					<up-input v-model="form.genderName" border="bottom" readonly placeholder="请选择省市区"
+			<up-form-item label="传唤地点" prop="address" borderBottom required>
+				<view class="flex-1" @click="form.address=3213">
+					<up-input v-model="form.address" border="bottom" readonly placeholder="请选择省市区"
 						suffixIcon="map-fill" style="pointer-events: none;"></up-input>
 				</view>
 			</up-form-item>
-			<up-form-item label="传唤内容" prop="address" borderBottom required>
-				<up-textarea v-model="form.address" placeholder="请输入传唤内容" count maxlength="200"></up-textarea>
+			<up-form-item label="传唤内容" prop="callContent" borderBottom required>
+				<up-textarea v-model="form.callContent" placeholder="请输入传唤内容" count maxlength="200"></up-textarea>
 			</up-form-item>
-			<up-form-item label="图片" prop="pic" borderBottom>
-				<Upload />
+			<up-form-item label="图片" prop="filePathList" borderBottom>
+				<Upload v-model="form.filePathList" />
 			</up-form-item>
 		</up-form>
 		<view class="mt-[60px] w-full">
@@ -35,7 +35,7 @@
 	import Upload from '@/components/Upload';
 	const form = reactive({
 		applyType: '离开限制区域',
-		beginTime: null,
+		callTime: null,
 		endTime: null,
 		name: '',
 		genderName: '',

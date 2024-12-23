@@ -54,7 +54,7 @@
 		// });
 		userStore.getLocalAddress()
 		let res = userStore.mapDetail
-		console.log(getAddressByCoordinate(res));
+		// console.log(getAddressByCoordinate(res));
 		map.latitude = res.latitude
 		map.longitude = res.longitude
 		map.marker = [{

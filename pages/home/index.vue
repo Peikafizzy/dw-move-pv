@@ -134,6 +134,23 @@
 			// state.codeImg = getObjectURL(res1,'image/png');
 		}
 	}
+	const getInfo = async () => {
+		if (userStore.userInfo.type == '5') {
+			const {
+				retCode,
+				result
+			} = await uni.Request.listChargeUserByAccountId()
+			if (retCode == '000')
+				console.log(result);
+		} else if (userStore.userInfo.type == '3') {
+			const {
+				retCode,
+				result
+			} = await uni.Request.listByChargeUserId()
+			if (retCode == '000')
+				console.log(result);
+		}
+	}
 	const getNowTime = () => {
 		state.currentTime = moment(undefined, 4)
 		state.currentDate = moment(undefined, 6) + ' ' + getDayOfWeek()
@@ -152,6 +169,7 @@
 	})
 	onLoad(async () => {
 		init()
+		getInfo()
 	})
 </script>
 

@@ -47,7 +47,7 @@ for (const key in apiList) {
       console.log('rr', res)
       uni.showToast({
         icon: 'none',
-        title: res.retMessage
+        title: res.retMessage||'服务异常'
       })
     }
 

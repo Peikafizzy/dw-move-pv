@@ -1,6 +1,7 @@
 <template>
 	<view class="">
-		<up-upload :fileList="fileList" @afterRead="afterRead" @oversize="overSize"  @delete="deletePic" :maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max">
+		<up-upload :fileList="fileList" @afterRead="afterRead" @oversize="overSize" @delete="deletePic"
+			:maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max">
 			<view class="bg-[#eee] w-[80px] h-[80px] flex justify-center items-center" v-if="!disabled">
 				<u-icon name="camera" size="36"></u-icon>
 			</view>
@@ -12,6 +13,9 @@
 	import {
 		ref
 	} from 'vue';
+	import {
+		BASE_URL
+	} from '@/config'
 	const props = defineProps({
 		// 文件列表
 		value: {
@@ -36,7 +40,7 @@
 		// 图片大小限制-单位KB
 		limitSize: {
 			type: Number,
-			default: 1024*10,
+			default: 1024 * 1024 * 10,
 		},
 		// 禁用上传
 		disabled: {
@@ -51,23 +55,21 @@
 		//不同功能最后一位不同
 		pathType: {
 			type: Number,
-			default: 0,
+			default: 1,
 		},
 	})
-	const fileList = ref([
-		{
-			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
-		}
-	])
+	const fileList = ref([{
+		url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
+	}])
 	// 删除图片
 	const deletePic = (event) => {
 		fileList.value.splice(event.index, 1);
 	};
-	const overSize =() =>{
-		// console.log(123454);
+	const overSize = () => {
+		console.log(props.limitSize);
 		uni.showToast({
-			icon:'none',
-			title:'文件不可大于'+props.limitSize/1024+'MB'
+			icon: 'none',
+			title: '文件不可大于' + props.limitSize / 1024 + 'MB'
 		})
 	}
 	// 新增图片
@@ -82,17 +84,32 @@
 				message: '上传中',
 			});
 		});
-		// for (let i = 0; i < lists.length; i++) {
-		// 	const result = await uploadFilePromise(lists[i].url);
-		// 	let item = form.fileList[fileListLen];
-		// 	form.fileList.splice(fileListLen, 1, {
-		// 		...item,
-		// 		status: 'success',
-		// 		message: '',
-		// 		url: result,
-		// 	});
-		// 	fileListLen++;
-		// }
+		for (let i = 0; i < lists.length; i++) {
+			const result = await uploadFilePromise(lists[i].url);
+			console.log(result, fileListLen);
+			let item = fileList.value[fileListLen];
+			fileList.value.splice(fileListLen, 1, {
+				...item,
+				status: 'success',
+				message: '',
+			});
+			fileListLen++;
+		}
+	};
+	const uploadFilePromise = (url) => {
+		return new Promise((resolve, reject) => {
+			let a = uni.uploadFile({
+				url: BASE_URL + '/sys/common/upload/' + props.pathType,
+				filePath: url,
+				name: 'file',
+				success: (res) => {
+					setTimeout(() => {
+						// if (res.data.retCode == '000')
+						resolve(JSON.parse(res.data).result);
+					}, 1000);
+				},
+			});
+		});
 	};
 </script>
 

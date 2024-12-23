@@ -21,18 +21,18 @@
 					{{state.statusObj[item.type]}}
 				</view>
 				<view class="font-bold text-[18px] text-[#333]">
-					{{item.name}}
+					{{item.applyName}}
 				</view>
 				<view class="my-[10px]">
-					{{item.time}}
+					{{item.applyTime}}
 				</view>
 				<view class="my-[5px]">
-					开始时间：{{item.time}}
+					开始时间：{{item.leaveStartTime}}
 				</view>
 				<view class="my-[5px]">
-					结束时间：{{item.time}}
+					结束时间：{{item.leaveEndTime}}
 				</view>
-				<view class="">
+				<view class="my-[5px]">
 					时长：{{item.duration}}小时
 				</view>
 			</view>

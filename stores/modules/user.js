@@ -8,7 +8,7 @@ export const useUserStore = defineStore({
 	longitude:'',
 	latitude:'',
 	mapDetail:{},
-    userInfo: { name: '',email:'',avatar:'',type:'' }
+    userInfo: { name: '',email:'',avatar:'',type:'',auditName:'',auditId:'' }
   }),
   getters: {},
   actions: {

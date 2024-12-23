@@ -1,35 +1,37 @@
 <template>
 	<view class="overflow-hidden">
-		<scroll-view class="h-[450px]" scroll-y @scrolltolower="scrolltolower">
+		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view>
 				<view
 					class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-					v-for="item in list" :key="item" @click="toDetail">
+					v-for="item in state.list" :key="item" @click="toDetail(item.leaveAuditRecordId)">
 					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-						:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-						{{state.statusObj[item.type]}}
+						:style="{color: state.colorObj[item.auditStatus],background:state.bgcolorObj[item.auditStatus]}">
+						{{state.statusObj[item.auditStatus]}}
 					</view>
 					<view class="font-bold text-[18px] text-[#333]">
-						{{item.name}}
+						{{item.applyName}}
 					</view>
 					<view class="my-[10px]">
-						{{item.time}}
+						{{item.applyTime}}
 					</view>
 					<view class="my-[5px]">
-						开始时间：{{item.time}}
+						开始时间：{{item.leaveStartTime}}
 					</view>
 					<view class="my-[5px]">
-						结束时间：{{item.time}}
+						结束时间：{{item.leaveEndTime}}
 					</view>
 					<view class="my-[5px]">
 						时长：{{item.duration}}小时
 					</view>
-					<view class="text-[#ffaa00]" v-if="userStore.userInfo.type =='5'&&item.type=='0'">
-						余飞处理中
+					<view class="text-[#ffaa00]" v-if="userStore.userInfo.type =='5'&&item.auditStatus=='0'">
+						{{item.auditName}}处理中
 					</view>
 				</view>
+				<up-loadmore :status="state.loadStatus" />
 			</view>
 		</scroll-view>
+		<Empty text="暂无请假记录" v-else />
 		<view class="fixed bottom-0 w-full" v-if="userStore.userInfo.type=='5'">
 			<view class="px-[20px]">
 				<up-button type="primary" text="请假申请" shape="square" @click="toApply"></up-button>
@@ -49,27 +51,12 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
+	import Empty from '@/components/Empty'
 	const userStore = useUserStore()
-	const list = ref([{
-			name: '张三提交的离开限制区域请假',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '0'
-		},
-		// {
-		// 	name: '张三提交的离开限制区域请假',
-		// 	time: '2024/11/22 11:11:11',
-		// 	duration: '7',
-		// 	type: '1'
-		// },
-		{
-			name: '张三提交的离开限制区域请假',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '2'
-		},
-	])
 	const state = reactive({
+		list: [],
+		pageNum:1,
+		loadStatus: 'loadmore',
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
@@ -91,19 +78,38 @@
 			url: '/pages/leave/apply'
 		})
 	}
-	const toDetail = () => {
+	const toDetail = (id) => {
 		uni.navigateTo({
-			url: '/pages/leave/detail'
+			url: '/pages/leave/detail?id='+id
 		})
 	}
-	const scrolltolower = () => {
-		console.log('滚动');
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		const {
+			retCode,
+			result
+		} = await uni.Request.leaveListPage({
+			pageSize: '6',
+			pageNumber: state.pageNum
+		})
+		if (retCode == '000') {
+			console.log(11,result);
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
+			}
+			console.log(state.list);
+		}
 	}
-	const init = async () => {
-		await uni.Request.leaveListPage()
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
 	}
 	onLoad(() => {
-		init()
+		getList()
 		if (userStore.userInfo.type == '3')
 			uni.setNavigationBarTitle({
 				title: '审批记录'

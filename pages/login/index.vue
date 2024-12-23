@@ -138,11 +138,12 @@
 				...form,
 				userType: userStore.userInfo.type,
 			})
-			if (retCode == '000')
+			if (retCode == '000') {
 				userStore.setToken(result)
 				uni.reLaunch({
 					url: '/pages/home/index'
 				})
+			}
 		}
 	}
 	const toScan = () => {
