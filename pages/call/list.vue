@@ -12,33 +12,37 @@
 				</view>
 			</template>
 		</up-navbar>
-		<view class="pb-[50px]">
-			<view
-				class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-				v-for="item in list" :key="item" @click="toDetail(item)">
-				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-					{{state.statusObj[item.type]}}
+		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+			<view class="pb-[50px]">
+				<view
+					class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
+					v-for="item in list" :key="item" @click="toDetail(item)">
+					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+						:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
+						{{state.statusObj[item.type]}}
+					</view>
+					<view class="">
+						<view>
+							<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
+						</view>
+						<view class="my-[10px]">
+							{{item.time}}
+						</view>
+						<view class="my-[10px]">
+							发起人：{{'余飞 (民警)'}}
+						</view>
+						<view class="my-[10px]">
+							传唤时间：{{item.time}}
+						</view>
+						<view class="my-[5px]">
+							传唤地点：{{item.address}}
+						</view>
+					</view>
 				</view>
-				<view class="">
-					<view>
-						<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
-					</view>
-					<view class="my-[10px]">
-						{{item.time}}
-					</view>
-					<view class="my-[10px]">
-						发起人：{{'余飞 (民警)'}}
-					</view>
-					<view class="my-[10px]">
-						传唤时间：{{item.time}}
-					</view>
-					<view class="my-[5px]">
-						传唤地点：{{item.address}}
-					</view>
-				</view>
+				<up-loadmore :status="state.loadStatus" />
 			</view>
-		</view>
+		</scroll-view>
+		<Empty text="暂无请假记录" v-else />
 		<view class="fixed bottom-0 w-full ">
 			<view class="px-[20px]">
 				<up-button type="primary" text="发起传唤" shape="square" @click="toAdd"></up-button>
@@ -55,37 +59,16 @@
 	import {
 		onReady
 	} from '@dcloudio/uni-app'
-	const list = ref([{
-			name: '传唤 张三',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			address: '厦门检察院',
-			type: '0'
-		},
-		{
-			name: '传唤 张三',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			address: '厦门检察院',
-			type: '1'
-		},
-		{
-			name: '传唤 张三',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			address: '厦门检察院',
-			type: '2'
-		},
-	])
+	import Empty from '@/components/Empty'
 	const navRef = ref('')
-	const toAdd = () =>{
+	const toAdd = () => {
 		uni.navigateTo({
-			url:'/pages/call/add'
+			url: '/pages/call/add'
 		})
 	}
 	const state = reactive({
 		list: [],
-		pageNum:1,
+		pageNum: 1,
 		loadStatus: 'loadmore',
 		colorObj: {
 			'0': '#ffaa00',
@@ -131,9 +114,9 @@
 		state.pageNum += 1
 		getList()
 	}
-	const toDetail = ()=>{
+	const toDetail = () => {
 		uni.navigateTo({
-			url:'/pages/call/detail'
+			url: '/pages/call/detail'
 		})
 	}
 	const toRecord = () => {
@@ -142,7 +125,7 @@
 		})
 
 	}
-	
+
 	onReady(() => {
 		getList()
 		// setTimeout(() => {

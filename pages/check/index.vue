@@ -1,29 +1,35 @@
 <template>
 	<view class="">
-		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]" v-if="userStore.userInfo.type=='3'"></up-search>
-		<view
-			class="relative text-[#666] bg-white rounded-[4px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-			v-for="item in list" :key="item" @click="toDetail">
-			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]" v-if="userStore.userInfo.type == '5'"
-				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-				{{state.statusObj[item.type]}}
-			</view>
-			<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
-			<view class="flex-1">
-				<view>
-					<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
-					<text v-if="userStore.userInfo.type=='5'"> (民警)</text>
+		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]"
+			v-if="userStore.userInfo.type=='3'"></up-search>
+		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+			<view
+				class="relative text-[#666] bg-white rounded-[4px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
+				v-for="item in list" :key="item" @click="toDetail">
+				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+					v-if="userStore.userInfo.type == '5'"
+					:style="{color: state.colorObj[item.spotCheckResult],background:state.bgcolorObj[item.spotCheckResult]}">
+					{{state.statusObj[item.spotCheckResult]}}
 				</view>
-				<view class="my-[10px]">
-					抽查时间：{{item.time}}
-				</view>
-				<view class="">
-					<view class="text-right" :style="{color: state.colorObj[item.type]}">
-						{{state.scoreObj[item.type]}}
+				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
+				<view class="flex-1">
+					<view>
+						<text class="font-bold text-[18px] text-[#333]">{{item.spotCheckName}}</text>
+						<text v-if="userStore.userInfo.type=='5'"> ({{item.job ?'检察官':'民警'}})</text>
+					</view>
+					<view class="my-[10px]">
+						抽查时间：{{item.spotCheckStartTime}}
+					</view>
+					<view class="">
+						<view class="text-right" :style="{color: state.colorObj[item.spotCheckResult]}">
+							{{state.scoreObj[item.spotCheckResult]}}
+						</view>
 					</view>
 				</view>
 			</view>
-		</view>
+			<up-loadmore :status="state.loadStatus" />
+		</scroll-view>
+		<Empty text="暂无传唤记录" v-else />
 	</view>
 </template>
 
@@ -39,35 +45,17 @@
 		useUserStore
 	} from '@/stores/modules/user'
 	const userStore = useUserStore()
-	const list = ref([{
-			name: '张伟',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			address: '厦门检察院',
-			type: '0'
-		},
-		{
-			name: '张伟',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			address: '厦门检察院',
-			type: '1'
-		},
-		{
-			name: '张伟',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			address: '厦门检察院',
-			type: '2'
-		},
-	])
 	const keyword = ref('')
-	const toDetail = () =>{
+	import Empty from '@/components/Empty'
+	const toDetail = () => {
 		uni.navigateTo({
-			url:'/pages/check/detail'
+			url: '/pages/check/detail'
 		})
 	}
 	const state = reactive({
+		list: [],
+		pageNum: 1,
+		loadStatus: 'loadmore',
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
@@ -89,7 +77,37 @@
 			'2': '已超时 -5分'
 		}
 	})
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		let api = {
+			'3': uni.Request.listCallRecordPage,
+			'5': uni.Request.checkListPage
+		}
+		const {
+			retCode,
+			result
+		} = await api[userStore.userInfo.type]({
+			pageSize: '6',
+			pageNumber: state.pageNum
+		})
+		if (retCode == '000') {
+			console.log(11, result);
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
+			}
+			console.log(state.list);
+		}
+	}
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
+	}
 	onLoad(() => {
+		getList()
 		if (userStore.userInfo.type == '3')
 			uni.setNavigationBarTitle({
 				title: '抽查记录'

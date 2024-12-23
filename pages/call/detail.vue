@@ -1,12 +1,12 @@
 <template>
 	<view class="p-[16px] bg-white">
-		<Description label="取保候审人" value="李四" />
-		<Description label="传唤时间" value="2024/11/11 11:11" />
+		<Description label="取保候审人" :value="detailInfo.nickName" />
+		<Description label="传唤时间" :value="detailInfo.callTime" />
 		<Description label="传唤地点">
 			<template #value>
 				<view class="flex justify-between">
 					<view class="">
-						厦门市集美区
+						{{detailInfo.address}}
 					</view>
 					<view class="text-[#0055ff] font-normal">
 						<u-icon name="../../static/icon/guide.png" size="24" @click="toMap"></u-icon>
@@ -14,11 +14,7 @@
 				</view>
 			</template>
 		</Description>
-		<Description label="传唤内容" value="发动军事反击离开家打算离开减肥疗法福克斯的龙卷风2士大夫艰苦" />
-		<!-- <up-upload :fileList="detailInfo.fileList" name="1" :deletable="false" :maxCount="3">
-			<view class="">
-			</view>
-		</up-upload> -->
+		<Description label="传唤内容" :value="detailInfo.callContent" />
 		<Upload :disabled="true" />
 		<u-line></u-line>
 		<view class="">
@@ -34,10 +30,10 @@
 				</view>
 				<view class="flex-1 flex flex-col justify-between gap-20 text-[13px] text-[#999]">
 					<view class="">
-						<text class="text-[16px] font-bold text-[#333]">张三</text> (检察官)
+						<text class="text-[16px] font-bold text-[#333]">{{detailInfo.callName}}</text> ({{detailInfo.job ?'检察官':'民警'}})
 					</view>
 					<view class="">
-						2024/11/14 11:11
+						{{detailInfo.createTime}}
 					</view>
 				</view>
 				<view class="text-[#00aaff] text-right mt-[16px]">
@@ -71,8 +67,8 @@
 			</view>
 		</view>
 		<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
-			<up-form-item label="申诉原因" prop="address" borderBottom required>
-				<up-textarea v-model="form.address" placeholder="请输入申诉原因" count maxlength="200"></up-textarea>
+			<up-form-item label="申诉原因" prop="description" borderBottom required>
+				<up-textarea v-model="form.description" placeholder="请输入申诉原因" count maxlength="200"></up-textarea>
 			</up-form-item>
 		</up-form>
 		<view class="flex justify-between mt-[40px] gap-10">
@@ -93,7 +89,7 @@
 	import Upload from '@/components/Upload';
 	import Description from '@/components/Description';
 	const form = reactive({
-		address: '',
+		description: '',
 	})
 	const rules = ref({
 		phone: [{
@@ -121,7 +117,7 @@
 			retCode,
 			result
 		} = await uni.Request.callDetail({
-			leaveAuditRecordId: e.id
+			callRecordId: e.id
 		})
 		if (retCode == '000')
 			detailInfo.value = result

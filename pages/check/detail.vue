@@ -1,14 +1,14 @@
 <template>
 	<view class="p-[16px] bg-white relative">
 		<u-icon :name="state.statusImgObj['0']" class="absolute right-[20px] top-[20px]" size="60"></u-icon>
-		<Description label="抽查对象" value="李四" />
-		<Description label="抽查时间" value="2024/11/11 11/11" />
-		<Description label="回复时间" value="2024/11/11 11/11" />
+		<Description label="抽查对象" :value="detailInfo.nickName" />
+		<Description label="抽查时间" :value="detailInfo.spotCheckStartTime" />
+		<Description label="回复时间" :value="detailInfo.answerTime" />
 		<Description label="位置地点">
 			<template #value>
 				<view class="flex justify-between">
 					<view class="">
-						厦门市集美区
+						{{detailInfo.address}}
 					</view>
 					<view class="text-[#0055ff] font-normal">
 						<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap"></u-icon>
@@ -16,11 +16,11 @@
 				</view>
 			</template>
 		</Description>
-		<Description label="抽查人" value="李四 (民警)" />
-		<Description label="评价时间" value="2024/11/11 11/11" />
-		<Description label="抽查结果" value="正常" />
-		<Description label="加/扣分" value="+55" />
-		<Description label="结果说明" value="这里是结果说明结果说明结果说明结果说明结果说明结果说明结果说明结果说明结果说明" />
+		<Description label="抽查人" :value="detailInfo.spotCheckName" />
+		<Description label="评价时间" :value="detailInfo.spotCheckEndTime" />
+		<Description label="抽查结果" :value="state.spotCheckResultObj[detailInfo.spotCheckResult]" />
+		<Description label="加/扣分" :value="detailInfo.score" />
+		<Description label="结果说明" :value="detailInfo.description" />
 	</view>
 </template>
 
@@ -30,6 +30,9 @@
 		reactive,
 		ref
 	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
 	const detailInfo = ref({
 		fileList: [{
 			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
@@ -42,11 +45,26 @@
 			'0': '../../static/image/processed.png',
 			'1': '../../static/image/timeOut.png',
 		},
-		toMap(){
+		spotCheckResultObj: {
+			0: '异常',
+			1: '正常',
+			2: '超时'
+		},
+		toMap() {
 			uni.navigateTo({
-				url:'/pages/map/index'
+				url: '/pages/map/index'
 			})
 		}
+	})
+	onLoad(async (e) => {
+		const {
+			retCode,
+			result
+		} = await uni.Request.callDetail({
+			callRecordId: e.id
+		})
+		if (retCode == '000')
+			detailInfo.value = result
 	})
 </script>
 

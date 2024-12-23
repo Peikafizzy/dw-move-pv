@@ -104,10 +104,69 @@ export default {
  	url: '/app/case/getDetail',
  	method: 'get'
  },
- addReadNum: {
+ caseAddReadNum: {
  	title: '增加案例阅读量',
  	url: '/app/case/addReadNum',
  	method: 'get'
  },
- 
+ answerListPage: {
+ 	title: '获取学习答题分页列表',
+ 	url: '/app/nonCustodial/answer/listPage',
+ 	method: 'get'
+ },
+ saveAnswer: {
+ 	title: '保存答题',
+ 	url: '/app/nonCustodial/answer/saveAnswer',
+ 	method: 'post'
+ },
+ answerDetail: {
+ 	title: '获取学习答题详情（未作答）',
+ 	url: '/app/nonCustodial/answer/getDetail',
+ 	method: 'get'
+ },
+ getAnswerDetail: {
+ 	title: '获取学习答题详情（已作答）',
+ 	url: '/app/nonCustodial/answer/getAnswerDetail',
+ 	method: 'get'
+ },
+ lawListPage: {
+ 	title: '获取法律法规分页列表',
+ 	url: '/app/law/listPage',
+ 	method: 'get'
+ },
+ lawDetail: {
+ 	title: '获取法律法规分页列表',
+ 	url: '/app/law/getDetail',
+ 	method: 'get'
+ },
+ lawAddReadNum: {
+ 	title: '增加法律阅读量',
+ 	url: '/app/law/addReadNum',
+ 	method: 'get'
+ },
+ taskListPage: {
+ 	title: '获取任务分页列表',
+ 	url: '/app/nonCustodial/task/listPage',
+ 	method: 'get'
+ },
+ taskDetail: {
+ 	title: '获取任务详情',
+ 	url: '/app/nonCustodial/task/getDetail',
+ 	method: 'get'
+ },
+ completeTask: {
+ 	title: '填写完成情况',
+ 	url: '/app/nonCustodial/task/completeTask',
+ 	method: 'post'
+ },
+ messageListPage: {
+ 	title: '获取消息通知列表',
+ 	url: '/app/nonCustodial/message/listPage',
+ 	method: 'get'
+ },
+ listMessageByType: {
+ 	title: '获取消息通知分页列表',
+ 	url: '/app/nonCustodial/message/listMessageByType',
+ 	method: 'get'
+ },
 }

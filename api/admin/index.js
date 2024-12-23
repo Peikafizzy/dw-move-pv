@@ -9,7 +9,37 @@ export default {
   	url: '/app/nonCustodial/account/listByChargeUserId',
   	method: 'get'
   },
-  listPendingPage: {
+  listNonCustodialSignPage: {
+  	title: '非羁押人员签到记录分页列表',
+  	url: '/app/signAppeal/listNonCustodialSignPage',
+  	method: 'GET'
+  },
+  signAppealApproval: {
+  	title: '申诉审批',
+  	url: '/app/signAppeal/signAppealApproval',
+  	method: 'post'
+  },
+  leaveListPendingPage: {
+  	title: '获取待审批请假申请分页列表',
+  	url: '/app/charge/leaveAuditRecord/listPendingPage',
+  	method: 'get'
+  },
+  leaveListRecordPage: {
+  	title: '获取已审批请假申请分页列表',
+  	url: '/app/charge/leaveAuditRecord/listRecordPage',
+  	method: 'get'
+  },
+  leaveAuditDetail: {
+  	title: '获取请假申请详情',
+  	url: '/app/charge/leaveAuditRecord/getDetail',
+  	method: 'get'
+  },
+  leaveAuditAppraise: {
+  	title: '审批请假申请',
+  	url: '/app/charge/leaveAuditRecord/appraise',
+  	method: 'post'
+  },
+  callListPendingPage: {
   	title: '获取待处理的传唤记录分页列表',
   	url: '/app/charge/call/listPendingPage',
   	method: 'get'
@@ -24,9 +54,39 @@ export default {
   	url: '/app/charge/call/createCall',
   	method: 'post'
   },
+  callAuditDetail: {
+  	title: '获取传唤记录详情',
+  	url: '/app/charge/call/getDetail',
+  	method: 'get'
+  },
   listNonCustodialPage: {
   	title: '获取取保候审人员分页列表',
   	url: '/app/charge/spotCheck/listNonCustodialPage',
   	method: 'GET'
+  },
+  callAppraise: {
+  	title: '评价传唤',
+  	url: '/app/charge/call/appraise',
+  	method: 'post'
+  },
+  listSpotCheckRecordPage: {
+  	title: '获取抽查记录分页列表',
+  	url: '/app/charge/spotCheck/listSpotCheckRecordPage',
+  	method: 'get'
+  },
+  spotCheckRecordDetail: {
+  	title: '获取抽查记录分页列表',
+  	url: '/app/charge/spotCheck/getDetail',
+  	method: 'get'
+  },
+  startCheck: {
+  	title: '开始抽查',
+  	url: '/app/charge/spotCheck/startCheck',
+  	method: 'post'
+  },
+  endCheck: {
+  	title: '结束抽查',
+  	url: '/app/charge/spotCheck/endCheck',
+  	method: 'post'
   },
 }

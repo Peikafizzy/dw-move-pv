@@ -125,7 +125,7 @@
 		})
 	}
 	onLoad(() => {
-
+	getList()
 		if (userStore.userInfo.type == '3')
 			uni.setNavigationBarTitle({
 				title: '传唤记录'

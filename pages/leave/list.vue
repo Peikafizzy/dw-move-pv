@@ -12,31 +12,35 @@
 				</view>
 			</template>
 		</up-navbar>
-		<view>
-			<view
-				class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-				v-for="item in list" :key="item">
-				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-					{{state.statusObj[item.type]}}
+		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+			<view>
+				<view
+					class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
+					v-for="item in list" :key="item">
+					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+						:style="{color: state.colorObj[item.auditStatus],background:state.bgcolorObj[item.auditStatus]}">
+						{{state.statusObj[item.auditStatus]}}
+					</view>
+					<view class="font-bold text-[18px] text-[#333]">
+						{{item.applyName}}
+					</view>
+					<view class="my-[10px]">
+						{{item.applyTime}}
+					</view>
+					<view class="my-[5px]">
+						开始时间：{{item.leaveStartTime}}
+					</view>
+					<view class="my-[5px]">
+						结束时间：{{item.leaveEndTime}}
+					</view>
+					<view class="my-[5px]">
+						时长：{{item.duration}}小时
+					</view>
 				</view>
-				<view class="font-bold text-[18px] text-[#333]">
-					{{item.applyName}}
-				</view>
-				<view class="my-[10px]">
-					{{item.applyTime}}
-				</view>
-				<view class="my-[5px]">
-					开始时间：{{item.leaveStartTime}}
-				</view>
-				<view class="my-[5px]">
-					结束时间：{{item.leaveEndTime}}
-				</view>
-				<view class="my-[5px]">
-					时长：{{item.duration}}小时
-				</view>
+				<up-loadmore :status="state.loadStatus" />
 			</view>
-		</view>
+		</scroll-view>
+		<Empty text="暂无请假记录" v-else />
 	</view>
 </template>
 
@@ -45,26 +49,14 @@
 		reactive,
 		ref
 	} from 'vue';
-	const list = ref([{
-			name: '张三提交的离开限制区域请假',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '0'
-		},
-		{
-			name: '张三提交的离开限制区域请假',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '1'
-		},
-		{
-			name: '张三提交的离开限制区域请假',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '2'
-		},
-	])
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
+	import Empty from '@/components/Empty'
 	const state = reactive({
+		list: [],
+		pageNum: 1,
+		loadStatus: 'loadmore',
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
@@ -91,6 +83,34 @@
 			url: '/pages/leave/index'
 		})
 	}
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		const {
+			retCode,
+			result
+		} = await uni.Request.leaveListPage({
+			pageSize: '6',
+			pageNumber: state.pageNum
+		})
+		if (retCode == '000') {
+			console.log(11, result);
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
+			}
+			console.log(state.list);
+		}
+	}
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
+	}
+	onLoad(() => {
+		getList()
+	})
 </script>
 
 <style>
