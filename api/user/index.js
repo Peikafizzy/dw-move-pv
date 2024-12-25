@@ -107,7 +107,7 @@ export default {
  caseAddReadNum: {
  	title: '增加案例阅读量',
  	url: '/app/case/addReadNum',
- 	method: 'get'
+ 	method: 'post'
  },
  answerListPage: {
  	title: '获取学习答题分页列表',
@@ -135,14 +135,14 @@ export default {
  	method: 'get'
  },
  lawDetail: {
- 	title: '获取法律法规分页列表',
+ 	title: '获取法律法规详情',
  	url: '/app/law/getDetail',
  	method: 'get'
  },
  lawAddReadNum: {
  	title: '增加法律阅读量',
  	url: '/app/law/addReadNum',
- 	method: 'get'
+ 	method: 'post'
  },
  taskListPage: {
  	title: '获取任务分页列表',
@@ -161,7 +161,7 @@ export default {
  },
  messageListPage: {
  	title: '获取消息通知列表',
- 	url: '/app/nonCustodial/message/listPage',
+ 	url: '/app/nonCustodial/message/listMessage',
  	method: 'get'
  },
  listMessageByType: {

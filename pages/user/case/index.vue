@@ -1,36 +1,79 @@
 <template>
 	<view class="">
-		<!-- <Empty text="暂无法律法规" /> -->
-		<view class=" bg-white p-[10px] u-border-bottom flex items-center" v-for="item in 4" :key="item" @click="toDetail">
-			<view class="flex-1 pr-[10px]">
-				<view class="u-line-2 mb-[10px] font-bold">
-					关于王某某盗窃案典型案例
-				</view>
-				<view class="text-[13px] text-[#999]">
-					发布机关
-				</view>
-				<view class="text-[13px] text-[#999] flex justify-between" >
-					<view class="">
-						2024年11月14日
+		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+			<view class="m-[2px] bg-white p-[10px] u-border-bottom flex items-center" v-for="item in state.list" :key="item"
+				@click="toDetail(item.caseId)">
+				<view class="flex-1 pr-[10px]">
+					<view class="u-line-2 mb-[10px] font-bold">
+						{{item.title}}
 					</view>
-					<view class="">
-						阅读15
+					<view class="text-[13px] text-[#999]">
+						{{item.publishUnitName}}
+					</view>
+					<view class="text-[13px] text-[#999] flex justify-between">
+						<view class="">
+							{{item.publishTime}}
+						</view>
+						<view class="">
+							阅读{{item.readNum}}
+						</view>
 					</view>
 				</view>
+				<image src="@/static/image/1.png" mode="" class="w-[100px] h-[80px] rounded-[8px]"></image>
 			</view>
-			<image src="@/static/image/1.png" mode="" class="w-[100px] h-[80px] rounded-[8px]"></image>
-		</view>
+			<up-loadmore :status="state.loadStatus" />
+		</scroll-view>
+		<Empty text="暂无典型案例" v-else />
 	</view>
 </template>
 
 <script setup>
+	import {
+		reactive,
+		ref
+	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
 	import Empty from '@/components/Empty'
-	const toDetail = () =>{
-		console.log(134);
+	const state = reactive({
+		list: [],
+		pageNum: 1,
+		loadStatus: 'loadmore',
+	})
+	const toDetail = (id) => {
 		uni.navigateTo({
-			url:'/pages/user/case/detail'
+			url: '/pages/user/case/detail?id='+id
 		})
 	}
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		const {
+			retCode,
+			result
+		} = await uni.Request.caseListPage({
+			pageSize: '6',
+			pageNumber: state.pageNum
+		})
+		if (retCode == '000') {
+			console.log(11, result);
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
+			}
+			console.log(state.list);
+		}
+	}
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
+	}
+	onLoad(() => {
+		getList()
+	})
 </script>
 
 <style>

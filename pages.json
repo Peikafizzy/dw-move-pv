@@ -223,7 +223,7 @@
 		{
 			"path": "pages/user/law/detail",
 			"style": {
-				"navigationBarTitleText": "案例详情"
+				"navigationBarTitleText": "法律法规详情"
 			}
 		},
 		{

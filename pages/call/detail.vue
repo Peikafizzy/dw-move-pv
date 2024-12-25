@@ -16,65 +16,76 @@
 		</Description>
 		<Description label="传唤内容" :value="detailInfo.callContent" />
 		<Upload :disabled="true" />
-		<u-line></u-line>
-		<view class="">
-			<view class="text-[18px] font-bold my-[20px]">
-				流程
+		<template v-if="detailInfo.callStatus!='0'">
+			<u-line></u-line>
+			<view class="">
+				<view class="text-[18px] font-bold my-[20px]">
+					流程
+				</view>
+				<view class="flex  w-full gap-16">
+					<view class="w-[60px] h-[60px] rounded-[6px] relative">
+						<image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
+						</image>
+						<u-icon name="checkmark-circle-fill" color="#55aaff" size="20"
+							class="absolute right-[-4px] z-10 top-[-4px]"></u-icon>
+					</view>
+					<view class="flex-1 flex flex-col justify-between gap-20 text-[13px] text-[#999]">
+						<view class="">
+							<text class="text-[16px] font-bold text-[#333]">{{detailInfo.callName}}</text>
+							({{detailInfo.job ?'检察官':'民警'}})
+						</view>
+						<view class="">
+							{{detailInfo.createTime}}
+						</view>
+					</view>
+					<view class="text-[#00aaff] text-right mt-[16px]">
+						发起申请
+					</view>
+				</view>
+				<view class="h-[30px] w-[60px] px-[16px] py-[10px]">
+					<up-line direction="col" color="#999"></up-line>
+				</view>
+				<view class="flex  w-full gap-16">
+					<view class="w-[60px] h-[60px] rounded-[6px] relative">
+						<image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
+						</image>
+						<u-icon name="checkmark-circle-fill" color="#55aaff" size="20"
+							class="absolute right-[-4px] z-10 top-[-4px]" v-if="detailInfo.callStatus=='1'"></u-icon>
+						<u-icon name="close-circle-fill" color="#f00000" size="20"
+							class="absolute right-[-4px] z-10 top-[-4px]"
+							v-if="[2,3].includes(detailInfo.callStatus)"></u-icon>
+					</view>
+					<view class="flex-1 flex flex-col justify-between gap-20 text-[13px] text-[#999]">
+						<view class="">
+							<text class="text-[16px] font-bold text-[#333]">{{detailInfo.nickName}}</text> (羁押人员)
+						</view>
+						<view class="">
+							{{detailInfo.handleTime}}
+						</view>
+						<view class="bg-[#eee] rounded-[6px] py-[4px] px-[6px]" v-if="detailInfo.description">
+							{{detailInfo.description}}
+						</view>
+					</view>
+					<view class="text-[#00aaff] text-right mt-[16px]" v-if="detailInfo.callStatus=='1'">
+						已接受
+					</view>
+					<view class="text-[#f00] text-right mt-[16px]" v-if="[2,3].includes(detailInfo.callStatus)">
+						{{detailInfo.callStatus=='2'?'已拒绝':'未响应'}}
+					</view>
+				</view>
 			</view>
-			<view class="flex  w-full gap-16">
-				<view class="w-[60px] h-[60px] rounded-[6px] relative">
-					<image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
-					</image>
-					<u-icon name="checkmark-circle-fill" color="#55aaff" size="20"
-						class="absolute right-[-4px] z-10 top-[-4px]"></u-icon>
-				</view>
-				<view class="flex-1 flex flex-col justify-between gap-20 text-[13px] text-[#999]">
-					<view class="">
-						<text class="text-[16px] font-bold text-[#333]">{{detailInfo.callName}}</text> ({{detailInfo.job ?'检察官':'民警'}})
-					</view>
-					<view class="">
-						{{detailInfo.createTime}}
-					</view>
-				</view>
-				<view class="text-[#00aaff] text-right mt-[16px]">
-					发起申请
-				</view>
+		</template>
+		<template v-if="detailInfo.callStatus=='0'">
+			<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
+				<up-form-item label="说明" prop="description" borderBottom required>
+					<up-textarea v-model="form.description" placeholder="请输入说明" count maxlength="200"></up-textarea>
+				</up-form-item>
+			</up-form>
+			<view class="flex justify-between mt-[40px] gap-10">
+				<up-button text="拒绝" shape="circle" @click="onSubmit(2)"></up-button>
+				<up-button type="primary" text="同意" shape="circle" @click="onSubmit(1)"></up-button>
 			</view>
-			<view class="h-[30px] w-[60px] px-[16px] py-[10px]">
-				<up-line direction="col" color="#999"></up-line>
-			</view>
-			<view class="flex  w-full gap-16">
-				<view class="w-[60px] h-[60px] rounded-[6px] relative">
-					<image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
-					</image>
-					<u-icon name="checkmark-circle-fill" color="#55aaff" size="20"
-						class="absolute right-[-4px] z-10 top-[-4px]"></u-icon>
-				</view>
-				<view class="flex-1 flex flex-col justify-between gap-20 text-[13px] text-[#999]">
-					<view class="">
-						<text class="text-[16px] font-bold text-[#333]">张三</text> (检察官)
-					</view>
-					<view class="">
-						2024/11/14 11:11
-					</view>
-					<view class="bg-[#eee] rounded-[6px] py-[2px] px-[4px]">
-						这是的首发式地方士大夫但是立刻解放安抚·发达范德萨发
-					</view>
-				</view>
-				<view class="text-[#00aaff] text-right mt-[16px]">
-					已接受
-				</view>
-			</view>
-		</view>
-		<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
-			<up-form-item label="申诉原因" prop="description" borderBottom required>
-				<up-textarea v-model="form.description" placeholder="请输入申诉原因" count maxlength="200"></up-textarea>
-			</up-form-item>
-		</up-form>
-		<view class="flex justify-between mt-[40px] gap-10">
-			<up-button text="拒绝" shape="circle"></up-button>
-			<up-button type="primary" text="同意" shape="circle" @click="onSubmit"></up-button>
-		</view>
+		</template>
 	</view>
 </template>
 
@@ -88,16 +99,18 @@
 	} from '@dcloudio/uni-app'
 	import Upload from '@/components/Upload';
 	import Description from '@/components/Description';
+	const formRef = ref()
 	const form = reactive({
 		description: '',
+		callRecordId: ''
 	})
 	const rules = ref({
-		phone: [{
+		description: [{
 			type: 'string',
 			required: true,
-			message: '请输入用户名/手机号',
+			message: '请输入说明',
 			trigger: ['blur', 'change'],
-		}, ],
+		}],
 	})
 	const detailInfo = ref({
 		fileList: [{
@@ -111,8 +124,30 @@
 			url: '/pages/map/index'
 		})
 	}
-	const onSubmit = () => {}
+	const onSubmit = async (type) => {
+		const valid = await formRef.value.validate();
+		if (valid) {
+			const {
+				retCode,
+				result
+			} = await uni.Request.callHandle({
+				callRecordId: form.callRecordId,
+				description: form.description,
+				callResult: type
+			})
+			if (retCode == '000') {
+				uni.showToast({
+					icon: 'none',
+					title: '操作成功'
+				})
+				uni.navigateBack({
+					delta: 1
+				})
+			}
+		}
+	}
 	onLoad(async (e) => {
+		form.callRecordId = e.id
 		const {
 			retCode,
 			result

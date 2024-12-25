@@ -1,27 +1,20 @@
 <template>
 	<view class="p-[16px] bg-white">
 		<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
-			<up-form-item label="完成情况描述" prop="address" borderBottom required>
-				<up-textarea v-model="form.address" placeholder="请输入完成情况描述" count maxlength="200"></up-textarea>
+			<up-form-item label="完成情况描述" prop="remark" borderBottom required>
+				<up-textarea v-model="form.remark" placeholder="请输入完成情况描述" count maxlength="200"></up-textarea>
 			</up-form-item>
 
 			<up-form-item label="附件" prop="pic" borderBottom>
-				<up-upload :fileList="form.fileList" @afterRead="afterRead" @delete="deletePic" name="1" multiple
-					:maxCount="3" accept="file">
-					<view class="flex">
-						<up-button icon="folder" text="选择文件上传" type="primary" size="small"></up-button>
-					</view>
-				</up-upload>
+				<Upload :type="0"/>
 			</up-form-item>
 			<up-form-item label="图片(仅支持jpg,jpeg,png)" prop="pic" borderBottom required>
-				<up-upload :fileList="form.fileList" @afterRead="afterRead" @delete="deletePic" name="1" multiple
-					:maxCount="3">
-				</up-upload>
+				<Upload />
 			</up-form-item>
-			<up-form-item label="位置地点" prop="genderName" borderBottom >
-				<view class="flex-1" @click="form.genderName=3213">
-					<up-input v-model="form.genderName" border="bottom" readonly placeholder="请选择省市区"
-						suffixIcon="map-fill" style="pointer-events: none;"></up-input>
+			<up-form-item label="位置地点" prop="address" borderBottom>
+				<view class="flex-1" @click="form.address=3213">
+					<up-input v-model="form.address" border="bottom" readonly placeholder="请选择省市区" suffixIcon="map-fill"
+						style="pointer-events: none;"></up-input>
 				</view>
 			</up-form-item>
 		</up-form>
@@ -36,34 +29,24 @@
 		reactive,
 		ref
 	} from 'vue';
+	import Upload from '@/components/Upload';
 	const form = reactive({
-		applyType: '离开限制区域',
-		beginTime: null,
-		endTime: null,
-		name: '',
-		genderName: '',
+		remark: '',
 		address: '',
-		phone: '',
 		admin: '余飞',
 		fileList: []
 	})
 	const rules = ref({
-		phone: [{
+		remark: [{
 			type: 'string',
 			required: true,
-			message: '请输入用户名/手机号',
+			message: '请输入完成情况描述',
 			trigger: ['blur', 'change'],
 		}, ],
-		beginTime: [{
+		address: [{
 			type: 'string',
 			required: true,
-			message: '请输入用户名/手机号',
-			trigger: ['blur', 'change'],
-		}, ],
-		endTime: [{
-			type: 'string',
-			required: true,
-			message: '请输入用户名/手机号',
+			message: '请选择位置地点',
 			trigger: ['blur', 'change'],
 		}, ],
 	})

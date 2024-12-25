@@ -1,23 +1,24 @@
 <template>
 	<view class="">
-		<video class="w-full" v-if="state.isVideo"
+		<video class="w-full" v-if="currentItem.filePath"
 			src="https://prod-streaming-video-msn-com.akamaized.net/a8c412fa-f696-4ff2-9c76-e8ed9cdffe0f/604a87fc-e7bc-463e-8d56-cde7e661d690.mp4"></video>
 		<view class="p-[16px]">
 			<view class="">
-				<text class="text-[18px] font-bold">这里是题目名称这里是题目名称</text>
-				<text class="text-[#999]">{{state.isMulit?' (多选)':' (单选)'}}</text>
+				<text class="text-[18px] font-bold">{{currentItem.questionName}}</text>
+				<text class="text-[#999]">{{currentItem.questionType?' (多选)':' (单选)'}}</text>
 			</view>
 			<view class="text-[#999] my-[20px]">
-				来源：这是来源于来源于
+				来源：{{currentItem.source}}
 			</view>
-			<view class="bg-[#eee] p-[6px] my-[10px] rounded-[8px]" v-for="item in state.options" :key="item.value"
-				:class="{'bg-blue-500':state.selected.includes(item.value)}" @click="state.onSelect(item)">
-				{{item.label}}
+			<view class="bg-[#eee] p-[6px] my-[10px] rounded-[8px]" v-for="item in currentItem.optionList" :key="item.questionOptionId"
+				:class="{'bg-blue-500':currentItem.selected?.includes(item.questionOptionId)}" @click="state.onSelect(item)">
+				{{state.options[item.sort]+'. ' + item.questionOptionName}}
 			</view>
 			<view class="flex justify-between mt-[80px] gap-10">
-				<up-button text="上一题" shape="circle"></up-button>
+				<up-button text="上一题" shape="circle" :disabled="state.index<1" @click="state.index--"></up-button>
 				<up-button type="primary" text="完成答题" shape="circle" :disabled="!state.selected.length"
-					@click="state.onSubmit"></up-button>
+					@click="state.onSubmit" v-if="state.index==state.total-1"></up-button>
+				<up-button :text="state.nextText" shape="circle" v-else :disabled="!currentItem.selected?.length" @click="state.index++"></up-button>
 			</view>
 		</view>
 	</view>
@@ -25,36 +26,63 @@
 
 <script setup>
 	import {
+		computed,
 		reactive
 	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
 	const state = reactive({
 		selected: [],
-		isVideo: true,
-		isMulit: false,
-		options: [{
-			label: 'A.答案1',
-			value: 'A'
-		}, {
-			label: 'B.答案2',
-			value: 'B'
-		}, {
-			label: 'C.答案3',
-			value: 'C'
-		}],
+		questionList: [],
+		answerId: '',
+		index: 0,
+		total: 0,
+		options: {
+			1:'A',
+			2:'B',
+			3:'C',
+			4:'D',
+			5:'E',
+			6:'F',
+			7:'G',
+			8:'H',
+		},
+		nextText: computed(() => {
+			return `下一题(${state.index+1}/${state.total})`
+		}),
 		onSelect(item) {
-			const index = state.selected.findIndex(
-				(e) => item.value == e
+			if(!state.questionList[state.index].selected)
+			state.questionList[state.index].selected = []
+			const index = state.questionList[state.index].selected.findIndex(
+				(e) => item.questionOptionId == e
 			);
-			if (index > -1) state.selected.splice(index, 1)
-			else if (state.isMulit)
-				state.selected.push(item.value)
+			if (index > -1) state.questionList[state.index].selected.splice(index, 1)
+			else if (currentItem.value.questionType)
+				state.questionList[state.index].selected.push(item.questionOptionId)
 			else
-				state.selected = [item.value]
+				state.questionList[state.index].selected = [item.questionOptionId]
 		},
 		onSubmit() {
 			uni.redirectTo({
 				url: '/pages/user/learn/result'
 			})
+		},
+	})
+	const currentItem = computed(() => {
+		return state.questionList[state.index]
+	})
+	onLoad(async (e) => {
+		state.answerId = e.id
+		const {
+			retCode,
+			result
+		} = await uni.Request.answerDetail({
+			answerId: e.id
+		})
+		if (retCode == '000') {
+			state.questionList = result.questionList
+			state.total = result.questionNum
 		}
 	})
 </script>

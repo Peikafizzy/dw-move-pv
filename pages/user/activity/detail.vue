@@ -1,27 +1,27 @@
 <template>
 	<view class="p-[16px]  bg-white relative">
 		<view class="pb-[50px]">
-			<Description label="标题" value="标题标题标题" />
-			<Description label="任务详情" value="这是任务详情任务详情说明" />
-			<Description label="接收人" value="张三" />
-			<Description label="截止时间" value="2024/11/11 11/11" />
-			<Description label="激励分值" value="5" />
+			<Description label="标题" :value="detailInfo.title" />
+			<Description label="任务详情" :value="detailInfo.taskDetail" />
+			<Description label="接收人" :value="detailInfo.receiveName" />
+			<Description label="截止时间" :value="detailInfo.deadline" />
+			<Description label="激励分值" :value="detailInfo.score" />
 			<u-line></u-line>
 			<view class="text-[18px] font-bold my-[20px]">
 				完成情况
 			</view>
 			<up-collapse :border="false">
-				<up-collapse-item :border="false" v-for="item in 3" :key="item">
+				<up-collapse-item :border="false" v-for="subItem in detailInfo.taskCompletionRespList" :key="subItem">
 					<template #icon>
 						<image src="../../../static/logo.png" mode="" class="w-[50px] h-[50px] rounded-[6px]" />
 					</template>
 					<template #title>
 						<view class="flex flex-col justify-between gap-20 text-[13px] text-[#999]">
 							<view class="">
-								<text class="text-[16px] font-bold text-[#333]">张三</text> (检察官)
+								<text class="text-[16px] font-bold text-[#333]">{{subItem.completeName}}</text> ({{subItem.accusationTypeStr}})
 							</view>
 							<view class="">
-								2024/11/14 11:11
+								{{subItem.completeTime}}
 							</view>
 						</view>
 					</template>
@@ -30,7 +30,7 @@
 					</template>
 					<view class="">
 						<view class="">
-							这是完成情况这是完成情况这是完成情况这是完成情况这是完成情况这是完成情况这是完成情况
+							{{subItem.remark}}
 						</view>
 						<view class="my-[10px]">
 							pdf
@@ -39,9 +39,9 @@
 							<view class="">
 							</view>
 						</up-upload>
-						<view class="text-[13px] text-[#999] flex gap-10">
+						<view class="text-[13px] text-[#999] flex gap-10" v-if="subItem.address">
 							<up-icon name="map-fill"></up-icon>
-							<text>厦门市萨芬撒看见</text>
+							<text>{{subItem.address}}</text>
 						</view>
 					</view>
 				</up-collapse-item>
@@ -60,6 +60,9 @@
 		reactive,
 		ref
 	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
 	const detailInfo = ref({
 		fileList: [{
 			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
@@ -67,11 +70,23 @@
 			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
 		}]
 	})
+	const taskId =ref('')
 	const toFinish = () =>{
 		uni.navigateTo({
-			url:'/pages/user/activity/finish'
+			url:'/pages/user/activity/finish?id='+taskId.value
 		})
 	}
+	onLoad(async (e) => {
+		taskId.value = e.id
+		const {
+			retCode,
+			result
+		} = await uni.Request.taskDetail({
+			taskId: e.id
+		})
+		if (retCode == '000')
+			detailInfo.value = result
+	})
 </script>
 
 <style>

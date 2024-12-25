@@ -1,10 +1,14 @@
 <template>
 	<view class="">
 		<up-upload :fileList="fileList" @afterRead="afterRead" @oversize="overSize" @delete="deletePic"
-			:maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max">
+			:maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max" v-if="type==1">
 			<view class="bg-[#eee] w-[80px] h-[80px] flex justify-center items-center" v-if="!disabled">
 				<u-icon name="camera" size="36"></u-icon>
 			</view>
+		</up-upload>
+		<up-upload :fileList="fileList" @afterRead="afterRead" @oversize="overSize" @delete="deletePic"
+			:maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max" v-if="type==0">
+			<up-button icon="folder" text="选择文件上传" type="primary" size="small"></up-button>
 		</up-upload>
 	</view>
 </template>

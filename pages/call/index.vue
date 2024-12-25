@@ -5,16 +5,16 @@
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-				v-for="item in list" :key="item" @click="toDetail(item)">
+				v-for="item in state.list" :key="item" @click="toDetail(item.callRecordId)">
 				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-					{{state.statusObj[item.type]}}
+					:style="{color: state.colorObj[item.callStatus],background:state.bgcolorObj[item.callStatus]}">
+					{{state.statusObj[item.callStatus]}}
 				</view>
 				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
 				<view class="flex-1">
 					<view v-if="userStore.userInfo.type=='5'">
 						<text class="font-bold text-[18px] text-[#333]">{{item.callName}}</text>
-						<text>{{item.job?'检察官':'民警'}}</text>
+						<text> ({{item.job?'检察官':'民警'}})</text>
 					</view>
 					<template v-if="userStore.userInfo.type=='3'">
 						<view class="font-bold text-[18px] text-[#333]">
@@ -34,7 +34,7 @@
 					<view class="my-[10px]">
 						传唤地点：{{item.address}}
 					</view>
-					<view class="text-right" :style="{color: state.colorObj[item.type]}"
+					<view class="text-right" :style="{color: state.colorObj[item.callStatus]}"
 						v-if="userStore.userInfo.type=='3'" @click.stop="toEvaluate">
 						未评价
 					</view>
@@ -52,7 +52,7 @@
 		ref
 	} from 'vue';
 	import {
-		onLoad
+		onShow
 	} from '@dcloudio/uni-app'
 	import {
 		useUserStore
@@ -71,12 +71,14 @@
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
-			'2': '#f00'
+			'2': '#f00',
+			'3': '#999'
 		},
 		bgcolorObj: {
 			'0': 'rgb(254,238,177)',
 			'1': 'rgb(217,234,250)',
-			'2': 'rgb(247,163,163)'
+			'2': 'rgb(247,163,163)',
+			'3': 'rgb(204, 204, 204)'
 		},
 		statusObj: {
 			'0': '待处理',
@@ -85,16 +87,16 @@
 			'3': '未响应'
 		}
 	})
-	const toDetail = () => {
+	const toDetail = (id) => {
 		uni.navigateTo({
-			url: '/pages/call/detail'
+			url: '/pages/call/detail?id='+id
 		})
 	}
 	const getList = async () => {
 		state.loadStatus = 'loading'
 		let api = {
 			'3': uni.Request.listCallRecordPage,
-			'5': uni.Request.leaveListPage
+			'5': uni.Request.callListPage
 		}
 		const {
 			retCode,
@@ -104,14 +106,12 @@
 			pageNumber: state.pageNum
 		})
 		if (retCode == '000') {
-			console.log(11, result);
 			state.loadStatus = 'loadmore'
 			if (result && result.records.length) {
 				state.list.push(...result.records)
 			} else {
 				state.loadStatus = 'nomore'
 			}
-			console.log(state.list);
 		}
 	}
 	const scrolltolower = () => {
@@ -124,8 +124,10 @@
 			url: '/pages/call/evaluate'
 		})
 	}
-	onLoad(() => {
-	getList()
+	onShow(() => {
+		state.list = []
+		state.pageNum = 1
+		getList()
 		if (userStore.userInfo.type == '3')
 			uni.setNavigationBarTitle({
 				title: '传唤记录'

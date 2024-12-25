@@ -3,24 +3,28 @@
 		<u-icon :name="state.statusImgObj['0']" class="absolute right-[20px] top-[20px]" size="60"></u-icon>
 		<Description label="抽查对象" :value="detailInfo.nickName" />
 		<Description label="抽查时间" :value="detailInfo.spotCheckStartTime" />
-		<Description label="回复时间" :value="detailInfo.answerTime" />
-		<Description label="位置地点">
-			<template #value>
-				<view class="flex justify-between">
-					<view class="">
-						{{detailInfo.address}}
+		<template v-if="detailInfo.spotCheckResult!=2">
+			<Description label="回复时间" :value="detailInfo.answerTime" />
+			<Description label="位置地点">
+				<template #value>
+					<view class="flex justify-between">
+						<view class="">
+							{{detailInfo.address}}
+						</view>
+						<view class="text-[#0055ff] font-normal">
+							<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap"></u-icon>
+						</view>
 					</view>
-					<view class="text-[#0055ff] font-normal">
-						<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap"></u-icon>
-					</view>
-				</view>
-			</template>
-		</Description>
-		<Description label="抽查人" :value="detailInfo.spotCheckName" />
-		<Description label="评价时间" :value="detailInfo.spotCheckEndTime" />
-		<Description label="抽查结果" :value="state.spotCheckResultObj[detailInfo.spotCheckResult]" />
-		<Description label="加/扣分" :value="detailInfo.score" />
-		<Description label="结果说明" :value="detailInfo.description" />
+				</template>
+			</Description>
+		</template>
+		<Description label="抽查人" :value="`${detailInfo.spotCheckName} (${detailInfo.job ?'检察官':'民警'})`" />
+		<template v-if="[0,1].includes(detailInfo.spotCheckResult)">
+			<Description label="评价时间" :value="detailInfo.spotCheckEndTime" />
+			<Description label="抽查结果" :value="state.spotCheckResultObj[detailInfo.spotCheckResult]" />
+			<Description label="加/扣分" :value="state.handleText()" />
+			<Description label="结果说明" :value="detailInfo.description" />
+		</template>
 	</view>
 </template>
 
@@ -50,6 +54,12 @@
 			1: '正常',
 			2: '超时'
 		},
+		handleText() {
+			if (detailInfo.value.spotCheckResult == '1')
+				return `+${detailInfo.value.score}分`
+			else
+				return `${detailInfo.value.score}分`
+		},
 		toMap() {
 			uni.navigateTo({
 				url: '/pages/map/index'
@@ -60,8 +70,8 @@
 		const {
 			retCode,
 			result
-		} = await uni.Request.callDetail({
-			callRecordId: e.id
+		} = await uni.Request.checkDetail({
+			spotCheckRecordId: e.id
 		})
 		if (retCode == '000')
 			detailInfo.value = result
