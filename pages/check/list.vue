@@ -13,35 +13,37 @@
 			</template>
 		</up-navbar>
 		<view>
-			<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false"
-				class="pt-[10px] px-[10px]"></up-search>
+			<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false"
+				class="pt-[10px] px-[10px]" @search="onSearch(state.nickName)"></up-search>
 			<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 				<view
 					class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] pb-[24px] flex items-center"
-					v-for="item in list" :key="item" @click="toDeal">
+					v-for="item in state.list" :key="item" @click="toDeal(item)">
 					<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
 					<view class="flex-1">
 						<view>
-							<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
-							<text> (罪名)</text>
+							<text class="font-bold text-[18px] text-[#333]">{{item.nickName}}</text>
+							<text> ({{item.accusationTypeStr}})</text>
 						</view>
 						<view class="my-[10px]">
-							上次抽查时间：{{item.time}}
+							上次抽查时间：{{item.newestCheckTime||'--'}}
 						</view>
 						<view class="my-[10px]">
-							共进行5次抽查，2次异常
+							共进行{{item.totalCheckNum}}次抽查，{{item.errorCheckNum}}次异常
 						</view>
 						<view class="">
-							<view class="absolute right-[10px] bottom-[10px]"
-								:style="{color: state.colorObj[item.type]}">
-								{{state.scoreObj[item.type]}}
+							<view class="absolute right-[10px] bottom-[10px] text-[#f00]" v-if="item.spotCheckRecordId">
+								结束抽查
+							</view>
+							<view class="absolute right-[10px] bottom-[10px] text-[#0055ff]" v-else>
+								开始抽查
 							</view>
 						</view>
 					</view>
 				</view>
 				<up-loadmore :status="state.loadStatus" />
 			</scroll-view>
-			<Empty text="暂无请假记录" v-else />
+			<Empty text="暂无取保候审人员" v-else />
 		</view>
 		<up-modal :show="state.show" title="是否开始抽查" @cancel="state.show=false" :showCancelButton="true" content=''
 			@confirm="onStart"></up-modal>
@@ -51,36 +53,22 @@
 <script setup>
 	import {
 		reactive,
-		ref
+		ref,
+		getCurrentInstance
 	} from 'vue';
 	import {
-		onLoad
+		onShow
 	} from '@dcloudio/uni-app'
 	import Empty from '@/components/Empty'
+	let {
+		ctx: that
+	} = getCurrentInstance()
 	const keyword = ref('')
 	const state = reactive({
 		list: [],
 		pageNum: 1,
+		userId: '',
 		loadStatus: 'loadmore',
-		colorObj: {
-			'0': '#ffaa00',
-			'1': '#0055ff',
-			'2': '#f00'
-		},
-		bgcolorObj: {
-			'0': 'rgb(254,238,177)',
-			'1': 'rgb(217,234,250)',
-			'2': 'rgb(247,163,163)'
-		},
-		statusObj: {
-			'0': '待处理',
-			'1': '已处理',
-			'2': '已超时'
-		},
-		scoreObj: {
-			'1': '开始抽查',
-			'2': '结束抽查'
-		},
 		show: false
 	})
 	const back = () => {
@@ -88,26 +76,46 @@
 			delta: 1
 		})
 	}
-	const toDeal = () => {
+	const toDeal = (item) => {
 		// state.show =true
-		uni.navigateTo({
-			url: '/pages/check/finish'
-		})
-	}
-	const onStart = () => {
-		state.show = false
-	}
-	const getList = async () => {
-		state.loadStatus = 'loading'
-		let api = {
-			'3': uni.Request.listCallRecordPage,
-			'5': uni.Request.checkListPage
+		if (item.spotCheckRecordId)
+			uni.navigateTo({
+				url: '/pages/check/finish?id=' + item.spotCheckRecordId
+			})
+		else {
+			state.userId = item.userId
+			state.show = true
 		}
+	}
+	const onStart = async () => {
+		const {
+			retCode,
+			retMessage
+		} = await uni.Request.startCheck({
+			userId: state.userId
+		})
+		if (retCode == '000') {
+			uni.showToast({
+				icon: 'none',
+				title: retMessage
+			})
+			state.show = false
+			onSearch()
+		}
+	}
+	const onSearch = (nickName) =>{
+		state.list = []
+		state.pageNum = 1
+		getList(nickName)
+	}
+	const getList = async (nickName) => {
+		state.loadStatus = 'loading'
 		const {
 			retCode,
 			result
-		} = await api[userStore.userInfo.type]({
+		} = await uni.Request.listNonCustodialPage({
 			pageSize: '6',
+			nickName:nickName,
 			pageNumber: state.pageNum
 		})
 		if (retCode == '000') {
@@ -132,6 +140,9 @@
 			url: '/pages/check/index'
 		})
 	}
+	onShow(() => {
+		onSearch()
+	})
 </script>
 
 <style>

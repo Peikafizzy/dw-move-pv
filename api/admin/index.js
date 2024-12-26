@@ -59,15 +59,15 @@ export default {
   	url: '/app/charge/call/getDetail',
   	method: 'get'
   },
-  listNonCustodialPage: {
-  	title: '获取取保候审人员分页列表',
-  	url: '/app/charge/spotCheck/listNonCustodialPage',
-  	method: 'GET'
-  },
   callAppraise: {
   	title: '评价传唤',
   	url: '/app/charge/call/appraise',
   	method: 'post'
+  },
+  listNonCustodialPage: {
+  	title: '获取取保候审人员分页列表',
+  	url: '/app/charge/spotCheck/listNonCustodialPage',
+  	method: 'GET'
   },
   listSpotCheckRecordPage: {
   	title: '获取抽查记录分页列表',
@@ -89,4 +89,15 @@ export default {
   	url: '/app/charge/spotCheck/endCheck',
   	method: 'post'
   },
+  listExceptionPage: {
+  	title: '获取异常报告分页列表',
+  	url: '/app/charge/scoreRecord/listExceptionPage',
+  	method: 'get'
+  },
+  scoreRule: {
+  	title: '得分规则',
+  	url: '/app/scoreRule/getById',
+  	method: 'get'
+  },
+  
 }

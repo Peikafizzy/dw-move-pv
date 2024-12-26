@@ -42,7 +42,7 @@
 				<up-loadmore :status="state.loadStatus" />
 			</view>
 		</scroll-view>
-		<Empty text="暂无请假记录" v-else />
+		<Empty text="暂无传唤记录" v-else />
 		<view class="fixed bottom-0 w-full ">
 			<view class="px-[20px]">
 				<up-button type="primary" text="发起传唤" shape="square" @click="toAdd"></up-button>
@@ -96,7 +96,7 @@
 		const {
 			retCode,
 			result
-		} = await uni.Request.listPendingPage({
+		} = await uni.Request.callListPendingPage({
 			pageSize: '6',
 			pageNumber: state.pageNum
 		})

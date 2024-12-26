@@ -143,6 +143,9 @@
 .bottom-0 {
   bottom: 0
 }
+.bottom-10 {
+  bottom: 0.3125rem
+}
 .bottom-\[100px\] {
   bottom: 100px
 }
@@ -187,6 +190,9 @@
 }
 .m-\[16px\] {
   margin: 16px
+}
+.m-\[2px\] {
+  margin: 2px
 }
 .mx-\[10px\] {
   margin-left: 10px;
@@ -262,9 +268,6 @@
 .mt-\[80px\] {
   margin-top: 80px
 }
-.mt-\[30px\] {
-  margin-top: 30px
-}
 .box-border {
   box-sizing: border-box
 }
@@ -319,6 +322,12 @@
 .h-\[80px\] {
   height: 80px
 }
+.h-\[80vh\] {
+  height: 80vh
+}
+.h-\[90vh\] {
+  height: 90vh
+}
 .h-full {
   height: 100%
 }
@@ -354,9 +363,6 @@
 }
 .w-\[78vw\] {
   width: 78vw
-}
-.w-\[80px\] {
-  width: 80px
 }
 .w-\[90\%\] {
   width: 90%
@@ -493,6 +499,14 @@
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
 }
+.bg-blue-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(96 165 250 / var(--tw-bg-opacity, 1))
+}
+.bg-blue-300 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(147 197 253 / var(--tw-bg-opacity, 1))
+}
 .bg-opacity-50 {
   --tw-bg-opacity: 0.5
 }
@@ -539,6 +553,10 @@
 .px-\[4px\] {
   padding-left: 4px;
   padding-right: 4px
+}
+.px-\[6px\] {
+  padding-left: 6px;
+  padding-right: 6px
 }
 .py-\[10px\] {
   padding-top: 10px;
@@ -676,9 +694,6 @@
 }
 .blur {
   --tw-blur: blur(8px);
-  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
-}
-.filter {
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
 }
 .u-line-1,

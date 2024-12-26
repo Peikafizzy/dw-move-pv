@@ -1,7 +1,7 @@
 <template>
 	<view class="overflow-hidden">
-		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]"
-			v-if="userStore.userInfo.type=='3'"></up-search>
+		<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false" class="pt-[10px] px-[10px]"
+			v-if="userStore.userInfo.type=='3'" @search="onSearch"></up-search>
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
@@ -18,13 +18,13 @@
 					</view>
 					<template v-if="userStore.userInfo.type=='3'">
 						<view class="font-bold text-[18px] text-[#333]">
-							传唤 {{item.callName}}
+							传唤 {{item.nickName}}
 						</view>
 						<view class="my-[10px]">
 							{{item.createTime}}
 						</view>
 						<view class="my-[10px]">
-							发起人：{{item.nickName}}
+							发起人：{{item.callName}}
 						</view>
 					</template>
 					<view class="my-[10px]">
@@ -34,9 +34,9 @@
 					<view class="my-[10px]">
 						传唤地点：{{item.address}}
 					</view>
-					<view class="text-right" :style="{color: state.colorObj[item.callStatus]}"
-						v-if="userStore.userInfo.type=='3'" @click.stop="toEvaluate">
-						未评价
+					<view class="text-right" :style="{color: state.scoreColor(item)}"
+						v-if="userStore.userInfo.type=='3'&&item.callStatus!='2'" @click.stop="toEvaluate(item)">
+						{{state.scoreText(item) || '未评价'}}
 					</view>
 				</view>
 			</view>
@@ -59,10 +59,10 @@
 	} from '@/stores/modules/user'
 	import Empty from '@/components/Empty'
 	const userStore = useUserStore()
-	const keyword = ref('')
 	const state = reactive({
 		list: [],
 		pageNum: 1,
+		nickName:'',
 		loadStatus: 'loadmore',
 		jobObj: {
 			0: '民警',
@@ -85,14 +85,26 @@
 			'1': '已接受',
 			'2': '已拒绝',
 			'3': '未响应'
+		},
+		scoreText(item) {
+			if (item.score)
+				return (item.score > 0 ? '+' : '') + item.score + '分'
+			else return false
+		},
+		scoreColor(item) {
+			if (!item.score)
+				return '#ffaa00'
+			else if (item.score > 0)
+				return '#0055ff'
+			else return '#f00'
 		}
 	})
 	const toDetail = (id) => {
 		uni.navigateTo({
-			url: '/pages/call/detail?id='+id
+			url: '/pages/call/detail?id=' + id
 		})
 	}
-	const getList = async () => {
+	const getList = async (nickName) => {
 		state.loadStatus = 'loading'
 		let api = {
 			'3': uni.Request.listCallRecordPage,
@@ -103,7 +115,8 @@
 			result
 		} = await api[userStore.userInfo.type]({
 			pageSize: '6',
-			pageNumber: state.pageNum
+			pageNumber: state.pageNum,
+			nickName:nickName
 		})
 		if (retCode == '000') {
 			state.loadStatus = 'loadmore'
@@ -119,10 +132,16 @@
 		state.pageNum += 1
 		getList()
 	}
-	const toEvaluate = () => {
-		uni.navigateTo({
-			url: '/pages/call/evaluate'
-		})
+	const onSearch = () =>{
+		state.list = []
+		state.pageNum = 1
+		getList(state.nickName)
+	}
+	const toEvaluate = (item) => {
+		if (!item.score)
+			uni.navigateTo({
+				url: '/pages/call/evaluate?id='+item.callRecordId
+			})
 	}
 	onShow(() => {
 		state.list = []

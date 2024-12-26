@@ -18,7 +18,7 @@
 		<Description label="抽查结果" bold>
 			<template #value>
 				<view class="font-normal">
-					<up-radio-group v-model="form.rate" placement="row">
+					<up-radio-group v-model="form.spotCheckResult" placement="row">
 						<up-radio label="正常" name="1"></up-radio>
 						<up-radio label="异常" name="0"></up-radio>
 					</up-radio-group>
@@ -28,12 +28,12 @@
 		<Description label="结果说明" bold>
 			<template #value>
 				<view class="font-normal">
-					<up-textarea v-model="form.result" placeholder="请输入结果说明" count maxlength="200"></up-textarea>
+					<up-textarea v-model="form.description" placeholder="请输入结果说明" count maxlength="200"></up-textarea>
 				</view>
 			</template>
 		</Description>
 		<view class="pt-[60px]">
-			<up-button type="primary" text="评价" shape="square" @click=""></up-button>
+			<up-button type="primary" text="评价" shape="square" @click="onSubmit"></up-button>
 		</view>
 	</view>
 </template>
@@ -41,11 +41,38 @@
 <script setup>
 	import Description from '@/components/Description';
 	import {
-		reactive
+		reactive,
+		ref
 	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
+	const detailInfo = ref({})
 	const form = reactive({
-		rate: '1',
-		result: ''
+		spotCheckRecordId: '',
+		spotCheckResult: '1',
+		description: ''
+	})
+	const onSubmit = async () => {
+		const {
+			retCode,
+			result
+		} = await uni.Request.endCheck(form)
+		if (retCode == '000')
+			uni.navigateBack({
+				delta: 1
+			})
+	}
+	onLoad(async (e) => {
+		form.spotCheckRecordId = e.id
+		const {
+			retCode,
+			result
+		} = await uni.Request.checkDetail({
+			spotCheckRecordId: e.id
+		})
+		if (retCode == '000')
+			detailInfo.value = result
 	})
 </script>
 

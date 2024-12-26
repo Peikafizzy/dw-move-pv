@@ -1,6 +1,6 @@
 <template>
 	<view class="p-[16px] text-center bg-white">
-		<image src="../../static/image/red.png" mode="" class="w-[200px] h-[200px]"></image>
+		<!-- <image src="../../static/image/red.png" mode="" class="w-[200px] h-[200px]"></image> -->
 		<view class="text-[24px] font-bold mt-[20px] mb-[30px]">
 			50分
 		</view>

@@ -1,8 +1,8 @@
 <template>
 	<view class="">
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
-			<view class="m-[2px] p-[10px] bg-white u-border-bottom flex items-center" v-for="(item,index) in state.list" :key="item.answerId"
-				@click="toDetail(item.answerId)">
+			<view class="m-[2px] p-[10px] bg-white u-border-bottom flex items-center" v-for="(item,index) in state.list"
+				:key="item.answerId" @click="toDetail(item)">
 				<view class="flex-1 pr-[10px]">
 					<view class="u-line-2 mb-[10px] font-bold">
 						{{item.title}}
@@ -40,10 +40,15 @@
 		pageNum: 1,
 		loadStatus: 'loadmore',
 	})
-	const toDetail = (id) => {
-		uni.navigateTo({
-			url: '/pages/user/learn/answer?id='+id
-		})
+	const toDetail = (item) => {
+		if (item.responseStatus)
+			uni.navigateTo({
+				url: '/pages/user/learn/result?id=' + item.answerId
+			})
+		else
+			uni.navigateTo({
+				url: '/pages/user/learn/answer?id=' + item.answerId
+			})
 	}
 	const getList = async () => {
 		state.loadStatus = 'loading'

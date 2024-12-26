@@ -10,15 +10,17 @@
 			<view class="text-[#999] my-[20px]">
 				来源：{{currentItem.source}}
 			</view>
-			<view class="bg-[#eee] p-[6px] my-[10px] rounded-[8px]" v-for="item in currentItem.optionList" :key="item.questionOptionId"
-				:class="{'bg-blue-500':currentItem.selected?.includes(item.questionOptionId)}" @click="state.onSelect(item)">
+			<view class="bg-[#eee] p-[6px] my-[10px] rounded-[8px]" v-for="item in currentItem.optionList"
+				:key="item.sort" :class="{'bg-blue-400':currentItem.selected?.includes(item.sort)}"
+				@click="state.onSelect(item)">
 				{{state.options[item.sort]+'. ' + item.questionOptionName}}
 			</view>
 			<view class="flex justify-between mt-[80px] gap-10">
 				<up-button text="上一题" shape="circle" :disabled="state.index<1" @click="state.index--"></up-button>
-				<up-button type="primary" text="完成答题" shape="circle" :disabled="!state.selected.length"
+				<up-button type="primary" text="完成答题" shape="circle" :disabled="!currentItem.selected?.length"
 					@click="state.onSubmit" v-if="state.index==state.total-1"></up-button>
-				<up-button :text="state.nextText" shape="circle" v-else :disabled="!currentItem.selected?.length" @click="state.index++"></up-button>
+				<up-button :text="state.nextText" shape="circle" v-else :disabled="!currentItem.selected?.length"
+					@click="state.index++"></up-button>
 			</view>
 		</view>
 	</view>
@@ -39,34 +41,49 @@
 		index: 0,
 		total: 0,
 		options: {
-			1:'A',
-			2:'B',
-			3:'C',
-			4:'D',
-			5:'E',
-			6:'F',
-			7:'G',
-			8:'H',
+			1: 'A',
+			2: 'B',
+			3: 'C',
+			4: 'D',
+			5: 'E',
+			6: 'F',
+			7: 'G',
+			8: 'H',
 		},
 		nextText: computed(() => {
 			return `下一题(${state.index+1}/${state.total})`
 		}),
 		onSelect(item) {
-			if(!state.questionList[state.index].selected)
-			state.questionList[state.index].selected = []
+			if (!state.questionList[state.index].selected)
+				state.questionList[state.index].selected = []
 			const index = state.questionList[state.index].selected.findIndex(
-				(e) => item.questionOptionId == e
+				(e) => item.sort == e
 			);
 			if (index > -1) state.questionList[state.index].selected.splice(index, 1)
 			else if (currentItem.value.questionType)
-				state.questionList[state.index].selected.push(item.questionOptionId)
+				state.questionList[state.index].selected.push(item.sort)
 			else
-				state.questionList[state.index].selected = [item.questionOptionId]
+				state.questionList[state.index].selected = [item.sort]
 		},
-		onSubmit() {
-			uni.redirectTo({
-				url: '/pages/user/learn/result'
+		async onSubmit() {
+			let questionAnswerList = state.questionList.map(item => {
+				let answer = item.selected.map(subItem => state.options[subItem])
+				return {
+					questionId: item.questionId,
+					myAnswerList: answer
+				}
 			})
+			const {
+				retCode,
+				result
+			} = await uni.Request.saveAnswer({
+				answerId: state.answerId,
+				questionAnswerList: questionAnswerList
+			})
+			if (retCode == '000')
+				uni.redirectTo({
+					url: '/pages/user/learn/result?id='+state.answerId
+				})
 		},
 	})
 	const currentItem = computed(() => {

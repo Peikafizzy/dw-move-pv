@@ -10,7 +10,7 @@
 						{{state.statusObj[item.auditStatus]}}
 					</view>
 					<view class="font-bold text-[18px] text-[#333]">
-						{{item.applyName}}
+						{{`${item.applyName}提交的${state.appTypeObj[item.applyType]}请假`}}
 					</view>
 					<view class="my-[10px]">
 						{{item.applyTime}}
@@ -57,6 +57,9 @@
 		list: [],
 		pageNum:1,
 		loadStatus: 'loadmore',
+		appTypeObj: {
+			0: '离开限制区域'
+		},
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
@@ -85,10 +88,14 @@
 	}
 	const getList = async () => {
 		state.loadStatus = 'loading'
+		let api = {
+			'3': uni.Request.leaveListRecordPage,
+			'5': uni.Request.leaveListPage
+		}
 		const {
 			retCode,
 			result
-		} = await uni.Request.leaveListPage({
+		} = await api[userStore.userInfo.type]({
 			pageSize: '6',
 			pageNumber: state.pageNum
 		})

@@ -414,10 +414,6 @@
   width: 78vw
 }
 
-.w-\[80px\] {
-  width: 80px
-}
-
 .w-\[90\%\] {
   width: 90%
 }
@@ -591,6 +587,16 @@
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1))
+}
+
+.bg-blue-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(96 165 250 / var(--tw-bg-opacity, 1))
+}
+
+.bg-blue-300 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(147 197 253 / var(--tw-bg-opacity, 1))
 }
 
 .bg-opacity-50 {

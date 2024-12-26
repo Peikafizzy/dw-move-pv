@@ -1,7 +1,7 @@
 <template>
 	<view class="">
-		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]"
-			v-if="userStore.userInfo.type=='3'"></up-search>
+		<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false" class="pt-[10px] px-[10px]"
+			v-if="userStore.userInfo.type=='3'" @search="onSearch()"></up-search>
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[4px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
@@ -13,13 +13,16 @@
 				</view>
 				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
 				<view class="flex-1">
-					<view v-if="item.spotCheckType">
-						<text class="font-bold text-[18px] text-[#333]">{{item.spotCheckName}}</text>
-						<text v-if="userStore.userInfo.type=='5'"> ({{item.job ?'检察官':'民警'}})</text>
-					</view>
-					<view class="font-bold text-[18px] text-[#333]" v-else>
+					<view class="font-bold text-[18px] text-[#333]"
+						v-if="!item.spotCheckType&&userStore.userInfo.type=='5'">
 						系统随机抽查
 					</view>
+					<view v-else>
+						<text class="font-bold text-[18px] text-[#333]">{{item.spotCheckName||item.nickName}}</text>
+						<text v-if="userStore.userInfo.type=='5'"> ({{item.job ?'检察官':'民警'}})</text>
+						<text v-else> ({{item.accusationTypeStr}})</text>
+					</view>
+
 					<view class="my-[10px]">
 						抽查时间：{{item.spotCheckStartTime}}
 					</view>
@@ -115,6 +118,7 @@
 			result
 		} = await api[userStore.userInfo.type]({
 			pageSize: '6',
+			nickName: state.nickName,
 			pageNumber: state.pageNum
 		})
 		if (retCode == '000') {
@@ -131,6 +135,11 @@
 	const scrolltolower = () => {
 		if (state.loadStatus !== 'loadmore') return
 		state.pageNum += 1
+		getList()
+	}
+	const onSearch = () =>{
+		state.list = []
+		state.pageNum = 1
 		getList()
 	}
 	onShow(() => {
