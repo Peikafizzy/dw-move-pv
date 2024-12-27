@@ -135,21 +135,27 @@
 		}
 	}
 	const getInfo = async () => {
-		if (userStore.userInfo.type == '5') {
-			const {
-				retCode,
-				result
-			} = await uni.Request.listChargeUserByAccountId()
-			if (retCode == '000')
-				console.log(result);
-		} else if (userStore.userInfo.type == '3') {
-			const {
-				retCode,
-				result
-			} = await uni.Request.listByChargeUserId()
-			if (retCode == '000')
-				console.log(result);
-		}
+		// if (userStore.userInfo.type == '5') {
+		// 	const {
+		// 		retCode,
+		// 		result
+		// 	} = await uni.Request.listChargeUserByAccountId()
+		// 	if (retCode == '000')
+		// 		console.log(result);
+		// } else if (userStore.userInfo.type == '3') {
+		// 	const {
+		// 		retCode,
+		// 		result
+		// 	} = await uni.Request.listByChargeUserId()
+		// 	if (retCode == '000'){
+				
+		// 		userStore.setUserInfo('procuratorName','1234')
+		// 		userStore.setUserInfo('procuratorId','1234')
+		// 		userStore.setUserInfo('policeId','1234')
+		// 		userStore.setUserInfo('policeName','1234')
+		// 		// console.log(result);
+		// }			
+		// }
 	}
 	const getNowTime = () => {
 		state.currentTime = moment(undefined, 4)

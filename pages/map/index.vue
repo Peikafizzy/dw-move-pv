@@ -7,7 +7,7 @@
 </template>
 <script setup>
 	import {
-		onShow
+		onLoad
 	} from '@dcloudio/uni-app'
 	import { getAddressByCoordinate}  from '@/utils/tools'
 	import {
@@ -25,7 +25,7 @@
 		address: '',
 		marker: []
 	})
-	onShow(() => {
+	onLoad((e) => {
 		// uni.getLocation({
 		// 	type: 'gcj02',
 		// 	geocode: true, //设置该参数为true可直接获取经纬度及城市信息
@@ -52,9 +52,15 @@
 		// 		});
 		// 	}
 		// });
-		userStore.getLocalAddress()
-		let res = userStore.mapDetail
-		// console.log(getAddressByCoordinate(res));
+		
+		let res 
+		if(!e.longitude){
+			userStore.getLocalAddress()
+			res = userStore.mapDetail
+		}else{
+			res = e
+		}
+		console.log(res);
 		map.latitude = res.latitude
 		map.longitude = res.longitude
 		map.marker = [{

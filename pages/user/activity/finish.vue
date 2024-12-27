@@ -5,21 +5,21 @@
 				<up-textarea v-model="form.remark" placeholder="请输入完成情况描述" count maxlength="200"></up-textarea>
 			</up-form-item>
 
-			<up-form-item label="附件" prop="pic" borderBottom>
-				<Upload :type="0"/>
+			<up-form-item label="附件" prop="pList" borderBottom>
+				<Upload :type="0" :pathType="2" />
 			</up-form-item>
-			<up-form-item label="图片(仅支持jpg,jpeg,png)" prop="pic" borderBottom required>
-				<Upload />
+			<up-form-item label="图片(仅支持jpg,jpeg,png)" prop="picList" borderBottom required>
+				<Upload v-model:value="form.picList" :max="6" :pathType="3" />
 			</up-form-item>
 			<up-form-item label="位置地点" prop="address" borderBottom>
-				<view class="flex-1" @click="form.address=3213">
+				<view class="flex-1" @click="toMap">
 					<up-input v-model="form.address" border="bottom" readonly placeholder="请选择省市区" suffixIcon="map-fill"
 						style="pointer-events: none;"></up-input>
 				</view>
 			</up-form-item>
 		</up-form>
 		<view class="mt-[60px] w-full">
-			<up-button type="primary" text="发送" shape="square" @click=""></up-button>
+			<up-button type="primary" text="发送" shape="square" @click="onSubmit"></up-button>
 		</view>
 	</view>
 </template>
@@ -29,11 +29,21 @@
 		reactive,
 		ref
 	} from 'vue';
+	import {
+		onLoad,
+		onShow
+	} from '@dcloudio/uni-app'
+	import eventBus from '@/utils/eventBus'
 	import Upload from '@/components/Upload';
+	const formRef = ref('')
 	const form = reactive({
+		taskId: '',
 		remark: '',
 		address: '',
-		admin: '余飞',
+		positionX: '',
+		positionY: '',
+		picList: [],
+		pList: [],
 		fileList: []
 	})
 	const rules = ref({
@@ -43,42 +53,52 @@
 			message: '请输入完成情况描述',
 			trigger: ['blur', 'change'],
 		}, ],
-		address: [{
-			type: 'string',
+		picList: [{
+			type: 'array',
 			required: true,
-			message: '请选择位置地点',
+			message: '请选择图片',
 			trigger: ['blur', 'change'],
 		}, ],
 	})
-	// 删除图片
-	const deletePic = (event) => {
-		form.fileList.splice(event.index, 1);
-	};
-
-	// 新增图片
-	const afterRead = async (event) => {
-		// 当设置 mutiple 为 true 时, file 为数组格式，否则为对象格式
-		let lists = [].concat(event.file);
-		let fileListLen = form.fileList.length;
-		lists.map((item) => {
-			form.fileList.push({
-				...item,
-				status: 'uploading',
-				message: '上传中',
-			});
+	const toMap = () => {
+		uni.navigateTo({
+			url: '/pages/map/search'
+		})
+	}
+	const onSubmit = async () => {
+		console.log(form);
+		const vaild = await formRef.value.validate()
+		if (vaild) {
+			form.picList.forEach(item => {
+				form.fileList.push({
+					fileType: 0,
+					filePath: item
+				})
+			})
+			const {
+				retCode,
+				retMessage
+			} = await uni.Request.completeTask(form)
+			if (retCode == '000') {
+				uni.showToast({
+					icon:'none',
+					title:retMessage
+				})
+				uni.navigateBack()
+			}
+		}
+	}
+	onLoad((e) => {
+		form.taskId = e.id
+	})
+	onShow(() => {
+		eventBus.on('selectArea', (res) => {
+			form.address = res.province + res.city + res.district + res.name
+			let lon = res.location.split(',')
+			form.positionX = lon[0]
+			form.positionY = lon[1]
 		});
-		// for (let i = 0; i < lists.length; i++) {
-		// 	const result = await uploadFilePromise(lists[i].url);
-		// 	let item = form.fileList[fileListLen];
-		// 	form.fileList.splice(fileListLen, 1, {
-		// 		...item,
-		// 		status: 'success',
-		// 		message: '',
-		// 		url: result,
-		// 	});
-		// 	fileListLen++;
-		// }
-	};
+	})
 </script>
 
 <style lang="scss" scoped>

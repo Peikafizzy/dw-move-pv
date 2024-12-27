@@ -66,7 +66,6 @@
 			pageNumber: state.pageNum
 		})
 		if (retCode == '000') {
-			console.log(11, result);
 			state.loadStatus = 'loadmore'
 			if (result && result.records.length) {
 				state.list.push(...result.records)

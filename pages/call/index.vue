@@ -104,7 +104,7 @@
 			url: '/pages/call/detail?id=' + id
 		})
 	}
-	const getList = async (nickName) => {
+	const getList = async () => {
 		state.loadStatus = 'loading'
 		let api = {
 			'3': uni.Request.listCallRecordPage,
@@ -116,7 +116,7 @@
 		} = await api[userStore.userInfo.type]({
 			pageSize: '6',
 			pageNumber: state.pageNum,
-			nickName:nickName
+			nickName:state.nickName
 		})
 		if (retCode == '000') {
 			state.loadStatus = 'loadmore'
@@ -135,7 +135,7 @@
 	const onSearch = () =>{
 		state.list = []
 		state.pageNum = 1
-		getList(state.nickName)
+		getList()
 	}
 	const toEvaluate = (item) => {
 		if (!item.score)

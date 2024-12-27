@@ -17,8 +17,8 @@ export const useUserStore = defineStore({
       this.token = token;
     },
     // Set setUserInfo
-    setUserInfo(userInfo) {
-      this.userInfo = userInfo;
+    setUserInfo(name,value) {
+      this.userInfo[name] = value;
     },
     async Logout() {
       if (!this.token) return

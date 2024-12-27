@@ -75,7 +75,7 @@ export default {
   	method: 'get'
   },
   spotCheckRecordDetail: {
-  	title: '获取抽查记录分页列表',
+  	title: '获取抽查记录详情',
   	url: '/app/charge/spotCheck/getDetail',
   	method: 'get'
   },
@@ -93,6 +93,36 @@ export default {
   	title: '获取异常报告分页列表',
   	url: '/app/charge/scoreRecord/listExceptionPage',
   	method: 'get'
+  },
+  insertTask: {
+  	title: '发布任务',
+  	url: '/app/charge/task/insertTask',
+  	method: 'post'
+  },
+  chargeTaskListPage: {
+  	title: '获取任务分页列表',
+  	url: '/app/charge/task/listPage',
+  	method: 'get'
+  },
+  chargeTaskDetail: {
+  	title: '获取任务详情',
+  	url: '/app/charge/task/getDetail',
+  	method: 'get'
+  },
+  appealRecordListPage: {
+  	title: '获取申诉记录分页列表',
+  	url: '/app/charge/appealRecord/listPage',
+  	method: 'get'
+  },
+  appealRecordDetail: {
+  	title: '获取申诉记录详情',
+  	url: '/app/charge/appealRecord/getDetail',
+  	method: 'get'
+  },
+  handleAppealRecord: {
+  	title: '处理申诉记录',
+  	url: '/app/charge/appealRecord/handle',
+  	method: 'post'
   },
   scoreRule: {
   	title: '得分规则',

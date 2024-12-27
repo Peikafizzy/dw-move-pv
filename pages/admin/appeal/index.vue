@@ -1,21 +1,27 @@
 <template>
 	<view class="">
-		<up-search placeholder="取保候审人姓名" v-model="keyword" :showAction="false" class="pt-[10px] px-[10px]" v-if="userStore.userInfo.type=='3'"></up-search>
+		<up-search placeholder="取保候审人姓名" v-model="state.appealName" :showAction="false" class="pt-[10px] px-[10px]"
+			v-if="userStore.userInfo.type=='3'" @search="onSearch"></up-search>
 		<Empty text="暂无申诉记录" v-if="false" />
-		<view
-			class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-			v-for="item in list" :key="item" @click="toDetail">
-			<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-				:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-				{{state.statusObj[item.type]}}
+		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+			<view
+				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
+				v-for="item in state.list" :key="item" @click="toDetail(item.appealRecordId)">
+				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
+					:style="{color: state.colorObj[item.auditStatus],background:state.bgcolorObj[item.auditStatus]}">
+					{{state.statusObj[item.auditStatus]}}
+				</view>
+				<view class="font-bold text-[18px] text-[#333]">
+					{{item.appealName+'提交的'+state.appealTypeObj[item.appealType]}}
+				</view>
+				<view class="my-[16px] text-[14px]">
+					<!-- item.appealTime+ -->
+					{{item.appealEvent}}
+				</view>
 			</view>
-			<view class="font-bold text-[18px] text-[#333]">
-				{{item.name}}
-			</view>
-			<view class="my-[16px]">
-				{{item.time}}
-			</view>
-		</view>
+			<up-loadmore :status="state.loadStatus" />
+		</scroll-view>
+		<Empty text="暂无活动任务" v-else />
 	</view>
 </template>
 
@@ -27,27 +33,20 @@
 	import {
 		useUserStore
 	} from '@/stores/modules/user'
+	import {
+		onShow
+	} from '@dcloudio/uni-app'
 	import Empty from '@/components/Empty'
 	const userStore = useUserStore()
-	const list = ref([{
-			name: '张三提交的进入禁止区域申诉',
-			time: '2024-11-15 12:00:00进入禁止区域',
-			type: '0'
-		},
-		{
-			name: '张三提交的进入禁止区域申诉',
-			time: '2024-11-15 12:00:00进入禁止区域',
-			duration: '7',
-			type: '1'
-		},
-		{
-			name: '张三提交的进入禁止区域申诉',
-			time: '2024-11-15 12:00:00进入禁止区域',
-			duration: '7',
-			type: '2'
-		},
-	])
 	const state = reactive({
+		appealName: '',
+		list: [],
+		pageNum: 1,
+		loadStatus: 'loadmore',
+		appealTypeObj: {
+			0: 'App异常申诉',
+			1: '进入禁止区域申诉'
+		},
 		colorObj: {
 			'0': '#ffaa00',
 			'1': '#0055ff',
@@ -64,12 +63,45 @@
 			'2': '已拒绝'
 		}
 	})
-	const toDetail = () =>{
+	const toDetail = (id) => {
 		uni.navigateTo({
-			url:'/pages/admin/appeal/detail'
+			url: '/pages/admin/appeal/detail?id='+id
 		})
 	}
-	const keyword =ref('')
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		const {
+			retCode,
+			result
+		} = await uni.Request.appealRecordListPage({
+			pageSize: '6',
+			appealName: state.appealName,
+			pageNumber: state.pageNum
+		})
+		if (retCode == '000') {
+			console.log(11, result);
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
+			}
+			console.log(state.list);
+		}
+	}
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
+	}
+	const onSearch = () => {
+		state.list = []
+		state.pageNum = 1
+		getList()
+	}
+	onShow(() => {
+		onSearch()
+	})
 </script>
 
 <style>

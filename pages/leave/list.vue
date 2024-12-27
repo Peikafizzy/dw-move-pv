@@ -16,7 +16,7 @@
 			<view>
 				<view
 					class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-					v-for="item in list" :key="item">
+					v-for="item in state.list" :key="item" @click="toDetail(item.leaveAuditRecordId)">
 					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 						:style="{color: state.colorObj[item.auditStatus],background:state.bgcolorObj[item.auditStatus]}">
 						{{state.statusObj[item.auditStatus]}}
@@ -83,12 +83,17 @@
 			url: '/pages/leave/index'
 		})
 	}
+	const toDetail = (id) =>{
+		uni.navigateTo({
+			url: '/pages/leave/detail?type=1&id='+id
+		})
+	}
 	const getList = async () => {
 		state.loadStatus = 'loading'
 		const {
 			retCode,
 			result
-		} = await uni.Request.leaveListPage({
+		} = await uni.Request.leaveListPendingPage({
 			pageSize: '6',
 			pageNumber: state.pageNum
 		})

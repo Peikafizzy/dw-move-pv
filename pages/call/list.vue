@@ -16,25 +16,26 @@
 			<view class="pb-[50px]">
 				<view
 					class="relative text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-					v-for="item in list" :key="item" @click="toDetail(item)">
+					v-for="item in state.list" :key="item" @click="toDetail(item.callRecordId)">
 					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-						:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-						{{state.statusObj[item.type]}}
+						:style="{color: state.colorObj[item.callStatus],background:state.bgcolorObj[item.callStatus]}">
+						{{state.statusObj[item.callStatus]}}
 					</view>
 					<view class="">
-						<view>
-							<text class="font-bold text-[18px] text-[#333]">{{item.name}}</text>
+						<view class="font-bold text-[18px] text-[#333]">
+							传唤 {{item.nickName}}
 						</view>
 						<view class="my-[10px]">
-							{{item.time}}
+							{{item.createTime}}
 						</view>
 						<view class="my-[10px]">
-							发起人：{{'余飞 (民警)'}}
+							发起人：{{item.callName}}
 						</view>
 						<view class="my-[10px]">
-							传唤时间：{{item.time}}
+							传唤时间：{{item.callTime}}
 						</view>
-						<view class="my-[5px]">
+
+						<view class="my-[10px]">
 							传唤地点：{{item.address}}
 						</view>
 					</view>
@@ -114,9 +115,9 @@
 		state.pageNum += 1
 		getList()
 	}
-	const toDetail = () => {
+	const toDetail = (id) => {
 		uni.navigateTo({
-			url: '/pages/call/detail'
+			url: '/pages/call/detail?id='+id
 		})
 	}
 	const toRecord = () => {

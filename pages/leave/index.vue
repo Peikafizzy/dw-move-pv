@@ -49,7 +49,7 @@
 		useUserStore
 	} from '@/stores/modules/user'
 	import {
-		onLoad
+		onShow
 	} from '@dcloudio/uni-app'
 	import Empty from '@/components/Empty'
 	const userStore = useUserStore()
@@ -115,7 +115,9 @@
 		state.pageNum += 1
 		getList()
 	}
-	onLoad(() => {
+	onShow(() => {
+		state.list=[]
+		state.pageNum=1
 		getList()
 		if (userStore.userInfo.type == '3')
 			uni.setNavigationBarTitle({

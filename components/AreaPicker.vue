@@ -1,6 +1,6 @@
 <template>
 	<view class="flex-1" @click="state.openPicker">
-		<up-input v-model="state.address" border="bottom" placeholder="请选择居住地" :suffixIcon="suffixIcon" readonly
+		<up-input v-model="state.address" border="bottom" :placeholder="placeholder" :suffixIcon="suffixIcon" readonly
 			style="pointer-events: none;"></up-input>
 		<up-picker :show="state.areaShow" ref="uPickerRef" :columns="state.areaColumns" :loading="state.loading"
 			keyName="label" @cancel="state.areaShow=false" @confirm="state.selectArea"
@@ -18,6 +18,10 @@
 		value: {
 			type: Array,
 			default: []
+		},
+		placeholder: {
+			type: String,
+			default: '请选择居住地'
 		},
 		suffixIcon: {
 			type: String,
@@ -113,6 +117,7 @@
 			}, '')
 			state.areaShow = false
 			emits('update:value', e.value)
+			emits('onSelect', e)
 			console.log(e);
 		}
 	})

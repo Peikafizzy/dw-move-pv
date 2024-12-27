@@ -110,6 +110,7 @@
 		AMapWX
 	} from '@/utils/map/amap-wx.js';
 	import iconImg from '@/static/icon/locate.png'
+	import eventBus  from '@/utils/eventBus'
 	// #ifdef WEB
 	import * as wx from '@/utils/map/jweixin.js';
 	// #endif
@@ -196,7 +197,7 @@
 					});
 					return
 				}
-					let lon = e.location.split(',')
+				let lon = e.location.split(',')
 				this.latitude = lon[1]
 				this.longitude = lon[0]
 				this.page = 1
@@ -309,6 +310,7 @@
 				let prevPage = routes[routes.length - 2] //获取上一级路由
 				let data = prevPage.data
 				this.$emit('select', this.activeValue)
+				eventBus.emit('selectArea', this.activeValue);
 				// prevPage.$vm.getPath(this.activeValue)
 				uni.navigateBack()
 			},

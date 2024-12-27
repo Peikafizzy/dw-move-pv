@@ -18,7 +18,8 @@
 					<template #title>
 						<view class="flex flex-col justify-between gap-20 text-[13px] text-[#999]">
 							<view class="">
-								<text class="text-[16px] font-bold text-[#333]">{{subItem.completeName}}</text> ({{subItem.accusationTypeStr}})
+								<text class="text-[16px] font-bold text-[#333]">{{subItem.completeName}}</text>
+								({{subItem.accusationTypeStr}})
 							</view>
 							<view class="">
 								{{subItem.completeTime}}
@@ -46,9 +47,9 @@
 					</view>
 				</up-collapse-item>
 			</up-collapse>
-			
+
 		</view>
-		<view class="fixed bottom-0  w-[90%]">
+		<view class="fixed bottom-0  w-[90%]" v-if="userStore.userInfo.type=='5'">
 			<up-button type="primary" text="填写完成情况" shape="square" @click="toFinish"></up-button>
 		</view>
 	</view>
@@ -61,8 +62,13 @@
 		ref
 	} from 'vue';
 	import {
-		onLoad
+		onLoad,
+		onShow
 	} from '@dcloudio/uni-app'
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const detailInfo = ref({
 		fileList: [{
 			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
@@ -70,19 +76,26 @@
 			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
 		}]
 	})
-	const taskId =ref('')
-	const toFinish = () =>{
+	const taskId = ref('')
+	const toFinish = () => {
 		uni.navigateTo({
-			url:'/pages/user/activity/finish?id='+taskId.value
+			url: '/pages/user/activity/finish?id=' + taskId.value
 		})
 	}
-	onLoad(async (e) => {
+	onLoad((e) => {
 		taskId.value = e.id
+
+	})
+	onShow(async() => {
+		let api = {
+			'3': uni.Request.chargeTaskDetail,
+			'5': uni.Request.taskDetail
+		}
 		const {
 			retCode,
 			result
-		} = await uni.Request.taskDetail({
-			taskId: e.id
+		} = await api[userStore.userInfo.type]({
+			taskId: taskId.value
 		})
 		if (retCode == '000')
 			detailInfo.value = result

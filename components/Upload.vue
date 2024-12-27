@@ -2,7 +2,7 @@
 	<view class="">
 		<up-upload :fileList="fileList" @afterRead="afterRead" @oversize="overSize" @delete="deletePic"
 			:maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max" v-if="type==1">
-			<view class="bg-[#eee] w-[80px] h-[80px] flex justify-center items-center" v-if="!disabled">
+			<view class="bg-[#eee]  h-[80px] w-[80px] icon flex justify-center items-center" v-if="!disabled">
 				<u-icon name="camera" size="36"></u-icon>
 			</view>
 		</up-upload>
@@ -62,12 +62,12 @@
 			default: 1,
 		},
 	})
-	const fileList = ref([{
-		url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
-	}])
+	const emit = defineEmits(['update:value'])
+	const fileList = ref([])
 	// 删除图片
 	const deletePic = (event) => {
 		fileList.value.splice(event.index, 1);
+		emit('update:value',fileList.value[0].url)
 	};
 	const overSize = () => {
 		console.log(props.limitSize);
@@ -90,13 +90,15 @@
 		});
 		for (let i = 0; i < lists.length; i++) {
 			const result = await uploadFilePromise(lists[i].url);
-			console.log(result, fileListLen);
+			console.log([result], fileListLen);
 			let item = fileList.value[fileListLen];
 			fileList.value.splice(fileListLen, 1, {
 				...item,
 				status: 'success',
 				message: '',
+				url:result
 			});
+			emit('update:value',fileList.value.map(item=>item.url))
 			fileListLen++;
 		}
 	};
@@ -117,5 +119,8 @@
 	};
 </script>
 
-<style>
+<style scoped>
+.icon{
+	width: 80px;
+}
 </style>

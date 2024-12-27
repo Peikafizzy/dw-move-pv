@@ -75,7 +75,7 @@
 				</view>
 			</view>
 		</template>
-		<template v-if="detailInfo.callStatus=='0'">
+		<template v-if="detailInfo.callStatus=='0'&&userStore.userInfo.type=='5'">
 			<up-form :model="form" :rules="rules" ref="formRef" labelPosition="top" labelWidth="200">
 				<up-form-item label="说明" prop="description" borderBottom required>
 					<up-textarea v-model="form.description" placeholder="请输入说明" count maxlength="200"></up-textarea>
@@ -97,8 +97,12 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
 	import Upload from '@/components/Upload';
 	import Description from '@/components/Description';
+	const userStore = useUserStore()
 	const formRef = ref()
 	const form = reactive({
 		description: '',
@@ -121,7 +125,7 @@
 	})
 	const toMap = () => {
 		uni.navigateTo({
-			url: '/pages/map/index'
+			url: `/pages/map/index?longitude=${detailInfo.value.positionX}&latitude=${detailInfo.value.positionY}`
 		})
 	}
 	const onSubmit = async (type) => {
@@ -148,10 +152,14 @@
 	}
 	onLoad(async (e) => {
 		form.callRecordId = e.id
+		let api = {
+			'3': uni.Request.callAuditDetail,
+			'5': uni.Request.callDetail
+		}
 		const {
 			retCode,
 			result
-		} = await uni.Request.callDetail({
+		} = await api[userStore.userInfo.type]({
 			callRecordId: e.id
 		})
 		if (retCode == '000')

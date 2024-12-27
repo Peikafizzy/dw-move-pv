@@ -37,6 +37,10 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const detailInfo = ref({
 		fileList: [{
 			url: 'https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img',
@@ -67,10 +71,14 @@
 		}
 	})
 	onLoad(async (e) => {
+		let api = {
+			'3': uni.Request.spotCheckRecordDetail,
+			'5': uni.Request.checkDetail
+		}
 		const {
 			retCode,
 			result
-		} = await uni.Request.checkDetail({
+		} = await api[userStore.userInfo.type]({
 			spotCheckRecordId: e.id
 		})
 		if (retCode == '000')
