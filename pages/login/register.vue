@@ -66,7 +66,7 @@
 					<view class="text-[#00aaff]" @click="enterH5FaceVerify" v-if="!form.faceAddress">
 						开始录入
 					</view>
-					<view class="text-[#00aaff]">
+					<view class="text-[#00aaff]" v-else>
 						录入完成
 					</view>
 				</up-form-item>
@@ -243,7 +243,7 @@
 			retCode,
 			result
 		} = await uni.Request.getFaceCheckLink({
-			userPhone: '13546464436',
+			userPhone: form.userPhone,
 			nickName: form.nickName,
 			idNumber: form.idNumber
 		})
@@ -259,7 +259,7 @@
 				console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
 				h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
 				 uni.Request.queryFacialVerificationResults({
-					userPhone: '13546464436',
+					userPhone: form.userPhone,
 					orderNo: orderNo,
 					getFile: '2'
 				}).then(res=>{

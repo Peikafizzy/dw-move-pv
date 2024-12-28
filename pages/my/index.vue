@@ -2,7 +2,7 @@
 	<view class="flex flex-col items-center">
 		<view class="absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]">
 		</view>
-		<UploadAvatar class="my-[20px]" />
+		<UploadAvatar class="my-[20px]" @upload="uploadImg" />
 		<up-cell-group :border="false">
 			<view class="text-[18px] font-bold pt-[20px] px-[10px]">
 				基本信息
@@ -11,14 +11,23 @@
 			<up-cell size="large" title="性别" :value="info.sex ?'男':'女'" :border="false"></up-cell>
 			<up-cell size="large" title="身份证号" :value="info.idNumber" :border="false" v-if="cellAuth('5')"></up-cell>
 			<up-cell size="large" title="单位" :value="info.unitName" :border="false" v-if="cellAuth('3')"></up-cell>
-			<up-cell size="large" title="职务" :value="info.job?'检察官':'民警'" :border="false" v-if="cellAuth('3')"></up-cell>
+			<up-cell size="large" title="职务" :value="info.job?'检察官':'民警'" :border="false"
+				v-if="cellAuth('3')"></up-cell>
 			<up-cell size="large" title="手机号" :value="info.userPhone" :border="false" isLink
 				@click="changePhone"></up-cell>
 			<up-cell size="large" title="居住地点" :value="info.address" :border="false" v-if="cellAuth('5')"></up-cell>
-			<up-cell size="large" title="人脸采集" :value="info.faceStatus" :border="false" isLink v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="人脸采集" :border="false" v-if="cellAuth('5')">
+				<template #value>
+					<view class="text-[#00aaff]">
+						{{info.faceStatus?'已录入':'未录入'}}
+					</view>
+				</template>
+			</up-cell>
 			<up-cell size="large" title="决定机关" :value="info.unitName" :border="false" v-if="cellAuth('5')"></up-cell>
-			<up-cell size="large" title="监管人" :value="info.policeUserName||item.procuratorUserName" :border="false" v-if="cellAuth('5')"></up-cell>
-			<up-cell size="large" title="取保候审周期" :value="info.awaitTrialStartTime+'-'+info.awaitTrialEndTime" :border="false" v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="监管人" :value="info.policeUserName||info.procuratorUserName" :border="false"
+				v-if="cellAuth('5')"></up-cell>
+			<up-cell size="large" title="取保候审周期" :value="info.awaitTrialStartTime+'-'+info.awaitTrialEndTime"
+				:border="false" v-if="cellAuth('5')"></up-cell>
 			<up-cell size="large" title="活动/禁止区域" :value="info.userPhone" :border="false" isLink
 				v-if="cellAuth('5')"></up-cell>
 		</up-cell-group>
@@ -61,15 +70,30 @@
 	const cellAuth = (type) => {
 		return type == userStore.userInfo.type
 	}
-	const logout = () => {
-		globalStore.setGlobalState('selectTab', '0')
-		userStore.setToken('')
-		show.value = false
-		uni.reLaunch({
-			url: '/pages/login/index'
+	const uploadImg = async (url) => {
+		const {
+			retCode,
+			retMessage
+		} = await uni.Request.updateUser({
+			avatar: url
 		})
+		if (retCode == '000') {
+			uni.showToast({
+				icon: 'none',
+				title: retMessage
+			})
+		}
 	}
-	onLoad( async() => {
+	const logout = async () => {
+		let ok = await userStore.Logout()
+		console.log(ok);
+		if (ok) {
+			show.value = false
+			globalStore.setGlobalState('selectTab', '0')
+		}
+
+	}
+	onLoad(async () => {
 		const {
 			retCode,
 			result

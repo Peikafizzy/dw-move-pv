@@ -129,5 +129,39 @@ export default {
   	url: '/app/scoreRule/getById',
   	method: 'get'
   },
-  
+  scanCodeBind: {
+  	title: '扫码绑定非羁押人员',
+  	url: '/app/user/scanCodeBind',
+  	method: 'post'
+  },
+  listNonCustodialAccountPage: {
+  	title: '管控人员分页列表',
+  	url: '/app/nonCustodial/account/listNonCustodialAccountPage',
+  	method: 'post'
+  },
+  getNonCustodialAccountInfo: {
+  	title: '管控人员详细信息',
+  	url: '/app/nonCustodial/account/getNonCustodialAccountInfo',
+  	method: 'post'
+  },
+  listUserScore: {
+  	title: '管控人员得分列表',
+  	url: '/app/charge/scoreRecord/listUserScore',
+  	method: 'post'
+  },
+  getLatestPosition: {
+  	title: '最新一条定位信息',
+  	url: '/app/position/getLatestPosition',
+  	method: 'post'
+  },
+  countAlarmNumber: {
+  	title: '统计告警次数',
+  	url: '/app/alarm/countAlarmNumber',
+  	method: 'post'
+  },
+  alarmListPage: {
+  	title: '统计告警次数',
+  	url: '/app/alarm/listPage',
+  	method: 'post'
+  },
 }

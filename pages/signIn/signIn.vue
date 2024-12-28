@@ -24,12 +24,13 @@
 			</view>
 			<up-steps :current="state.signRecordList.length" activeIcon="checkmark-circle-fill" direction="column"
 				activeColor="#00aaff" v-if="state.signRecordList.length">
-				<up-steps-item :title="item.label" v-for="item in state.signRecordList" :key="item" iconSize="20"></up-steps-item>
+				<up-steps-item :title="item.label" v-for="item in state.signRecordList" :key="item"
+					iconSize="20"></up-steps-item>
 			</up-steps>
-			<up-empty mode="data" text="今日还未签到" v-else/>
+			<up-empty mode="data" text="今日还未签到" v-else />
 			<view class="w-[250px] fixed bottom-10">
 				<up-button type="primary" :text="state.currentTime+' 签到'" shape="circle"
-					:disabled="!state.whetherSign"></up-button>
+					@click="enterH5FaceVerify"></up-button>
 				<!-- <view class="text-[#999] text-[13px] mt-[10px]">今日你还未签到</view> -->
 			</view>
 		</view>
@@ -41,6 +42,9 @@
 	import {
 		moment,
 	} from '@/utils/day';
+	// #ifndef H5
+	const h5FaceVerifyPlugin = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
+	// #endif
 	import {
 		onLoad,
 		onShow,
@@ -51,8 +55,13 @@
 		reactive,
 		ref
 	} from 'vue';
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	const userStore = useUserStore()
 	const state = reactive({
 		whetherSign: 0,
+		signRecordId: '',
 		signRecordList: [],
 		timer: undefined,
 		currentTime: moment(undefined, 3),
@@ -80,6 +89,7 @@
 				}
 			})
 			state.whetherSign = result.whetherSign
+			state.signRecordId = result.signRecordId
 		}
 	}
 	const enterH5FaceVerify = async () => {
@@ -87,31 +97,43 @@
 			retCode,
 			result
 		} = await uni.Request.getFaceCheckLink({
-			userPhone: '13546464436',
-			nickName: form.nickName,
-			idNumber: form.idNumber
+			userPhone: userStore.userInfo.userPhone,
+			nickName: userStore.userInfo.nickName,
+			idNumber: userStore.userInfo.idNumber
 		})
 		if (retCode == '000') {
 			let orderNo = result.match(/orderNo=([^&]+)&/)[1]
 			let url = result; //拉起h5刷脸的url
-			console.log(url);
 			let thirdurl = "http://se.rohest.cn"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
 			const res = await h5FaceVerifyPlugin.startH5FaceVerify({
 				h5faceurl: url,
 				h5thirdurl: thirdurl
-			}, result => {
+			}, async result => {
 				console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
 				h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
-				 uni.Request.queryFacialVerificationResults({
-					userPhone: '13546464436',
+				const res = await uni.Request.queryFacialVerificationResults({
+					userPhone: userStore.userInfo.userPhone,
 					orderNo: orderNo,
+					whetherSave: 0,
 					getFile: '2'
-				}).then(res=>{
-					form.faceAddress = res.result
-					console.log(res);
 				})
+				if (res.retCode == '000'){
+					
+					const {
+						retCode,
+						retMessage
+					} = await uni.Request.signIn({
+						signRecordId: state.signRecordId
+					})
+				if (retCode == '000') {
+					uni.showToast({
+						icon: 'none',
+						title: retMessage
+					})
+				}
+				}
 				//uniapp todo 接入方自己的逻辑
-	
+
 			}, result => {
 				//如果是jsonobject需要转String
 				console.log(result, "自定义回调");

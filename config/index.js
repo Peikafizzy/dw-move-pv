@@ -17,8 +17,8 @@ console.log(import.meta.env)
 export const baseUrlList = {
   // 开发环境
   // #ifndef H5
-  // dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
-  dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
+  dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
+  // dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
   // #endif
   // #ifdef H5
   dev: '/ds-service',

@@ -44,7 +44,7 @@ for (const key in apiList) {
         (typeof apiReject === 'number' && res.code !== apiReject)) &&
       res.retCode !== '000' && !apiFile
     ) {
-      console.log('rr', res)
+      console.log('rr', res,params)
       uni.showToast({
         icon: 'none',
         title: res.retMessage||'服务异常'

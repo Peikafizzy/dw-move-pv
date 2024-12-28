@@ -3,12 +3,12 @@
 		<template v-if="state.selectTab=='0'">
 			<up-sticky>
 				<view class="flex gap-10 py-[4px] px-[10px] bg-white">
-					<up-datetime-picker hasInput v-model="searchFrom.signStartTime" title="开始时间" mode="datetime"
+					<up-datetime-picker hasInput v-model="searchFrom.signStartTime1" title="开始时间" mode="date"
 						ref="dateRef" placeholder="开始时间" @confirm="state.onSearch"
-						@click="state.setDefault(searchFrom.signStartTime)"></up-datetime-picker>
-					<up-datetime-picker hasInput v-model="searchFrom.signEndTime" title="结束时间" mode="datetime"
+						@click="state.setDefault(searchFrom.signStartTime1)"></up-datetime-picker>
+					<up-datetime-picker hasInput v-model="searchFrom.signEndTime1" title="结束时间" mode="date"
 						ref="dateRef1" placeholder="结束时间" @confirm="state.onSearch"
-						@click="state.setDefault(searchFrom.signEndTime,1)"></up-datetime-picker>
+						@click="state.setDefault(searchFrom.signEndTime1,1)"></up-datetime-picker>
 				</view>
 			</up-sticky>
 			<scroll-view class="h-[80vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
@@ -23,7 +23,7 @@
 						direction="column" activeColor="#969799">
 						<up-steps-item :title="state.fullName(subItem,index)"
 							v-for="(subItem,index) in item.signRecordList" :key="subItem" iconSize="20"
-							@click="toApply()">
+							@click="toApply(subItem)">
 							<template #desc>
 								<view class="flex items-center bg-opacity-50 rounded-[10px] p-[8px]"
 									:style="{color: state.colorObj[subItem.signStatus],background:state.bgcolorObj[subItem.signStatus]}">
@@ -31,7 +31,8 @@
 										<u-icon name="map-fill" :color="state.colorObj[subItem.signStatus]"></u-icon>
 									</view>
 									<view class="text-[13px]">
-										<view>{{state.statusObj[subItem.signStatus]}}</view>
+										<view v-if="subItem.signStatus==2">{{subItem.address}}</view>
+										<view v-else>{{state.statusObj[subItem.signStatus]}}</view>
 										<view>{{`${subItem.scoreType?'-':'+'}${subItem.score}分`}} </view>
 									</view>
 								</view>
@@ -56,13 +57,13 @@
 			<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 				<view
 					class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
-					v-for="item in state.list" :key="item" @click="toDetail">
+					v-for="item in state.list" :key="item" @click="toDetail(item)">
 					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 						:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
 						{{state.appealStatusObj[item.type]}}
 					</view>
 					<view class="font-bold text-[18px] text-[#333]">
-						{{item.nickName}}
+						{{item.nickName+'提交的签到申诉'}}
 					</view>
 					<view class="my-[10px]">
 						{{item.applyTime}}
@@ -98,7 +99,7 @@
 		ref
 	} from 'vue';
 	import {
-		onLoad
+		onShow
 	} from '@dcloudio/uni-app'
 	import {
 		useUserStore
@@ -110,30 +111,13 @@
 	import Empty from '@/components/Empty'
 	const userStore = useUserStore()
 	const searchFrom = reactive({
-		signStartTime: null,
-		signEndTime: null,
+		signStartTime1: null,
+		signEndTime1: null,
+		signStartTime: undefined,
+		signEndTime: undefined,
 	})
 	const dateRef = ref('')
 	const dateRef1 = ref('')
-	const list = ref([{
-			name: '张三提交的签到申诉',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '0'
-		},
-		{
-			name: '张三提交的签到申诉',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '1'
-		},
-		{
-			name: '张三提交的签到申诉',
-			time: '2024/11/22 11:11:11',
-			duration: '7',
-			type: '2'
-		},
-	])
 	const state = reactive({
 		selectTab: '0',
 		pageNum: 1,
@@ -181,6 +165,10 @@
 		onSearch() {
 			state.pageNum = 1
 			state.list = []
+			if (searchFrom.signStartTime1)
+				searchFrom.signStartTime = moment(searchFrom.signStartTime1, 2)
+			if (searchFrom.signEndTime1)
+				searchFrom.signEndTime = moment(searchFrom.signEndTime1, 2)
 			getList()
 		}
 	})
@@ -198,6 +186,9 @@
 			retCode,
 			result
 		} = await api[state.selectTab]({
+			// ...searchFrom,
+			signEndTime: searchFrom.signEndTime || undefined,
+			signStartTime: searchFrom.signStartTime || undefined,
 			pageSize: '6',
 			pageNumber: state.pageNum
 		})
@@ -215,18 +206,19 @@
 		state.pageNum += 1
 		getList()
 	}
-	const toDetail = () => {
+	const toDetail = (item) => {
 		uni.navigateTo({
-			url: '/pages/admin/appeal/detail'
+			url: '/pages/admin/appeal/detail?id='+item.signAppealId
 		})
 	}
-	const toApply = () => {
-		uni.navigateTo({
-			url: '/pages/signIn/apply'
-		})
+	const toApply = (item) => {
+		if (item.signStatus == '2')
+			uni.navigateTo({
+				url: '/pages/signIn/apply?id=' + item.signRecordId
+			})
 	}
-	onLoad(() => {
-		getList()
+	onShow(() => {
+		state.onSearch()
 	})
 </script>
 

@@ -17,7 +17,7 @@ export default {
 	getUserDetail: {
 		title: '获取个人信息',
 		url: '/app/user/getUserDetail',
-		method: 'post'
+		method: 'get'
 	},
 	updateUser: {
 		title: '修改个人信息',
@@ -68,5 +68,15 @@ export default {
 	  title: '获取菜单配置',
 	  url: '/app/appResource/getUserAppResource',
 	  method: 'get'
+	},
+	exit: {
+	  title: '退出登录',
+	  url: '/app/user/exit',
+	  method: 'post'
+	},
+	updateUserPhone: {
+	  title: '更改手机号',
+	  url: '/app/user/updateUserPhone',
+	  method: 'post'
 	},
 }

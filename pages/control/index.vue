@@ -90,6 +90,14 @@
 			})
 		}
 	})
+	const toScan = () => {
+		uni.scanCode({
+			success: function(res) {
+				// console.log('条码类型：' + res.scanType);
+				address.value = res.result;
+			}
+		});
+	}
 </script>
 
 <style>

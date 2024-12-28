@@ -50,7 +50,7 @@
 						let newData = JSON.parse(res.data)
 						if (newData.retCode === '000') {
 							state.url = tempFilePaths[0]
-							emit('upload', state.url)
+							emit('upload', newData.result)
 						} else {
 							wx.showToast({
 								title: newData.retMessage,

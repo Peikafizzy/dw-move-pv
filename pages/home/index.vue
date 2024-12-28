@@ -7,7 +7,7 @@
 				<up-avatar src="" :size="60"></up-avatar>
 				<view class="p-[10px] z-10">
 					<view class="text-white py-[5px]">
-						张三
+						{{userStore.userInfo.name}}
 					</view>
 					<view class="text-[#eee]">
 						{{userStore.userInfo.type =='5'?'非羁押人员':'检察官'}}
@@ -129,33 +129,22 @@
 				apiFile: 111
 			})
 			if (res1.retCode == '000') {
-				state.codeImg = res1.result
+				state.codeImg = res1.result.qrCode
 			}
 			// state.codeImg = getObjectURL(res1,'image/png');
 		}
 	}
 	const getInfo = async () => {
-		// if (userStore.userInfo.type == '5') {
-		// 	const {
-		// 		retCode,
-		// 		result
-		// 	} = await uni.Request.listChargeUserByAccountId()
-		// 	if (retCode == '000')
-		// 		console.log(result);
-		// } else if (userStore.userInfo.type == '3') {
-		// 	const {
-		// 		retCode,
-		// 		result
-		// 	} = await uni.Request.listByChargeUserId()
-		// 	if (retCode == '000'){
-				
-		// 		userStore.setUserInfo('procuratorName','1234')
-		// 		userStore.setUserInfo('procuratorId','1234')
-		// 		userStore.setUserInfo('policeId','1234')
-		// 		userStore.setUserInfo('policeName','1234')
-		// 		// console.log(result);
-		// }			
-		// }
+		const {
+			retCode,
+			result
+		} = await uni.Request.getUserDetail()
+		if (retCode == '000') {
+			userStore.setUserInfo('nickName', result.nickName)
+			userStore.setUserInfo('avatar', result.avatar)
+			userStore.setUserInfo('userPhone', result.userPhone)
+			userStore.setUserInfo('idNumber', result.idNumber)
+		}
 	}
 	const getNowTime = () => {
 		state.currentTime = moment(undefined, 4)
