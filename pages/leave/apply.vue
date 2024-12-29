@@ -16,9 +16,10 @@
 			</up-form-item>
 			<up-form-item label="目的地" prop="area" borderBottom required>
 				<view class="flex-1">
-					<view class="">
+					<view class="flex">
 						<AreaPicker v-model:value="form.area" suffixIcon="" placeholder="请选择目的地"
 							@onSelect="formRef.validateField('area')" />
+						<up-icon name="map-fill" @click="state.toMap()"></up-icon>
 					</view>
 					<up-input v-model="form.address" border="bottom" maxlength="100" placeholder="请输入详细地址"></up-input>
 				</view>
@@ -50,6 +51,10 @@
 		moment,
 		getTimestamp
 	} from '@/utils/day';
+	import {
+		getAddressByCoordinate
+	} from '@/utils/tools'
+	import eventBus from '@/utils/eventBus'
 	import AreaPicker from '@/components/AreaPicker';
 	const form = reactive({
 		applyType: '0',
@@ -170,6 +175,20 @@
 			form.auditName = result.filter(item => !item.job)[0].nickname
 			form.auditId = result.filter(item => !item.job)[0].userId
 		}
+		eventBus.on('selectArea', (res) => {
+			form.address = res.province + res.city + res.district + res.name
+			let lon = res.location.split(',')
+			form.positionX = lon[0]
+			form.positionY = lon[1]
+		});
+		let data = await getAddressByCoordinate({
+			latitude: form.positionY,
+			longitude: form.positionX
+		})
+		let res = await uni.Request.getAreaAndParentArea({
+			districtCode: data.addressComponent.adcode
+		})
+		console.log(res.result);
 	})
 </script>
 

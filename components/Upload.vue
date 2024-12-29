@@ -6,10 +6,11 @@
 				<u-icon name="camera" size="36"></u-icon>
 			</view>
 		</up-upload>
-		<up-upload :fileList="fileList" @afterRead="afterRead" @oversize="overSize" @delete="deletePic"
-			:maxSize="limitSize" :deletable="!disabled" name="1" :multiple="multiple" :maxCount="max" v-if="type==0">
-			<up-button icon="folder" text="选择文件上传" type="primary" size="small"></up-button>
-		</up-upload>
+		<up-button icon="folder" text="选择文件上传" type="primary" size="small" v-if="type==0&&!disabled"
+			@click="chooseFile"></up-button>
+		<view class="" v-if="type==0&&disabled">
+			文件
+		</view>
 	</view>
 </template>
 
@@ -37,7 +38,7 @@
 			default: 1,
 		},
 		//可接受文件类型 例 .png,.pdf,.jpg
-		accept: {
+		accessList: {
 			type: String,
 			default: "",
 		},
@@ -67,7 +68,7 @@
 	// 删除图片
 	const deletePic = (event) => {
 		fileList.value.splice(event.index, 1);
-		emit('update:value',fileList.value[0].url)
+		emit('update:value', fileList.value[0].url)
 	};
 	const overSize = () => {
 		console.log(props.limitSize);
@@ -96,12 +97,42 @@
 				...item,
 				status: 'success',
 				message: '',
-				url:result
+				url: result
 			});
-			emit('update:value',fileList.value.map(item=>item.url))
+			emit('update:value', fileList.value.map(item => item.url))
 			fileListLen++;
 		}
 	};
+	const chooseFile = () => {
+		uni.chooseMessageFile({
+			count: 1,
+			extension: props.accessList,
+			success: function({
+				tempFiles,
+			}) {
+				console.log(props.accessList);
+				// that.fileName = tempFiles[0].name
+				const size = tempFiles[0].size / 1024 / 1024 // 计算文件大小（单位：M）
+				const extension = tempFiles[0].path.split('.').pop()
+				const arr = props.accessList // 允许的图片格式列表
+				if (size > props.limitSize) {
+					uni.showToast({
+						title: `文件大小不能超过${props.limitSize}M`,
+						icon: 'none'
+					})
+				} else if (extension && !arr.includes(extension)) {
+					uni.showToast({
+						title: '文件格式仅支持' + props.accessList.join(','),
+						icon: 'none'
+					})
+				} else {
+					tempFiles.map(e => {
+						uploadFilePromise(e.path)
+					})
+				}
+			}
+		})
+	}
 	const uploadFilePromise = (url) => {
 		return new Promise((resolve, reject) => {
 			let a = uni.uploadFile({
@@ -120,7 +151,7 @@
 </script>
 
 <style scoped>
-.icon{
-	width: 80px;
-}
+	.icon {
+		width: 80px;
+	}
 </style>

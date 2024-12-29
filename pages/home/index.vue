@@ -10,7 +10,7 @@
 						{{userStore.userInfo.name}}
 					</view>
 					<view class="text-[#eee]">
-						{{userStore.userInfo.type =='5'?'非羁押人员':'检察官'}}
+						{{userStore.userInfo.type =='5'?'非羁押人员':userStore.userInfo.job}}
 					</view>
 				</view>
 			</view>
@@ -39,14 +39,20 @@
 			<view class="my-[20px]" v-if="userStore.userInfo.type=='3'">
 				<text class="ml-[10px]">待办审批</text>
 				<view class="text-[13px] bg-white rounded-[8px] border border-[#ccc] border-solid my-[10px] p-[10px]">
-					<view class="flex gap-3 items-center py-[6px]" v-for="item in 3" :key="item">
-						<view class="border-[4px] w-0 h-0 rounded-[4px] border-solid border-[#2979ff]">
+					<view class="" v-if="state.paddingList.length">
+						<view class="flex justify-between items-center py-[6px]" v-for="item in state.paddingList"
+							:key="item">
+							<view class="flex space-x-2 items-center">
+								<view class="border-[4px] w-0 h-0 rounded-[4px] border-solid border-[#2979ff]">
+								</view>
+								<view class="u-line-1">
+									{{item.content}}
+								</view>
+							</view>
+							<u-icon name="arrow-right"></u-icon>
 						</view>
-						<view class="u-line-1">
-							李四提交了离开限制区域申请，请及时处理李四提交了离开限制区域申请，请及时处理
-						</view>
-						<u-icon name="arrow-right"></u-icon>
 					</view>
+					<up-empty mode="data" text="暂无待办事项" v-else />
 				</view>
 			</view>
 		</view>
@@ -96,6 +102,7 @@
 		currentDate: '',
 		codeImg: '',
 		timer: '',
+		paddingList: [],
 		menuList: []
 	})
 	const fullIcon = (type) => {
@@ -132,6 +139,11 @@
 				state.codeImg = res1.result.qrCode
 			}
 			// state.codeImg = getObjectURL(res1,'image/png');
+		} else {
+			const res1 = await uni.Request.listPendApprovalMessage()
+			if (res1.retCode == '000') {
+				state.paddingList = res1.result
+			}
 		}
 	}
 	const getInfo = async () => {
@@ -144,6 +156,7 @@
 			userStore.setUserInfo('avatar', result.avatar)
 			userStore.setUserInfo('userPhone', result.userPhone)
 			userStore.setUserInfo('idNumber', result.idNumber)
+			userStore.setUserInfo('job', result.job ? '检察官' : '民警')
 		}
 	}
 	const getNowTime = () => {
@@ -154,6 +167,8 @@
 		console.log(e);
 	}
 	onShow(() => {
+		if (userStore.userInfo.type == '5')
+			userStore.saveInterval()
 		getNowTime()
 		state.timer = setInterval(() => {
 			getNowTime()

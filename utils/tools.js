@@ -58,9 +58,8 @@ export async function getAddressByCoordinate(position) {
 		longitude,
 		latitude
 	} = position
-	const key = '1b26964df358c90ef81d647a3249c5ff'; // 高德地图key
+	const key = '0aaabda4351762c7213d291e81116db1'; // 高德地图key
 	const url = `https://restapi.amap.com/v3/geocode/regeo?key=${key}&location=${longitude},${latitude}`;
- 
 	try {
 		const data = await new Promise((resolve, reject) => {
 			uni.request({
@@ -76,8 +75,8 @@ export async function getAddressByCoordinate(position) {
 							township,
 							streetNumber
 						} = res.data.regeocode.addressComponent
-						let temp = province + city + district + township + streetNumber.street + streetNumber.number
-						return resolve(temp)
+							// return resolve(res.data.regeocode.formatted_address)
+						return resolve(res.data.regeocode)
 					}
 				},
 				fail: (error) => {
@@ -92,5 +91,7 @@ export async function getAddressByCoordinate(position) {
 }
 // 将返回的流数据转换为url
 export function getObjectURL(file, type) {
-  return window.URL.createObjectURL(new Blob([file], { type }))
+	return window.URL.createObjectURL(new Blob([file], {
+		type
+	}))
 }

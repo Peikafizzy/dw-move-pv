@@ -87,9 +87,9 @@
 		const {
 			retCode,
 			result
-		} = await api[userStore.userInfo.type]({
-			// appealRecordId: e.id,
-			signAppealId: e.id
+		} = await uni.Request.appealRecordDetail({
+			appealRecordId: e.id,
+			// signAppealId: e.id
 		})
 		if (retCode == '000')
 			detailInfo.value = result

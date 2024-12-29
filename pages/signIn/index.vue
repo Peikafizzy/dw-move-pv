@@ -208,7 +208,7 @@
 	}
 	const toDetail = (item) => {
 		uni.navigateTo({
-			url: '/pages/admin/appeal/detail?id='+item.signAppealId
+			url: '/pages/signIn/detail?id='+item.signAppealId
 		})
 	}
 	const toApply = (item) => {

@@ -8,7 +8,7 @@
 				基本信息
 			</view>
 			<up-cell size="large" title="姓名" :value="info.nickName" :border="false"></up-cell>
-			<up-cell size="large" title="性别" :value="info.sex ?'男':'女'" :border="false"></up-cell>
+			<up-cell size="large" title="性别" :value="info.sex&&(info.sex ?'男':'女')||'--'" :border="false"></up-cell>
 			<up-cell size="large" title="身份证号" :value="info.idNumber" :border="false" v-if="cellAuth('5')"></up-cell>
 			<up-cell size="large" title="单位" :value="info.unitName" :border="false" v-if="cellAuth('3')"></up-cell>
 			<up-cell size="large" title="职务" :value="info.job?'检察官':'民警'" :border="false"
@@ -46,7 +46,6 @@
 		ref,
 		computed
 	} from 'vue';
-
 	import {
 		useUserStore
 	} from '@/stores/modules/user'
@@ -86,7 +85,6 @@
 	}
 	const logout = async () => {
 		let ok = await userStore.Logout()
-		console.log(ok);
 		if (ok) {
 			show.value = false
 			globalStore.setGlobalState('selectTab', '0')

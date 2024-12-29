@@ -4,6 +4,11 @@ export default {
   	url: '/app/basicConfig/getChargeOperateVideo',
   	method: 'get'
   },
+  listPendApprovalMessage: {
+  	title: '获取待办审批列表',
+  	url: '/app/pendApprovalMessage/listPendApprovalMessage',
+  	method: 'get'
+  },
   listByChargeUserId: {
   	title: '获取关联非羁押人员列表',
   	url: '/app/nonCustodial/account/listByChargeUserId',
@@ -137,31 +142,31 @@ export default {
   listNonCustodialAccountPage: {
   	title: '管控人员分页列表',
   	url: '/app/nonCustodial/account/listNonCustodialAccountPage',
-  	method: 'post'
+  	method: 'get'
   },
   getNonCustodialAccountInfo: {
   	title: '管控人员详细信息',
   	url: '/app/nonCustodial/account/getNonCustodialAccountInfo',
-  	method: 'post'
+  	method: 'get'
   },
   listUserScore: {
   	title: '管控人员得分列表',
   	url: '/app/charge/scoreRecord/listUserScore',
-  	method: 'post'
+  	method: 'get'
   },
   getLatestPosition: {
   	title: '最新一条定位信息',
   	url: '/app/position/getLatestPosition',
-  	method: 'post'
+  	method: 'get'
   },
   countAlarmNumber: {
   	title: '统计告警次数',
   	url: '/app/alarm/countAlarmNumber',
-  	method: 'post'
+  	method: 'get'
   },
   alarmListPage: {
-  	title: '统计告警次数',
+  	title: '告警列表',
   	url: '/app/alarm/listPage',
-  	method: 'post'
+  	method: 'get'
   },
 }

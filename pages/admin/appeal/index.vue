@@ -21,7 +21,7 @@
 			</view>
 			<up-loadmore :status="state.loadStatus" />
 		</scroll-view>
-		<Empty text="暂无活动任务" v-else />
+		<Empty text="暂无申诉记录" v-else />
 	</view>
 </template>
 
@@ -101,6 +101,10 @@
 	}
 	onShow(() => {
 		onSearch()
+		if (userStore.userInfo.type == '5')
+			uni.setNavigationBarTitle({
+				title: '申诉记录'
+			});
 	})
 </script>
 

@@ -79,4 +79,9 @@ export default {
 	  url: '/app/user/updateUserPhone',
 	  method: 'post'
 	},
+	getAreaAndParentArea: {
+	  title: '根据地区编码获取地区及其上级地区信息',
+	  url: '/sys/common/getAreaAndParentArea',
+	  method: 'get'
+	},
 }

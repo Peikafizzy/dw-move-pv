@@ -2,14 +2,19 @@ import {
 	defineStore
 } from "pinia";
 import piniaPersistConfig from "@/stores/helper/persist";
-
+import {
+	getAddressByCoordinate
+} from '@/utils/tools'
 export const useUserStore = defineStore({
 	id: "geeker-user",
 	state: () => ({
 		token: "",
 		longitude: '',
 		latitude: '',
+		address: '',
 		mapDetail: {},
+		timer: '',
+		interval: '',
 		userInfo: {
 			nickName: '',
 			userPhone: '',
@@ -17,7 +22,8 @@ export const useUserStore = defineStore({
 			avatar: '',
 			type: '',
 			auditName: '',
-			auditId: ''
+			auditId: '',
+			job: ''
 		}
 	}),
 	getters: {},
@@ -65,18 +71,53 @@ export const useUserStore = defineStore({
 			uni.getLocation({
 				type: 'gcj02',
 				geocode: true, //设置该参数为true可直接获取经纬度及城市信息
-				success: function(res) {
-					that.mapDetail = res
+				success: async function(res) {
 					that.latitude = res.latitude
 					that.longitude = res.longitude
+					let data = await getAddressByCoordinate({
+						latitude: res.latitude,
+						longitude: res.longitude
+					})
+					that.address = data.formatted_address
+					that.mapDetail = data.addressComponent
 				},
 				fail: function() {
+					uni.Request.savePositionAbnormalAlarm()
 					uni.showToast({
 						title: '获取地址失败，将导致部分功能不可用',
 						icon: 'none'
 					});
 				}
 			});
+		},
+		async savePos() {
+			this.getLocalAddress()
+			const res = await uni.Request.savePosition({
+				address: this.address,
+				positionX: this.longitude,
+				positionY: this.latitude
+			})
+			if (res.retCode == '000') {
+
+			}
+		},
+		//定时保存
+		async saveInterval() {
+			const {
+				retCode,
+				result
+			} = await uni.Request.getUserPositionFrequency()
+			if (retCode == '000')
+				if (result !== this.interval) {
+					// 如果频率变了,更新
+					this.interval = result
+				}
+			if (!this.timer || result !== this.interval) {
+				this.savePos()
+				this.timer = setInterval(async () => {
+					this.savePos()
+				}, 30 * 60 * 1000)
+			}
 		}
 	},
 	persist: piniaPersistConfig("geeker-user")

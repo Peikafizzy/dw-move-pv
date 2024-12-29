@@ -1,22 +1,24 @@
 <template>
 	<view class="p-[16px] text-center bg-white">
-		<!-- <image src="../../static/image/red.png" mode="" class="w-[200px] h-[200px]"></image> -->
+		<image :src="state.imgUrl" mode="" class="w-[200px] h-[200px]"></image>
 		<view class="text-[24px] font-bold mt-[20px] mb-[30px]">
-			50分
+			{{state.score}}分
 		</view>
-		<view class="text-left my-[10px]" v-for="item in list" :key="item.time">
+		<view class="text-left my-[10px]" v-for="item in state.list" :key="item.date">
 			<view class="text-[16px] font-bold">
-				{{item.time}}
+				{{item.date}}
 			</view>
-			<view class="flex my-[10px] p-[8px] rounded-[6px] gap-[10px]" :class="subitem.type ?'bg-[#e1edcf] text-[#9bc2a0]':'bg-[#fff5f4] text-[#f00]'" v-for="subitem in item.arr" :key="item">
+			<view class="flex my-[10px] p-[8px] rounded-[6px] gap-[10px]"
+				:class="subitem.scoreType ?'bg-[#fff5f4] text-[#f00]':'bg-[#e1edcf] text-[#9bc2a0]'"
+				v-for="subitem in item.appUserScoreRecordListRespList" :key="subitem">
 				<view class="">
-					{{subitem.time}}
+					{{subitem.createTime}}
 				</view>
 				<view class="flex-1">
-					{{subitem.name}}
+					{{subitem.behavior}}
 				</view>
 				<view class="">
-					{{subitem.score}}
+					{{(subitem.scoreType?'-':'+')+ subitem.score}}分
 				</view>
 			</view>
 		</view>
@@ -24,45 +26,36 @@
 </template>
 
 <script setup>
-import { reactive } from 'vue';
-
-const list = reactive(
-[{
-	time:'2024/11/15',
-	arr:[
-		{
-			time:'12:00',
-			name:'擅自离开活动区域',
-			score:'-30分',
-			type:0
-		},
-		{
-			time:'12:00',
-			name:'赃物上缴',
-			score:'+30分',
-			type:1
+	import {
+		reactive,
+		ref,
+	} from 'vue';
+	import {
+		onLoad
+	} from '@dcloudio/uni-app'
+	const state = reactive({
+		list: [],
+		imgUrl: '',
+		score: ''
+	})
+	onLoad(async (e) => {
+		const {
+			retCode,
+			result
+		} = await uni.Request.generateCodeToStream({
+			accountId: e.id
+		})
+		if (retCode == '000') {
+			state.imgUrl = result.qrCode
+			state.score = result.score
 		}
-	]
-},
-{
-	time:'2024/11/14',
-	arr:[
-		{
-			time:'12:00',
-			name:'擅自离开活动区域',
-			score:'-30分',
-			type:0
-		},
-		{
-			time:'12:00',
-			name:'赃物上缴',
-			score:'+30分',
-			type:1
-		}
-	]
-},
-]
-)
+		const res = await uni.Request.listUserScore({
+			accountId: e.id
+		})
+		if (res.retCode == '000')
+			state.list = res.result
+		console.log(state.list);
+	})
 </script>
 
 <style>

@@ -5,7 +5,7 @@
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[4px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
-				v-for="item in state.list" :key="item" @click="toDetail(item.spotCheckRecordId)">
+				v-for="item in state.list" :key="item" @click="toDetail(item)">
 				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
 					v-if="userStore.userInfo.type == '5'"
 					:style="{color: state.colorObj[item.responseStatus],background:state.bgcolorObj[item.responseStatus]}">
@@ -58,10 +58,17 @@
 	const userStore = useUserStore()
 	const keyword = ref('')
 	import Empty from '@/components/Empty'
-	const toDetail = (id) => {
-		uni.navigateTo({
-			url: '/pages/check/detail?id=' + id
-		})
+	const toDetail = (item) => {
+		if (item.responseStatus != '0')
+			uni.navigateTo({
+				url: '/pages/check/detail?id=' + item.spotCheckRecordId
+			})
+		else {
+			uni.navigateTo({
+				url:'/pages/map/index?type=1&id='+item.spotCheckRecordId
+			})
+		}
+
 	}
 	const state = reactive({
 		list: [],
@@ -137,7 +144,7 @@
 		state.pageNum += 1
 		getList()
 	}
-	const onSearch = () =>{
+	const onSearch = () => {
 		state.list = []
 		state.pageNum = 1
 		getList()

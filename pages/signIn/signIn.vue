@@ -29,11 +29,11 @@
 			</up-steps>
 			<up-empty mode="data" text="今日还未签到" v-else />
 			<view class="w-[250px] fixed bottom-10">
-				<up-button type="primary" :text="state.currentTime+' 签到'" shape="circle"
+				<up-button type="primary" :text="state.currentTime+' 签到'" shape="circle" :disabled="!state.whetherSign"
 					@click="enterH5FaceVerify"></up-button>
-				<!-- <view class="text-[#999] text-[13px] mt-[10px]">今日你还未签到</view> -->
 			</view>
 		</view>
+		<!-- <view class="text-[#999] text-[13px] mt-[10px]">今日你还未签到</view> -->
 	</view>
 </template>
 
@@ -105,33 +105,34 @@
 			let orderNo = result.match(/orderNo=([^&]+)&/)[1]
 			let url = result; //拉起h5刷脸的url
 			let thirdurl = "http://se.rohest.cn"; //h5刷脸完成后要跳转的接入方的url，这个接入方填写自己的url
-			const res = await h5FaceVerifyPlugin.startH5FaceVerify({
+			console.log(thirdurl, url);
+			h5FaceVerifyPlugin.startH5FaceVerify({
 				h5faceurl: url,
 				h5thirdurl: thirdurl
-			}, async result => {
+			}, result => {
 				console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
-				h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
-				const res = await uni.Request.queryFacialVerificationResults({
+				uni.Request.queryFacialVerificationResults({
 					userPhone: userStore.userInfo.userPhone,
 					orderNo: orderNo,
 					whetherSave: 0,
 					getFile: '2'
+				}).then(async res => {
+					if (res.retCode == '000') {
+						const {
+							retCode,
+							retMessage
+						} = await uni.Request.signIn({
+							signRecordId: state.signRecordId
+						})
+						if (retCode == '000') {
+							uni.showToast({
+								icon: 'none',
+								title: retMessage
+							})
+						}
+					}
 				})
-				if (res.retCode == '000'){
-					
-					const {
-						retCode,
-						retMessage
-					} = await uni.Request.signIn({
-						signRecordId: state.signRecordId
-					})
-				if (retCode == '000') {
-					uni.showToast({
-						icon: 'none',
-						title: retMessage
-					})
-				}
-				}
+				h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
 				//uniapp todo 接入方自己的逻辑
 
 			}, result => {

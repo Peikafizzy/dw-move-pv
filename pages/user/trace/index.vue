@@ -12,34 +12,39 @@
 					</view>
 				</template>
 			</up-navbar> -->
+		<view class="h-[50vh] overflow-hidden">
+			<Map />
+		</view>
 		<view class="">
-			<map style="width: 100%; height: 50vh;" :scale="13" :markers="map.marker" :latitude="map.latitude"
-				:longitude="map.longitude">
-			</map>
 			<view class="text-center my-[10px]">
 				<text class=" font-bold text-[18px]">
-					报警记录({{list.length}})
+					报警记录({{state.total}})
 				</text>
-				<text class="text-[#55aaff] absolute right-[16px]" @click="toRecord">
+				<text class="text-[#55aaff] absolute right-[16px]" @click="toRecord"
+					v-if="userStore.userInfo.type=='5'">
 					申诉记录
 				</text>
 			</view>
-			<view class="p-[15px]" v-for="item in list" :key="item" @click="toApply">
-				<view class="mb-[10px]">
-					{{item.time}}
-				</view>
-				<view class="flex justify-between">
-					<view class="flex">
-						<u-icon name="map-fill" color="blue"></u-icon>
-						<text class="">
-							{{item.address}}
-						</text>
+			<scroll-view class="h-[45vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+				<view class="p-[15px] m-[2px]" v-for="item in state.list" :key="item" @click="toApply(item)">
+					<view class="mb-[10px]">
+						{{item.alarmTime}}
 					</view>
-					<view class="text-[#f00] bg-[#FFF5F4] rounded-[4px] p-[2px]">
-						{{item.tips}}
+					<view class="flex justify-between">
+						<view class="flex">
+							<u-icon name="map-fill" color="blue"></u-icon>
+							<text class="">
+								{{item.address}}
+							</text>
+						</view>
+						<view class="text-[#f00] bg-[#FFF5F4] rounded-[4px] p-[2px]">
+							{{item.remark}}
+						</view>
 					</view>
 				</view>
-			</view>
+				<up-loadmore :status="state.loadStatus" />
+			</scroll-view>
+			<Empty text="暂无告警记录" v-else />
 		</view>
 	</view>
 </template>
@@ -52,42 +57,28 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
-	import iconImg from '@/static/icon/locate.png'
-	const map = reactive({
-		latitude: '24.48',
-		longitude: '118.18',
-		address: '',
-		marker: []
+	import Map from '../../map/index'
+	import {
+		useUserStore
+	} from '@/stores/modules/user'
+	import Empty from '@/components/Empty'
+	const userStore = useUserStore()
+	const state = reactive({
+		list: [],
+		pageNum: 1,
+		total: 0,
+		accountId: '',
+		loadStatus: 'loadmore',
 	})
-	const list = ref([{
-			time: '2024/11/11 08:00:00',
-			address: '厦门市集美区',
-			tips: '离开限制区域'
-		},
-		{
-			time: '2024/11/11 08:00:00',
-			address: '厦门市集美区',
-			tips: '离开限制区域'
-		},
-		{
-			time: '2024/11/11 08:00:00',
-			address: '厦门市集美区',
-			tips: '离开限制区域'
-		},
-		{
-			time: '2024/11/11 08:00:00',
-			address: '厦门市集美区',
-			tips: '离开限制区域'
-		},
-	])
 	const back = () => {
 		uni.navigateBack({
 			delta: 1
 		})
 	}
-	const toApply = () => {
+	const toApply = (item) => {
+		let event = item.alarmTime + item.remark
 		uni.navigateTo({
-			url: '/pages/user/trace/apply'
+			url: `/pages/user/trace/apply?id=${item.alarmRecordId}&event=${event}`
 		})
 	}
 	const toRecord = () => {
@@ -95,33 +86,54 @@
 			url: '/pages/admin/appeal/index'
 		})
 	}
-	onLoad(() => {
-		uni.getLocation({
-			type: 'gcj02',
-			geocode: true, //设置该参数为true可直接获取经纬度及城市信息
-			success: function(res) {
-				map.address = res;
-				map.latitude = res.latitude
-				map.longitude = res.longitude
-				map.marker = [{
-					id: 0,
-					latitude: res.latitude,
-					longitude: res.longitude,
-					iconPath: iconImg, //显示的图标
-					rotate: 0, // 旋转度数
-					width: 30, //宽
-					height: 30, //高
-					//   title:'我在这里',//标注点名
-					alpha: 0.5, //透明度
-				}]
-			},
-			fail: function() {
-				uni.showToast({
-					title: '获取地址失败，将导致部分功能不可用',
-					icon: 'none'
-				});
+	const getList = async () => {
+		state.loadStatus = 'loading'
+		const {
+			retCode,
+			result
+		} = await uni.Request.alarmListPage({
+			pageSize: '6',
+			accountId: state.accountId,
+			pageNumber: state.pageNum,
+		})
+		if (retCode == '000') {
+			state.loadStatus = 'loadmore'
+			if (result && result.records.length) {
+				state.list.push(...result.records)
+			} else {
+				state.loadStatus = 'nomore'
 			}
-		});
+		}
+	}
+	const scrolltolower = () => {
+		if (state.loadStatus !== 'loadmore') return
+		state.pageNum += 1
+		getList()
+	}
+	onLoad(async (e) => {
+		if (userStore.userInfo.type == '3') {
+			const res = await uni.Request.getLatestPosition({
+				accountId: state.accountId,
+			})
+			if (retCode == '000') {
+
+			}
+		}
+		state.accountId = e.id
+		const {
+			retCode,
+			result
+		} = await uni.Request.countAlarmNumber({
+			accountId: state.accountId,
+		})
+		if (retCode == '000') {
+			state.total = result
+		}
+		getList()
+		if (userStore.userInfo.type == '3')
+			uni.setNavigationBarTitle({
+				title: '定位追踪'
+			});
 	})
 </script>
 
