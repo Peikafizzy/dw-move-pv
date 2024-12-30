@@ -7,7 +7,7 @@
 				<up-avatar src="" :size="60"></up-avatar>
 				<view class="p-[10px] z-10">
 					<view class="text-white py-[5px]">
-						{{userStore.userInfo.name}}
+						{{userStore.userInfo.nickName}}
 					</view>
 					<view class="text-[#eee]">
 						{{userStore.userInfo.type =='5'?'非羁押人员':userStore.userInfo.job}}
@@ -34,7 +34,7 @@
 			</view>
 			<view class="mt-[10px] bg-white rounded-[16px] p-[15px] border border-[#ccc] border-solid text-center"
 				v-if="userStore.userInfo.type=='5'">
-				<img :src="state.codeImg" class="w-[250px] h-[250px]" @error="getImage"></img>
+				<img :src="state.codeImg" class="w-[250px] h-[250px]"></img>
 			</view>
 			<view class="my-[20px]" v-if="userStore.userInfo.type=='3'">
 				<text class="ml-[10px]">待办审批</text>
@@ -94,6 +94,7 @@
 		getObjectURL
 	} from '@/utils/tools';
 	import Tabbar from '@/components/Tabbar';
+	import cellGroup from '../../uni_modules/uview-plus/components/u-cell-group/cellGroup';
 	const userStore = useUserStore()
 	const state = reactive({
 		videoShow: false,
@@ -162,9 +163,6 @@
 	const getNowTime = () => {
 		state.currentTime = moment(undefined, 4)
 		state.currentDate = moment(undefined, 6) + ' ' + getDayOfWeek()
-	}
-	const getImage = (e) => {
-		console.log(e);
 	}
 	onShow(() => {
 		if (userStore.userInfo.type == '5')

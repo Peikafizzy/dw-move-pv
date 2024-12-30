@@ -13,7 +13,7 @@
 				</template>
 			</up-navbar> -->
 		<view class="h-[50vh] overflow-hidden">
-			<Map />
+			<Map :position="state.position" />
 		</view>
 		<view class="">
 			<view class="text-center my-[10px]">
@@ -44,7 +44,7 @@
 				</view>
 				<up-loadmore :status="state.loadStatus" />
 			</scroll-view>
-			<Empty text="暂无告警记录" v-else />
+			<up-empty mode="data" text="暂无报警记录" v-else />
 		</view>
 	</view>
 </template>
@@ -67,6 +67,7 @@
 		list: [],
 		pageNum: 1,
 		total: 0,
+		position: {},
 		accountId: '',
 		loadStatus: 'loadmore',
 	})
@@ -115,8 +116,11 @@
 			const res = await uni.Request.getLatestPosition({
 				accountId: state.accountId,
 			})
-			if (retCode == '000') {
-
+			if (res.retCode == '000') {
+				state.position = res.result || {
+					latitude: '24.48',
+					longitude: '118.18',
+				}
 			}
 		}
 		state.accountId = e.id

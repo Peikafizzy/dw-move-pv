@@ -38,6 +38,7 @@
 		uni.getSystemInfo({
 			success: (e) => {
 				pageHeight.value = e.windowHeight
+				userStore.appVersion =e.appVersion
 			}
 		})
 	})

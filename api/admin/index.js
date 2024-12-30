@@ -129,6 +129,16 @@ export default {
   	url: '/app/charge/appealRecord/handle',
   	method: 'post'
   },
+  touchAlarmListPage: {
+  	title: '获取同案接触报警分页列表',
+  	url: '/app/accompliceTouchAlarm/listPage',
+  	method: 'get'
+  },
+  getTouchAlarmInfo: {
+  	title: '获取同案接触报警详情',
+  	url: '/app/accompliceTouchAlarm/getTouchAlarmInfo',
+  	method: 'get'
+  },
   scoreRule: {
   	title: '得分规则',
   	url: '/app/scoreRule/getById',

@@ -1,31 +1,31 @@
 {
-  "hash": "35b9632b",
-  "configHash": "7a7fc2e9",
+  "hash": "0853c9f5",
+  "configHash": "dba4aaf3",
   "lockfileHash": "c1e1d8d6",
-  "browserHash": "66d642ec",
+  "browserHash": "0993483b",
   "optimized": {
     "pinia-plugin-persistedstate": {
       "src": "../../../../../node_modules/pinia-plugin-persistedstate/dist/index.js",
       "file": "pinia-plugin-persistedstate.js",
-      "fileHash": "7cf30102",
+      "fileHash": "4118de60",
       "needsInterop": false
     },
     "dayjs/esm/index": {
       "src": "../../../../../node_modules/dayjs/esm/index.js",
       "file": "dayjs_esm_index.js",
-      "fileHash": "b2e3eebd",
+      "fileHash": "ade1892e",
       "needsInterop": false
     },
     "dayjs": {
       "src": "../../../../../node_modules/dayjs/dayjs.min.js",
       "file": "dayjs.js",
-      "fileHash": "14086dd7",
+      "fileHash": "61036433",
       "needsInterop": true
     },
     "mitt": {
       "src": "../../../../../node_modules/mitt/dist/mitt.mjs",
       "file": "mitt.js",
-      "fileHash": "1a647e69",
+      "fileHash": "5238e0df",
       "needsInterop": false
     }
   },

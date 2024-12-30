@@ -12,6 +12,7 @@ export const useUserStore = defineStore({
 		longitude: '',
 		latitude: '',
 		address: '',
+		appVersion:'',
 		mapDetail: {},
 		timer: '',
 		interval: '',
@@ -42,12 +43,12 @@ export const useUserStore = defineStore({
 				retCode,
 				retMessage
 			} = await uni.Request.exit()
-			if (retCode == '000') {
+			if (retCode == '000'||retCode=='401') {
 				this.token = ''
-				uni.showToast({
-					icon: 'none',
-					title: retMessage
-				})
+				// uni.showToast({
+				// 	icon: 'none',
+				// 	title: retMessage
+				// })
 				uni.reLaunch({
 					url: '/pages/login/index'
 				})

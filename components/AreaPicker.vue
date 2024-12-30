@@ -19,6 +19,10 @@
 			type: Array,
 			default: []
 		},
+		areaData: {
+			type: Array,
+			default: []
+		},
 		placeholder: {
 			type: String,
 			default: '请选择居住地'
@@ -121,10 +125,16 @@
 			console.log(e);
 		}
 	})
-	// watch(()=>props.value,(newVal)=>{
-	// 	if(newVal)
-	// 	state
-	// })
+	watch(() => props.value, (newVal) => {
+		if (newVal){
+			state.address = newVal.reverse().reduce((acc, cur) => {
+				if (acc) return acc + "/" + cur.districtName;
+				else return acc + cur.districtName;
+			}, '')
+			console.log(state.address);
+		}
+
+	})
 </script>
 
 <style>

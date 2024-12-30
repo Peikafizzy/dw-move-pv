@@ -55,7 +55,14 @@
 			<view class="text-[#00aaff]" @click="toRole">
 				切换登录方式
 			</view>
-			<!-- </van-form> -->
+			<view class="overlay" v-if="state.show">
+				<view class="relative font-bold bg-white text-center w-[200px] py-[20px] px-[10px] rounded-[10px]">
+					<view class="py-[6px] flex">
+						正在下载中 <up-loading-icon text="" textSize="18"></up-loading-icon>
+					</view> 
+					<up-line-progress :percentage="state.percentage" :showText="false"></up-line-progress>
+				</view>
+			</view>
 		</view>
 	</view>
 </template>
@@ -71,6 +78,9 @@
 		computed
 	} from 'vue';
 	import {
+		onLoad
+	} from '@dcloudio/uni-app'
+	import {
 		useUserStore
 	} from '@/stores/modules/user'
 	const userStore = useUserStore()
@@ -83,6 +93,9 @@
 	const state = reactive({
 		password: true,
 		message: false,
+		device: null,
+		show: false,
+		percentage: 0,
 	})
 
 	const rules = computed(() => {
@@ -136,6 +149,10 @@
 				result
 			} = await uni.Request.login({
 				...form,
+				appId: state.device.appId,
+				deviceId: state.device.deviceId,
+				model: state.device.model,
+				oaid: state.device.oaid,
 				userType: userStore.userInfo.type,
 			})
 			if (retCode == '000') {
@@ -149,11 +166,9 @@
 	const tips = ref('');
 	const value = ref('');
 	const uCodeRef = ref(null);
-
 	const codeChange = (text) => {
 		tips.value = text;
 	};
-
 	const getCode = async () => {
 		await loginForm.value.validateField('userPhone', async (res) => {
 			if (!res.length)
@@ -180,6 +195,49 @@
 		})
 
 	};
+	const onUpdate = async () => {
+		const {
+			retCode,
+			result
+		} = await uni.Request.installPackageUpdate()
+		if (retCode == '000') {
+			if (result&&!userStore.token)
+				uni.showModal({
+					title: '更新提示',
+					content: '发现新版本，是否更新?',
+					showCancel: true,
+					success: (res) => {
+						if (res.confirm) {
+							state.show = true
+							let timer = setInterval(() => {
+								state.percentage += 9
+							}, 1000)
+							//用户点击更新，开始下载
+							uni.downloadFile({
+								url: result,
+								success: (res) => {
+									state.show = false
+									clearInterval(timer)
+									if (res.statusCode === 200) {
+										const filePath = res.tempFilePath;
+										plus.runtime.install(filePath);
+									}
+								}
+							})
+						}
+					}
+				})
+		}
+	}
+	onLoad(() => {
+		onUpdate()
+		uni.getSystemInfo({
+			success: (e) => {
+				state.device = e
+			}
+		})
+		// console.log(plus.device,22);
+	})
 </script>
 
 <style lang="scss">
@@ -189,5 +247,20 @@
 
 	:deep(.u-form-item__body__right__message) {
 		text-align: left;
+	}
+
+	.overlay {
+		position: fixed;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background-color: rgba(0, 0, 0, 0.5);
+		/* 半透明黑色 */
+		z-index: 999;
+		/* 确保遮罩在其他内容之上 */
+		display: flex;
+		justify-content: center;
+		align-items: center;
 	}
 </style>

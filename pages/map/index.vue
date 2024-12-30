@@ -5,7 +5,7 @@
 		</map>
 		<cover-view
 			class="absolute bg-[#00aaff] bottom-[100px] w-[200px] py-[10px] rounded-[16px] text-center text-white"
-			v-if="map.type" @click="enterH5FaceVerify">
+			v-if="map.type=='1'" @click="enterH5FaceVerify">
 			签到
 		</cover-view>
 	</view>
@@ -19,8 +19,15 @@
 	// #endif
 	import {
 		reactive,
-		ref
+		ref,
+		watch
 	} from 'vue';
+	const props = defineProps({
+		position: {
+			type: Object,
+			default: {}
+		}
+	})
 	import iconImg from '@/static/icon/locate.png'
 	import {
 		useUserStore
@@ -74,7 +81,7 @@
 								title: retMessage
 							})
 							uni.redirectTo({
-								url:'/pages/check/index'
+								url: '/pages/check/index'
 							})
 						}
 					}
@@ -86,31 +93,87 @@
 			});
 		}
 	}
+	const touchAlarm = async() =>{
+		const {
+			retCode,
+			result
+		} = await uni.Request.getTouchAlarmInfo({
+			accompliceTouchAlarmId:map.id
+		})
+		if(retCode=='000'){
+		map.longitude =result.firstPositionList[0].positionX
+		map.latitude =result.firstPositionList[0].positionY
+		map.marker=[{
+				id: 0,
+				latitude: map.latitude,
+				longitude: map.longitude,
+				iconPath: iconImg, //显示的图标
+				rotate: 0, // 旋转度数
+				width: 30, //宽
+				height: 30, //高
+				//   title:'我在这里',//标注点名
+				alpha: 0.5, //透明度
+			},{
+				id: 1,
+				latitude: result.secondPositionList[0].positionY,
+				longitude: result.secondPositionList[0].positionX,
+				iconPath: iconImg, //显示的图标
+				rotate: 0, // 旋转度数
+				width: 30, //宽
+				height: 30, //高
+				//   title:'我在这里',//标注点名
+				alpha: 0.5, //透明度
+			}]
+		console.log(map);
+		}
+	}
 	onLoad((e) => {
 		map.id = e.id
-		if (e.type)
-			map.type = e.type
-		let res
-		if (!e.longitude) {
-			userStore.getLocalAddress()
-			res = userStore.mapDetail
+		// type 0 其他 1 抽查 2 同案接触
+		if (e?.type == '2') {
+			touchAlarm()
 		} else {
-			res = e
+			if (e.type == '1')
+				map.type = e.type
+			let res
+			if (!e.longitude) {
+				userStore.getLocalAddress()
+				let data = userStore.mapDetail
+				res = data.streetNumber.location.split(',')
+			} else {
+				res = e
+			}
+			map.latitude = res[1]
+			map.longitude = res[0]
+			map.marker = [{
+				id: 0,
+				latitude: map.latitude,
+				longitude: map.longitude,
+				iconPath: iconImg, //显示的图标
+				rotate: 0, // 旋转度数
+				width: 30, //宽
+				height: 30, //高
+				//   title:'我在这里',//标注点名
+				alpha: 0.5, //透明度
+			}]
 		}
-		console.log(res);
-		map.latitude = res.latitude
-		map.longitude = res.longitude
-		map.marker = [{
-			id: 0,
-			latitude: res.latitude,
-			longitude: res.longitude,
-			iconPath: iconImg, //显示的图标
-			rotate: 0, // 旋转度数
-			width: 30, //宽
-			height: 30, //高
-			//   title:'我在这里',//标注点名
-			alpha: 0.5, //透明度
-		}]
+	})
+	watch(() => props.position, (newVal) => {
+		if (newVal) {
+			map.latitude = newVal.latitude
+			map.longitude = newVal.longitude
+			map.marker = [{
+				id: 0,
+				latitude: map.latitude,
+				longitude: map.longitude,
+				iconPath: iconImg, //显示的图标
+				rotate: 0, // 旋转度数
+				width: 30, //宽
+				height: 30, //高
+				//   title:'我在这里',//标注点名
+				alpha: 0.5, //透明度
+			}]
+		}
 	})
 </script>
 <style scoped>

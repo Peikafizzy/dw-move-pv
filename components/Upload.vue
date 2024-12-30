@@ -19,7 +19,8 @@
 		ref
 	} from 'vue';
 	import {
-		BASE_URL
+		BASE_URL,
+		BASE_FILE_URL
 	} from '@/config'
 	const props = defineProps({
 		// 文件列表

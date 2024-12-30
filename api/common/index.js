@@ -84,4 +84,9 @@ export default {
 	  url: '/sys/common/getAreaAndParentArea',
 	  method: 'get'
 	},
+	installPackageUpdate: {
+	  title: '安装包更新',
+	  url: '/app/terminalUpdate/installPackageUpdate',
+	  method: 'get'
+	},
 }

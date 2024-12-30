@@ -1,5 +1,5 @@
 import Request from '@/api'
-
+import {BASE_FILE_URL} from '@/config'
 const constData = {
   primaryColor: '#00c8cf',
   // 获取dom信息
@@ -16,6 +16,7 @@ const constData = {
     })
   },
   Request,
+  BASE_FILE_URL,
 }
 for (const key in constData) {
   uni[key] = constData[key]

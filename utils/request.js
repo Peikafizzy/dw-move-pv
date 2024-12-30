@@ -11,7 +11,8 @@ class Http {
       header: {
         'Content-Type': 'application/json',
         Authorization: userStore.token,
-		PositionFrequency:userStore.interval
+		PositionFrequency:userStore.interval,
+		appVersion:userStore.appVersion
         // account: '13045951949',
         // companyId: '7542624237258260480'
       }

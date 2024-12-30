@@ -1,15 +1,14 @@
 <template>
 	<view class="p-[16px] bg-white">
-		<u-icon :name="state.statusImgObj[detailInfo.auditStatus]" class="absolute right-[20px] top-[20px]"
-			size="60" v-if="!state.type"></u-icon>
+		<u-icon :name="state.statusImgObj[detailInfo.auditStatus]" class="absolute right-[20px] top-[20px]" size="60"
+			v-if="!state.type"></u-icon>
 		<Description label="申请人">
 			<template #value>
 				<view class="flex justify-between">
 					<view class="">
 						{{detailInfo.applyName}}
 					</view>
-					<view class="text-[#0055ff] font-normal" @click="state.toArchives"
-						v-if="state.type">
+					<view class="text-[#0055ff] font-normal" @click="state.toArchives" v-if="state.type">
 						查看
 					</view>
 				</view>
@@ -41,7 +40,8 @@
 			<Description label="审批意见" bold>
 				<template #value>
 					<view class="font-normal">
-						<up-textarea v-model="state.auditOpinion" placeholder="请输入审批意见" count maxlength="200"></up-textarea>
+						<up-textarea v-model="state.auditOpinion" placeholder="请输入审批意见" count
+							maxlength="200"></up-textarea>
 					</view>
 				</template>
 			</Description>
@@ -69,7 +69,7 @@
 	const detailInfo = ref({})
 	const state = reactive({
 		type: 0,
-		leaveAuditRecordId:'',
+		leaveAuditRecordId: '',
 		auditOpinion: '',
 		appTypeObj: {
 			0: '离开限制区域'
@@ -86,26 +86,26 @@
 		},
 		toMap() {
 			uni.navigateTo({
-				url: '/pages/map/index'
+				url: `/pages/map/index?longitude=${detailInfo.value.positionX}&latitude=${detailInfo.value.positionY}`
 			})
 		}
 	})
-	const onSubmit = async(auditResult) =>{
+	const onSubmit = async (auditResult) => {
 		const {
 			retCode,
 			retMessage
 		} = await uni.Request.leaveAuditAppraise({
 			leaveAuditRecordId: state.leaveAuditRecordId,
-			auditResult:auditResult,
-			auditOpinion:state.auditOpinion
+			auditResult: auditResult,
+			auditOpinion: state.auditOpinion
 		})
-		if (retCode == '000'){
+		if (retCode == '000') {
 			uni.showToast({
-				icon:'none',
-				title:retMessage
+				icon: 'none',
+				title: retMessage
 			})
 			uni.redirectTo({
-				url:'/pages/leave/list'
+				url: '/pages/leave/list'
 			})
 		}
 	}
