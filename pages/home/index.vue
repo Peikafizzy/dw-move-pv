@@ -4,7 +4,7 @@
 		</view>
 		<view class="p-[16px]">
 			<view class="flex items-center m-[10px]">
-				<up-avatar src="" :size="60"></up-avatar>
+				<up-avatar :src="uni.BASE_FILE_URL+ userStore.userInfo.avatar" :size="60"></up-avatar>
 				<view class="p-[10px] z-10">
 					<view class="text-white py-[5px]">
 						{{userStore.userInfo.nickName}}

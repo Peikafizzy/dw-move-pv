@@ -6484,9 +6484,9 @@ This will fail in production.`);
       vue.createElementVNode("view", { class: "p-[16px]" }, [
         vue.createElementVNode("view", { class: "flex items-center m-[10px]" }, [
           vue.createVNode(_component_up_avatar, {
-            src: "",
+            src: _ctx.uni.BASE_FILE_URL + $setup.userStore.userInfo.avatar,
             size: 60
-          }),
+          }, null, 8, ["src"]),
           vue.createElementVNode("view", { class: "p-[10px] z-10" }, [
             vue.createElementVNode(
               "view",
@@ -8492,11 +8492,12 @@ This will fail in production.`);
   formatAppLog("log", "at config/index.js:12", define_import_meta_env_default);
   const baseUrlList = {
     // 开发环境
-    // dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
-    dev: "http://192.168.121.15:7999/ds-service",
-    //鸿鑫
+    dev: "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service",
+    //福生
+    // dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
     // 测试环境
-    test: "http://120.79.200.251:7999/ds-service",
+    // test: 'http://120.79.200.251:7999/ds-service',
+    test: "http://ds.rohest.cn/gateway/ds-service",
     // 预生产环境
     preview: "https://iotpre.leelen.net",
     // 主线测试
@@ -8506,7 +8507,7 @@ This will fail in production.`);
   };
   const BASE_URL = baseUrlList["test"];
   const BASE_FILE_URL = "http://ds.rohest.cn/data";
-  formatAppLog("log", "at config/index.js:43", `BASE_URL`, BASE_URL);
+  formatAppLog("log", "at config/index.js:44", `BASE_URL`, BASE_URL);
   const _sfc_main$1c = {
     __name: "UploadAvatar",
     props: {
@@ -8539,7 +8540,6 @@ This will fail in production.`);
           key: "1"
         }],
         fullUrl(url2) {
-          formatAppLog("log", "at components/UploadAvatar.vue:42", url2, BASE_FILE_URL + url2);
           return BASE_FILE_URL + url2;
         }
       });
@@ -8549,7 +8549,7 @@ This will fail in production.`);
           // 默认选择一张图片
           success: function(res) {
             const tempFilePaths = res.tempFilePaths;
-            formatAppLog("log", "at components/UploadAvatar.vue:51", "选择的图片路径：", res, tempFilePaths[0]);
+            formatAppLog("log", "at components/UploadAvatar.vue:50", "选择的图片路径：", res, tempFilePaths[0]);
             uni.uploadFile({
               url: BASE_URL + "/sys/common/upload/5",
               filePath: tempFilePaths[0],
@@ -8569,7 +8569,7 @@ This will fail in production.`);
             });
           },
           fail: function(err) {
-            formatAppLog("log", "at components/UploadAvatar.vue:72", "打开相册失败", err);
+            formatAppLog("log", "at components/UploadAvatar.vue:71", "打开相册失败", err);
           }
         });
       };
@@ -8667,9 +8667,10 @@ This will fail in production.`);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col items-center" }, [
       vue.createElementVNode("view", { class: "absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]" }),
       vue.createVNode($setup["UploadAvatar"], {
+        url: $setup.info.avatar,
         class: "my-[20px]",
         onUpload: $setup.uploadImg
-      }),
+      }, null, 8, ["url"]),
       vue.createVNode(_component_up_cell_group, { border: false }, {
         default: vue.withCtx(() => [
           vue.createElementVNode("view", { class: "text-[18px] font-bold pt-[20px] px-[10px]" }, " 基本信息 "),

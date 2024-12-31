@@ -2,7 +2,7 @@
     "name" : "非羁押监管平台",
     "appid" : "__UNI__A28A5A0",
     "description" : "",
-    "versionName" : "1.0.1",
+    "versionName" : "1.0.0",
     "versionCode" : 100,
     "transformPx" : false,
     /* 5+App特有相关 */
@@ -119,9 +119,10 @@
             "disableHostCheck" : true,
             "proxy" : {
                 "/ds-service" : {
-                    "target" : "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top", //目标接口域名
-                    // "target" : "http://120.79.200.251:7999/", //目标接口域名
+                    "target" : "http://ds.rohest.cn/gateway", //目标接口域名
 
+                    // "target" : "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top", //目标接口域名
+                    // "target" : "http://120.79.200.251:7999/", //目标接口域名
                     // "target" : "http://192.168.121.15:7999", //目标接口域名
                     "changeOrigin" : true, //是否跨域
                     "secure" : false // 设置支持https协议的代理

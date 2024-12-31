@@ -39,7 +39,6 @@
 			key: '1'
 		}],
 		fullUrl(url) {
-			console.log(url,BASE_FILE_URL + url);
 			return BASE_FILE_URL + url
 		}
 	})

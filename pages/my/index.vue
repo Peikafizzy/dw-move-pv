@@ -2,7 +2,7 @@
 	<view class="flex flex-col items-center">
 		<view class="absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]">
 		</view>
-		<UploadAvatar class="my-[20px]" @upload="uploadImg" />
+		<UploadAvatar :url="info.avatar" class="my-[20px]" @upload="uploadImg" />
 		<up-cell-group :border="false">
 			<view class="text-[18px] font-bold pt-[20px] px-[10px]">
 				基本信息

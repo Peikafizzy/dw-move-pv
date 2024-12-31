@@ -21,10 +21,11 @@ export const baseUrlList = {
   test: '/ds-service',
   // #endif
   // #ifndef H5
-  // dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
-  dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
+  dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
+  // dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
   // 测试环境
-  test: 'http://120.79.200.251:7999/ds-service',
+  // test: 'http://120.79.200.251:7999/ds-service',
+  test: 'http://ds.rohest.cn/gateway/ds-service',
   // 预生产环境
   preview: 'https://iotpre.leelen.net',
   // 主线测试
