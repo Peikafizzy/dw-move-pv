@@ -24,8 +24,9 @@
 				</view>
 				<view class="flex  w-full gap-16">
 					<view class="w-[60px] h-[60px] rounded-[6px] relative">
-						<image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
-						</image>
+						<!-- <image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
+						</image> -->
+						<up-avatar :src="uni.BASE_FILE_URL+detailInfo.chargeAvatar" :size="60" shape="square"></up-avatar>
 						<u-icon name="checkmark-circle-fill" color="#55aaff" size="20"
 							class="absolute right-[-4px] z-10 top-[-4px]"></u-icon>
 					</view>
@@ -47,8 +48,9 @@
 				</view>
 				<view class="flex  w-full gap-16">
 					<view class="w-[60px] h-[60px] rounded-[6px] relative">
-						<image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
-						</image>
+						<!-- <image src="../../static/logo.png" mode="" class="w-[60px] h-[60px] rounded-[6px]">
+						</image> -->
+						<up-avatar :src="uni.BASE_FILE_URL+detailInfo.avatar" :size="60" shape="square"></up-avatar>
 						<u-icon name="checkmark-circle-fill" color="#55aaff" size="20"
 							class="absolute right-[-4px] z-10 top-[-4px]" v-if="detailInfo.callStatus=='1'"></u-icon>
 						<u-icon name="close-circle-fill" color="#f00000" size="20"

@@ -1,4 +1,7 @@
 import Http from '@/utils/request'
+import {
+	useUserStore
+} from '@/stores/modules/user'
 const http = new Http()
 const modules = import.meta.glob('./*/*.js', {
 	eager: true
@@ -41,6 +44,10 @@ for (const key in apiList) {
 			res = err
 		} finally {
 			apiLoading && uni.hideLoading()
+		}
+		if(res.retCode ==='401'){
+			const userStore = useUserStore()
+			userStore.Logout()
 		}
 		if (
 			(!apiReject ||

@@ -1,6 +1,6 @@
 <template>
 	<view class="flex flex-col items-center p-[16px]">
-		<image src="../../../static/logo.png" mode="" class="w-[100px] h-[100px] mt-[40px]"></image>
+		<image :src="state.answerIncorrectlyNum ? badImg :smileImg" mode="" class="w-[100px] h-[100px] mt-[40px]"></image>
 		<view class="text-[18px] font-bold my-[30px]" v-if="!state.answerIncorrectlyNum">
 			恭喜你，所有的题目都答对了！继续保持优秀的表现！
 		</view>
@@ -50,6 +50,8 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
+	import smileImg from '@/static/image/smile.png'
+	import badImg from '@/static/image/bad.jpg'
 	const state = reactive({
 		isSuccess: false,
 		answerId:'',

@@ -10,7 +10,8 @@
 					:style="{color: state.colorObj[item.callStatus],background:state.bgcolorObj[item.callStatus]}">
 					{{state.statusObj[item.callStatus]}}
 				</view>
-				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
+				<!-- <image :src="uni.BASE_FILE_URL+item.avatar" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image> -->
+				<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="72" shape="square" class="mr-[10px]"></up-avatar>
 				<view class="flex-1">
 					<view v-if="userStore.userInfo.type=='5'">
 						<text class="font-bold text-[18px] text-[#333]">{{item.callName}}</text>

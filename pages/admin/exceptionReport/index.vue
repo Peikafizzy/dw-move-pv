@@ -6,7 +6,8 @@
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex flex-col justify-center"
 				v-for="item in state.list">
 				<view class="flex items-center ">
-					<image src="@/static/image/1.png" mode="" class="w-[50px] h-[50px] rounded-[4px] mr-[10px]"></image>
+					<!-- <image src="@/static/image/1.png" mode="" class="w-[50px] h-[50px] rounded-[4px] mr-[10px]"></image> -->
+					<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="50" shape="square" class="mr-[10px]"></up-avatar>
 					<view class="">
 						<view>
 							<text class="font-bold text-[16px] text-[#333]">{{item.nickName}}</text>

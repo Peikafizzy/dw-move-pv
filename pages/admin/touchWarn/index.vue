@@ -5,8 +5,9 @@
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex"
 				v-for="item in state.list" :key="item" @click="toMap(item)">
 				<view class="mr-[12px] relative w-[80px]">
-					<image src="@/static/image/1.png" mode="" class="w-[50px] h-[50px] rounded-[25px] absolute"
-						:style="{left: `${index*20}px`}" v-for="(item,index) in 2"></image>
+					<!-- <image src="@/static/image/1.png" mode="" class="w-[50px] h-[50px] rounded-[25px] absolute"
+						:style="{left: `${index*20}px`}" v-for="(item,index) in 2"></image> -->
+					<up-avatar :src="state.getUrl(item)[index]" :size="50" shape="circle" class="absolute" :style="{left: `${index*20}px`}" v-for="(item,index) in 2"></up-avatar>
 				</view>
 				<view class="flex-1">
 					<view>
@@ -46,6 +47,9 @@
 		pageNum: 1,
 		nickName:'',
 		loadStatus: 'loadmore',
+		getUrl(item){
+			return [item.firstUserAvatar,item.secondUserAvatar]
+		}
 	})
 	const getList = async () => {
 		state.loadStatus = 'loading'

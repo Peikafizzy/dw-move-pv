@@ -21,6 +21,7 @@
 				</view>
 			</view>
 		</view>
+		<Empty text="暂无消息" v-if="!state.list.length" />
 		<Tabbar :type="userStore.userInfo.type"></Tabbar>
 	</view>
 </template>
@@ -34,9 +35,11 @@
 	import {
 		useUserStore
 	} from '@/stores/modules/user'
+	
 	import {
 		onShow
 	} from '@dcloudio/uni-app'
+		import Empty from '@/components/Empty'
 	const userStore = useUserStore()
 	const state = reactive({
 		messageTypeObj: {

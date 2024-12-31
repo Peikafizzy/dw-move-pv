@@ -19,7 +19,7 @@
 						</view>
 					</view>
 				</view>
-				<image src="@/static/image/1.png" mode="" class="w-[100px] h-[80px] rounded-[8px]"></image>
+				<img :src="state.fullUrl(item)"  class="w-[100px] h-[80px] rounded-[8px]"></img>
 			</view>
 			<up-loadmore :status="state.loadStatus" />
 		</scroll-view>
@@ -35,11 +35,17 @@
 	import {
 		onLoad
 	} from '@dcloudio/uni-app'
+	import defaultImg from '@/static/image/default.jpg'
 	import Empty from '@/components/Empty'
 	const state = reactive({
 		list: [],
 		pageNum: 1,
 		loadStatus: 'loadmore',
+		fullUrl(item){
+			if(item.coverPath)
+			return uni.BASE_FILE_URL +item.coverPath
+			else return defaultImg
+		}
 	})
 	const toDetail = (id) => {
 		uni.navigateTo({

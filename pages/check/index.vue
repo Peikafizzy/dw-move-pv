@@ -11,7 +11,8 @@
 					:style="{color: state.colorObj[item.responseStatus],background:state.bgcolorObj[item.responseStatus]}">
 					{{state.statusObj[item.responseStatus]}}
 				</view>
-				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
+				<!-- <image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image> -->
+				<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="72" shape="square" class="mr-[10px]"></up-avatar>
 				<view class="flex-1">
 					<view class="font-bold text-[18px] text-[#333]"
 						v-if="!item.spotCheckType&&userStore.userInfo.type=='5'">
@@ -65,7 +66,7 @@
 			})
 		else {
 			uni.navigateTo({
-				url:'/pages/map/index?type=1&id='+item.spotCheckRecordId
+				url: '/pages/map/index?type=1&id=' + item.spotCheckRecordId
 			})
 		}
 

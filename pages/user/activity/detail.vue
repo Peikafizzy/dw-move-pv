@@ -13,7 +13,8 @@
 			<up-collapse :border="false">
 				<up-collapse-item :border="false" v-for="subItem in detailInfo.taskCompletionRespList" :key="subItem">
 					<template #icon>
-						<image src="../../../static/logo.png" mode="" class="w-[50px] h-[50px] rounded-[6px]" />
+						<!-- <image src="../../../static/logo.png" mode="" class="w-[50px] h-[50px] rounded-[6px]" /> -->
+						<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="50" shape="square"></up-avatar>
 					</template>
 					<template #title>
 						<view class="flex flex-col justify-between gap-20 text-[13px] text-[#999]">
@@ -86,7 +87,7 @@
 		taskId.value = e.id
 
 	})
-	onShow(async() => {
+	onShow(async () => {
 		let api = {
 			'3': uni.Request.chargeTaskDetail,
 			'5': uni.Request.taskDetail

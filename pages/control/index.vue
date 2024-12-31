@@ -14,7 +14,8 @@
 					:style="{color: state.colorObj[item.superviseStatus],background:state.bgcolorObj[item.superviseStatus]}">
 					{{state.statusObj[item.superviseStatus]}}
 				</view>
-				<image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image>
+				<!-- <image src="@/static/image/1.png" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image> -->
+				<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="72" shape="square" class="mr-[10px]"></up-avatar>
 				<view class="">
 					<view>
 						<text class="font-bold text-[16px] text-[#333]">{{item.nickName}}</text>

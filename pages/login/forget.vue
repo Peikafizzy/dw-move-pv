@@ -15,7 +15,7 @@
 				<up-input v-model="form.smsVerifyCode" border="bottom" type="number" placeholder="请输入验证码" maxlength="6">
 					<template #suffix>
 						<up-code :seconds="60" ref="uCodeRef" @change="codeChange"></up-code>
-						<up-button plain @tap="getCode" :text="tips" type="primary" size="mini"></up-button>
+						<up-button plain @tap="getCode" :text="tips" type="primary" size="small"></up-button>
 					</template>
 				</up-input>
 			</up-form-item>
