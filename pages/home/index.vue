@@ -65,7 +65,7 @@
 				<u-icon name="close" class="absolute right-0 top-0 z-20" size="20" color="#fff"
 					@click="state.videoShow=false"></u-icon>
 				<video
-					src="https://prod-streaming-video-msn-com.akamaized.net/a8c412fa-f696-4ff2-9c76-e8ed9cdffe0f/604a87fc-e7bc-463e-8d56-cde7e661d690.mp4"></video>
+					:src="uni.BASE_FILE_URL+state.mp4Url" :show-mute-btn="true"></video>
 			</view>
 		</view>
 		<!-- 自定义tabbar -->
@@ -102,6 +102,7 @@
 		currentTime: '',
 		currentDate: '',
 		codeImg: '',
+		mp4Url: '',
 		timer: '',
 		paddingList: [],
 		menuList: []
@@ -130,7 +131,8 @@
 		}
 		const res = await api[userStore.userInfo.type]()
 		if (res.retCode == '000')
-			console.log(res.result);
+			state.mp4Url = res.result.configValue
+		console.log(1244,state.mp4Url);
 		//获取二维码
 		if (userStore.userInfo.type == '5') {
 			const res1 = await uni.Request.generateCodeToStream({

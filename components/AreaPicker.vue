@@ -40,17 +40,21 @@
 		address: '',
 		areaColumns: [],
 		async openPicker() {
-			console.log(props.suffixIcon);
+			console.log(props.value);
 			state.areaShow = true
 			const res = await uni.Request.getDistrict({
 				districtCode: 86
 			})
 			if (res.retCode == '000') {
+				let provinceCode = res.result[0].districtCode
+				if (props.value[0])
+					provinceCode = props.value[0].districtCode
+				console.log(provinceCode);
 				const {
 					retCode,
 					result
 				} = await uni.Request.getSubDistrict({
-					districtCode: res.result[0].districtCode
+					districtCode: props.value[0]?.districtCode|| res.result[0].districtCode 
 				})
 				if (retCode == '000') {
 					res.result.forEach(item => {
@@ -126,8 +130,8 @@
 		}
 	})
 	watch(() => props.value, (newVal) => {
-		if (newVal){
-			state.address = newVal.reverse().reduce((acc, cur) => {
+		if (newVal) {
+			state.address = newVal.reduce((acc, cur) => {
 				if (acc) return acc + "/" + cur.districtName;
 				else return acc + cur.districtName;
 			}, '')

@@ -126,9 +126,15 @@
 			form.callTime = moment(form.callTime1, 7)
 			const {
 				retCode,
-				result
+				retMessage
 			} = await uni.Request.createCall(form)
-			if (retCode == '000') {}
+			if (retCode == '000') {
+				uni.showToast({
+					icon: 'none',
+					title: retMessage
+				})
+				uni.navigateBack()
+			}
 		}
 	}
 	onShow(() => {

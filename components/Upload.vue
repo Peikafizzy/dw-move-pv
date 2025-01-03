@@ -16,7 +16,7 @@
 
 <script setup>
 	import {
-		ref
+		ref, watch
 	} from 'vue';
 	import {
 		BASE_URL,
@@ -69,7 +69,7 @@
 	// 删除图片
 	const deletePic = (event) => {
 		fileList.value.splice(event.index, 1);
-		emit('update:value', fileList.value[0].url)
+		emit('update:value', fileList.value)
 	};
 	const overSize = () => {
 		console.log(props.limitSize);
@@ -149,6 +149,7 @@
 			});
 		});
 	};
+	watch(()=>props.value, ()=>{})
 </script>
 
 <style scoped>

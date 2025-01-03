@@ -52,8 +52,8 @@
 					<up-input v-model="form.nickName" border="bottom" maxlength="20" placeholder="请输入姓名"></up-input>
 				</up-form-item>
 				<up-form-item label="性别" prop="sexName" borderBottom required @click="state.sexShow=true">
-					<up-input v-model="form.sexName" border="bottom" placeholder="请选择性别"
-						suffixIcon="arrow-right"></up-input>
+					<up-input v-model="form.sexName" border="bottom" placeholder="请选择性别" style="pointer-events: none;"
+						readonly suffixIcon="arrow-right"></up-input>
 				</up-form-item>
 				<up-form-item label="身份证号" prop="idNumber" borderBottom required>
 					<up-input v-model="form.idNumber" border="bottom" type="number" maxlength="18"
@@ -62,7 +62,7 @@
 				<up-form-item label="居住地点" prop="address" borderBottom required>
 					<AreaPicker v-model:value="form.address" />
 				</up-form-item>
-				<up-form-item label="人脸采集" prop="sexName" borderBottom required labelPosition="left">
+				<up-form-item label="人脸采集" prop="faceAddress" borderBottom required labelPosition="left">
 					<view class="text-[#00aaff]" @click="enterH5FaceVerify" v-if="!form.faceAddress">
 						开始录入
 					</view>
@@ -104,7 +104,9 @@
 		ref,
 		computed
 	} from 'vue';
+	// #ifndef H5
 	const h5FaceVerifyPlugin = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
+	// #endif
 	const formRef = ref(null); //登录
 	const form = reactive({
 		userPhone: '',
@@ -163,7 +165,7 @@
 				},
 				{
 					type: 'string',
-					message: '密码不正确',
+					message: '密码长度8位须包含数字、字母、字符组合',
 					pattern: matchPassword,
 					trigger: ['blur', 'change'],
 				},
@@ -178,6 +180,12 @@
 				type: 'string',
 				required: true,
 				message: '请选择性别',
+				trigger: ['blur', 'change'],
+			}, ],
+			faceAddress: [{
+				type: 'string',
+				required: true,
+				message: '请录入人脸',
 				trigger: ['blur', 'change'],
 			}, ],
 			idNumber: [{
@@ -258,11 +266,11 @@
 			}, result => {
 				console.log(result, "H5刷脸后跳转到thirdurl所在h5页面的回调");
 				h5FaceVerifyPlugin.destroyH5Activity(null); //调用关闭插件的webView.
-				 uni.Request.queryFacialVerificationResults({
+				uni.Request.queryFacialVerificationResults({
 					userPhone: form.userPhone,
 					orderNo: orderNo,
 					getFile: '2'
-				}).then(res=>{
+				}).then(res => {
 					form.faceAddress = res.result
 					console.log(res);
 				})
@@ -276,21 +284,24 @@
 		}
 	}
 	const onSubmit = async () => {
+		console.log(form);
 		const valid = await formRef.value.validate();
 		if (valid) {
-			form.provinceCode = form.address[0].districtCode
+			form.provinceCode = form.address[2].districtCode
 			form.cityCode = form.address[1].districtCode
-			form.areaCode = form.address[2].districtCode
+			form.areaCode = form.address[0].districtCode
 			const res = await uni.Request.register({
 				...form
 			})
-			uni.reLaunch({
-				url: '/pages/login/index'
-			})
-			uni.showToast({
-				title: '注册成功',
-				icon: 'none'
-			})
+			if (res.retCode === '000') {
+				uni.reLaunch({
+					url: '/pages/login/index'
+				})
+				uni.showToast({
+					title: '注册成功',
+					icon: 'none'
+				})
+			}
 		}
 	}
 	const tips = ref('');

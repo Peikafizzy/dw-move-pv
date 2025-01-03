@@ -44,10 +44,10 @@
 	const dateRef = ref('')
 	const form = reactive({
 		title: '',
-		taskDetail: null,
+		taskDetail: undefined,
 		deadline1: null,
 		score: undefined,
-		receiveIds: [],
+		receiveIds: undefined,
 	})
 	const state = reactive({
 		userList: [],

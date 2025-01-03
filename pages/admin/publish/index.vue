@@ -7,8 +7,8 @@
 				class="relative flex-1 text-[#666]  bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
 				v-for="item in state.list" :key="item" @click="toDetail(item.taskId)">
 				<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]"
-					:style="{color: state.colorObj[item.type],background:state.bgcolorObj[item.type]}">
-					{{state.statusObj[item.type]}}
+					:style="{color: state.colorObj[item.taskStatus],background:state.bgcolorObj[item.taskStatus]}">
+					{{state.statusObj[item.taskStatus]}}
 				</view>
 				<view class="font-bold text-[18px] text-[#333]">
 					{{item.title}}
