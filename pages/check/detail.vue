@@ -66,7 +66,7 @@
 		},
 		toMap() {
 			uni.navigateTo({
-				url: '/pages/map/index'
+				url: `/pages/map/index?longitude=${detailInfo.value.positionX}&latitude=${detailInfo.value.positionY}`
 			})
 		}
 	})
