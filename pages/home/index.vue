@@ -58,7 +58,7 @@
 		</view>
 		<!-- 视频 -->
 		<view class="fixed right-[10px] bottom-[100px]">
-			<u-icon name="question-circle-fill" size="36" @click="state.videoShow=true"></u-icon>
+			<u-icon name="question-circle-fill" size="36" @click="playMp4"></u-icon>
 		</view>
 		<view class="overlay" v-if="state.videoShow" @click="state.videoShow=false">
 			<view class="relative font-bold ">
@@ -114,6 +114,14 @@
 	const onJump = (path) => {
 		uni.navigateTo({
 			url: path
+		})
+	}
+	const playMp4 = () =>{
+		if(state.mp4Url)
+		state.videoShow=true
+		else uni.showToast({
+			icon:'none',
+			title:'暂无操作视频'
 		})
 	}
 	const init = async () => {

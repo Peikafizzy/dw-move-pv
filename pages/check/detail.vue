@@ -11,8 +11,8 @@
 						<view class="">
 							{{detailInfo.address}}
 						</view>
-						<view class="text-[#0055ff] font-normal">
-							<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap" v-if="detailInfo.positionX"></u-icon>
+						<view class="text-[#0055ff] font-normal" v-if="detailInfo.positionX">
+							<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap" ></u-icon>
 						</view>
 					</view>
 				</template>

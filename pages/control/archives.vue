@@ -3,7 +3,7 @@
 		<view class="absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]">
 		</view>
 		<view class="my-[30px]">
-			<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="60" shape="circle"></up-avatar>
+			<up-avatar :src="uni.BASE_FILE_URL+info.avatar" :size="60" shape="circle"></up-avatar>
 		</view>
 		<up-cell-group :border="false">
 			<view class="text-[18px] font-bold pt-[20px] px-[10px]">

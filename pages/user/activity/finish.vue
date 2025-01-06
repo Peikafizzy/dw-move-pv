@@ -71,7 +71,7 @@
 		if (vaild) {
 			form.picList.forEach(item => {
 				form.fileList.push({
-					fileType: 0,
+					fileType: 1,
 					filePath: item
 				})
 			})

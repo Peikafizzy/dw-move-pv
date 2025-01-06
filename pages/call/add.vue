@@ -121,6 +121,7 @@
 		}],
 	})
 	const onSubmit = async () => {
+		console.log(form);
 		const valid = await formRef.value.validate();
 		if (valid) {
 			form.callTime = moment(form.callTime1, 7)

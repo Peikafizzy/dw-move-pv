@@ -13,7 +13,7 @@
 			</template>
 		</up-navbar>
 		<view>
-			<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false"
+			<up-search placeholder="取保候审人姓名" maxlength="20" v-model="state.nickName" :showAction="false"
 				class="pt-[10px] px-[10px]" @search="onSearch(state.nickName)"></up-search>
 			<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 				<view

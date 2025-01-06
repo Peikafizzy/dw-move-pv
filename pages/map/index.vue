@@ -141,8 +141,9 @@
 				let data = userStore.mapDetail
 				res = data.streetNumber.location.split(',')
 			} else {
-				res = e
+				res = [e.longitude,e.latitude]
 			}
+			console.log(e,333);
 			map.latitude = res[1]
 			map.longitude = res[0]
 			map.marker = [{

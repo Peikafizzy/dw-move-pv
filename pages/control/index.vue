@@ -1,7 +1,7 @@
 <template>
 	<view class="">
 		<view class="flex items-center">
-			<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false" class="pt-[10px] px-[10px]"
+			<up-search placeholder="取保候审人姓名" v-model="state.nickName" maxlength="20" :showAction="false" class="pt-[10px] px-[10px]"
 				@search="onSearch"></up-search>
 			<up-icon name="scan" size="30" @click="state.toScan"></up-icon>
 		</view>

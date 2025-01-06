@@ -29,7 +29,7 @@
 							{{item.createTime}}
 						</view>
 						<view class="my-[10px]">
-							发起人：{{item.callName}}
+							发起人：{{item.callName+(item.job?' (检察官)':' (民警)')}}
 						</view>
 						<view class="my-[10px]">
 							传唤时间：{{item.callTime}}
@@ -58,7 +58,7 @@
 		ref
 	} from 'vue';
 	import {
-		onReady
+		onShow
 	} from '@dcloudio/uni-app'
 	import Empty from '@/components/Empty'
 	const navRef = ref('')
@@ -127,7 +127,9 @@
 
 	}
 
-	onReady(() => {
+	onShow(() => {
+		state.list = []
+		state.pageNum = 1
 		getList()
 		// setTimeout(() => {
 		// }, 500)

@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-search placeholder="取保候审人姓名" v-model="state.appealName" :showAction="false" class="pt-[10px] px-[10px]"
+		<up-search placeholder="取保候审人姓名" v-model="state.appealName" maxlength="20" :showAction="false" class="pt-[10px] px-[10px]"
 			v-if="userStore.userInfo.type=='3'" @search="onSearch"></up-search>
 		<Empty text="暂无申诉记录" v-if="false" />
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">

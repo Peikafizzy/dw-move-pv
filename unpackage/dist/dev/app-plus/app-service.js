@@ -34,7 +34,6 @@ if (uni.restoreGlobal) {
   const ON_SHOW = "onShow";
   const ON_HIDE = "onHide";
   const ON_LOAD = "onLoad";
-  const ON_READY = "onReady";
   function requireNativePlugin(name) {
     return weex.requireModule(name);
   }
@@ -54,7 +53,6 @@ if (uni.restoreGlobal) {
   const onShow = /* @__PURE__ */ createHook(ON_SHOW);
   const onHide = /* @__PURE__ */ createHook(ON_HIDE);
   const onLoad = /* @__PURE__ */ createHook(ON_LOAD);
-  const onReady = /* @__PURE__ */ createHook(ON_READY);
   var isVue2 = false;
   function set$1(target, key, val) {
     if (Array.isArray(target)) {
@@ -4678,7 +4676,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_1$b = /* @__PURE__ */ _export_sfc(_sfc_main$1w, [["render", _sfc_render$1v], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
+  const __easycom_1$a = /* @__PURE__ */ _export_sfc(_sfc_main$1w, [["render", _sfc_render$1v], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
   const props$B = defineMixin({
     props: {
       // 文字颜色
@@ -4755,7 +4753,7 @@ This will fail in production.`);
       /* TEXT, STYLE */
     );
   }
-  const __easycom_1$a = /* @__PURE__ */ _export_sfc(_sfc_main$1v, [["render", _sfc_render$1u], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
+  const __easycom_1$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1v, [["render", _sfc_render$1u], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
   const props$A = defineMixin({
     props: {
       // 主题颜色
@@ -4983,8 +4981,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1t(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_u_link = resolveEasycom(vue.resolveDynamicComponent("u-link"), __easycom_1$a);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_u_link = resolveEasycom(vue.resolveDynamicComponent("u-link"), __easycom_1$9);
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5071,7 +5069,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1u, [["render", _sfc_render$1t], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
+  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1u, [["render", _sfc_render$1t], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
   const props$z = defineMixin({
     props: {
       // 头像图片路径(不能为相对路径)
@@ -5226,8 +5224,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1s(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$9);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$8);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5384,7 +5382,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1r(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5429,7 +5427,7 @@ This will fail in production.`);
       /* STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_2$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["render", _sfc_render$1r], ["__scopeId", "data-v-8dd5928e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-empty/u-empty.vue"]]);
+  const __easycom_2$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["render", _sfc_render$1r], ["__scopeId", "data-v-8dd5928e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-empty/u-empty.vue"]]);
   var commonjsGlobal = typeof globalThis !== "undefined" ? globalThis : typeof window !== "undefined" ? window : typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : {};
   function getDefaultExportFromCjs(x) {
     return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, "default") ? x["default"] : x;
@@ -5892,7 +5890,7 @@ This will fail in production.`);
       /* TEXT, CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["render", _sfc_render$1q], ["__scopeId", "data-v-06cca9b7"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-badge/u-badge.vue"]]);
+  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["render", _sfc_render$1q], ["__scopeId", "data-v-06cca9b7"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-badge/u-badge.vue"]]);
   const props$w = defineMixin({
     props: {
       // item标签的名称，作为与u-tabbar的value参数匹配的标识符
@@ -5980,8 +5978,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1p(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_u_badge = resolveEasycom(vue.resolveDynamicComponent("u-badge"), __easycom_1$8);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_u_badge = resolveEasycom(vue.resolveDynamicComponent("u-badge"), __easycom_1$7);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -6033,7 +6031,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_8 = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$1p], ["__scopeId", "data-v-e01cdc2c"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar-item/u-tabbar-item.vue"]]);
+  const __easycom_9 = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$1p], ["__scopeId", "data-v-e01cdc2c"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar-item/u-tabbar-item.vue"]]);
   const props$v = defineMixin({
     props: {}
   });
@@ -6199,7 +6197,7 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const __easycom_9 = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$1n], ["__scopeId", "data-v-b9276d10"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar/u-tabbar.vue"]]);
+  const __easycom_10 = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$1n], ["__scopeId", "data-v-b9276d10"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar/u-tabbar.vue"]]);
   const useGlobalStore = defineStore({
     id: "geeker-global",
     // 修改默认值之后，需清除 localStorage 数据
@@ -6332,8 +6330,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1m(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_tabbar_item = resolveEasycom(vue.resolveDynamicComponent("up-tabbar-item"), __easycom_8);
-    const _component_up_tabbar = resolveEasycom(vue.resolveDynamicComponent("up-tabbar"), __easycom_9);
+    const _component_up_tabbar_item = resolveEasycom(vue.resolveDynamicComponent("up-tabbar-item"), __easycom_9);
+    const _component_up_tabbar = resolveEasycom(vue.resolveDynamicComponent("up-tabbar"), __easycom_10);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(_component_up_tabbar, {
         value: $setup.globalStore.selectTab,
@@ -6386,6 +6384,15 @@ This will fail in production.`);
           url: path
         });
       };
+      const playMp4 = () => {
+        if (state.mp4Url)
+          state.videoShow = true;
+        else
+          uni.showToast({
+            icon: "none",
+            title: "暂无操作视频"
+          });
+      };
       const init = async () => {
         const {
           retCode,
@@ -6400,7 +6407,7 @@ This will fail in production.`);
         const res = await api[userStore.userInfo.type]();
         if (res.retCode == "000")
           state.mp4Url = res.result.configValue;
-        formatAppLog("log", "at pages/home/index.vue:135", 1244, state.mp4Url);
+        formatAppLog("log", "at pages/home/index.vue:143", 1244, state.mp4Url);
         if (userStore.userInfo.type == "5") {
           const res1 = await uni.Request.generateCodeToStream({
             apiFile: 111
@@ -6447,7 +6454,7 @@ This will fail in production.`);
         init();
         getInfo();
       });
-      const __returned__ = { userStore, state, fullIcon, onJump, init, getInfo, getNowTime, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
+      const __returned__ = { userStore, state, fullIcon, onJump, playMp4, init, getInfo, getNowTime, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
         return useUserStore;
       }, get onLoad() {
         return onLoad;
@@ -6472,9 +6479,9 @@ This will fail in production.`);
   };
   function _sfc_render$1l(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$4);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col" }, [
       vue.createElementVNode("view", { class: "absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]" }),
       vue.createElementVNode("view", { class: "p-[16px]" }, [
@@ -6600,13 +6607,13 @@ This will fail in production.`);
         vue.createVNode(_component_u_icon, {
           name: "question-circle-fill",
           size: "36",
-          onClick: _cache[0] || (_cache[0] = ($event) => $setup.state.videoShow = true)
+          onClick: $setup.playMp4
         })
       ]),
       $setup.state.videoShow ? (vue.openBlock(), vue.createElementBlock("view", {
         key: 0,
         class: "overlay",
-        onClick: _cache[2] || (_cache[2] = ($event) => $setup.state.videoShow = false)
+        onClick: _cache[1] || (_cache[1] = ($event) => $setup.state.videoShow = false)
       }, [
         vue.createElementVNode("view", { class: "relative font-bold" }, [
           vue.createVNode(_component_u_icon, {
@@ -6614,7 +6621,7 @@ This will fail in production.`);
             class: "absolute right-0 top-0 z-20",
             size: "20",
             color: "#fff",
-            onClick: _cache[1] || (_cache[1] = ($event) => $setup.state.videoShow = false)
+            onClick: _cache[0] || (_cache[0] = ($event) => $setup.state.videoShow = false)
           }),
           vue.createElementVNode("video", {
             src: _ctx.uni.BASE_FILE_URL + $setup.state.mp4Url,
@@ -6838,7 +6845,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1j(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
     return vue.openBlock(), vue.createElementBlock("view", {
       class: vue.normalizeClass(["u-cell", [_ctx.customClass]]),
@@ -6941,7 +6948,7 @@ This will fail in production.`);
       _ctx.border ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true)
     ], 14, ["hover-class"]);
   }
-  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
+  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
   const props$r = defineMixin({
     props: {
       // 分组标题
@@ -6995,7 +7002,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_2$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$1i], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
+  const __easycom_2$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$1i], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
   const props$q = defineMixin({
     props: {
       // 是否显示组件
@@ -7290,7 +7297,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$1h], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
+  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$1h], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
   const props$p = defineMixin({
     props: {
       // 是否细边框
@@ -7597,8 +7604,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$1g(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$5);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock("button", {
       "hover-start-time": Number(_ctx.hoverStartTime),
       "hover-stay-time": Number(_ctx.hoverStayTime),
@@ -8122,7 +8129,7 @@ This will fail in production.`);
   function _sfc_render$1c(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_overlay = resolveEasycom(vue.resolveDynamicComponent("u-overlay"), __easycom_0$6);
     const _component_u_status_bar = resolveEasycom(vue.resolveDynamicComponent("u-status-bar"), __easycom_0$5);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_safe_bottom = resolveEasycom(vue.resolveDynamicComponent("u-safe-bottom"), __easycom_3$2);
     const _component_u_transition = resolveEasycom(vue.resolveDynamicComponent("u-transition"), __easycom_4$3);
     return vue.openBlock(), vue.createElementBlock(
@@ -8193,7 +8200,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$1c], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
+  const __easycom_2$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$1c], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
   const props$k = defineMixin({
     props: {
       // 是否展示modal
@@ -8329,8 +8336,8 @@ This will fail in production.`);
   };
   function _sfc_render$1b(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
-    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
-    const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$2);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$5);
+    const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$3);
     return vue.openBlock(), vue.createBlock(_component_u_popup, {
       mode: "center",
       zoom: _ctx.zoom,
@@ -8614,10 +8621,7 @@ This will fail in production.`);
         return type2 == userStore.userInfo.type;
       };
       const uploadImg = async (url2) => {
-        const {
-          retCode,
-          retMessage
-        } = await uni.Request.updateUser({
+        const { retCode, retMessage } = await uni.Request.updateUser({
           avatar: url2
         });
         if (retCode == "000") {
@@ -8635,13 +8639,11 @@ This will fail in production.`);
         }
       };
       onLoad(async () => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.getUserDetail();
+        const { retCode, result } = await uni.Request.getUserDetail();
         if (retCode == "000") {
           info.value = result;
         }
+        formatAppLog("log", "at pages/my/index.vue:158", result);
       });
       const __returned__ = { globalStore, userStore, info, show, changePhone, cellAuth, uploadImg, logout, reactive: vue.reactive, ref: vue.ref, computed: vue.computed, get useUserStore() {
         return useUserStore;
@@ -8659,8 +8661,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$19(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$7);
-    const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$3);
+    const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$6);
+    const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$4);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     const _component_up_modal = resolveEasycom(vue.resolveDynamicComponent("up-modal"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col items-center" }, [
@@ -8764,10 +8766,10 @@ This will fail in production.`);
             key: 8,
             size: "large",
             title: "活动/禁止区域",
-            value: $setup.info.userPhone,
+            value: "",
             border: false,
             isLink: ""
-          }, null, 8, ["value"])) : vue.createCommentVNode("v-if", true)
+          })) : vue.createCommentVNode("v-if", true)
         ]),
         _: 1
         /* STABLE */
@@ -9173,7 +9175,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$18(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -9395,7 +9397,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$17(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
     return vue.openBlock(), vue.createElementBlock(
       "view",
@@ -9503,7 +9505,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$17], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
+  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$17], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
   const props$h = defineMixin({
     props: {
       // 倒计时总秒数
@@ -9633,7 +9635,7 @@ This will fail in production.`);
       vue.createCommentVNode(" 此组件功能由js完成，无需写html逻辑 ")
     ]);
   }
-  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$16], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
+  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$16], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
   const props$g = defineMixin({
     props: {
       // 当前form的需要验证字段的集合
@@ -11067,12 +11069,12 @@ This will fail in production.`);
   };
   function _sfc_render$13(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$1);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
-    const _component_up_loading_icon = resolveEasycom(vue.resolveDynamicComponent("up-loading-icon"), __easycom_1$6);
+    const _component_up_loading_icon = resolveEasycom(vue.resolveDynamicComponent("up-loading-icon"), __easycom_1$5);
     const _component_up_line_progress = resolveEasycom(vue.resolveDynamicComponent("up-line-progress"), __easycom_7);
     return vue.openBlock(), vue.createElementBlock("view", { class: "text-center p-[40px]" }, [
       vue.createElementVNode("view", { class: "" }, [
@@ -11423,8 +11425,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$12(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$9);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$8);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -11540,7 +11542,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_3$1 = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["render", _sfc_render$12], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
+  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["render", _sfc_render$12], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
   const props$d = defineMixin({
     props: {
       // 排列方向
@@ -11632,7 +11634,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["render", _sfc_render$11], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
+  const __easycom_5$1 = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["render", _sfc_render$11], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
   const props$c = defineMixin({
     props: {
       // 是否展示工具条
@@ -12033,8 +12035,8 @@ This will fail in production.`);
   };
   function _sfc_render$$(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_toolbar = resolveEasycom(vue.resolveDynamicComponent("u-toolbar"), __easycom_0$3);
-    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
-    const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$2);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$5);
+    const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-picker-warrper" }, [
       _ctx.hasInput ? (vue.openBlock(), vue.createElementBlock("view", {
         key: 0,
@@ -12137,7 +12139,7 @@ This will fail in production.`);
       }, 8, ["show", "mode", "onClose"])
     ]);
   }
-  const __easycom_5$1 = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$$], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
+  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$$], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
   const _sfc_main$$ = {
     __name: "AreaPicker",
     props: {
@@ -12280,7 +12282,7 @@ This will fail in production.`);
   };
   function _sfc_render$_(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5$1);
+    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5);
     return vue.openBlock(), vue.createElementBlock("view", {
       class: "flex-1",
       onClick: _cache[2] || (_cache[2] = (...args) => $setup.state.openPicker && $setup.state.openPicker(...args))
@@ -12555,15 +12557,15 @@ This will fail in production.`);
     }
   };
   function _sfc_render$Z(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_3$1);
-    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_4$1);
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
-    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$1);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
-    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5$1);
+    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "py-[20px] px-[40px]" }, [
       vue.createElementVNode("view", { class: "mb-[20px]" }, [
         vue.createVNode(_component_up_steps, {
@@ -13026,13 +13028,13 @@ This will fail in production.`);
     }
   };
   function _sfc_render$Y(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_3$1);
-    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_4$1);
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
-    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$1);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "py-[20px] px-[40px]" }, [
       vue.createElementVNode("view", { class: "mb-[20px]" }, [
@@ -13333,8 +13335,8 @@ This will fail in production.`);
   };
   function _sfc_render$X(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
-    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$1);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "px-[20px] mt-[40px]" }, [
@@ -13654,7 +13656,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$W(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -13889,7 +13891,7 @@ This will fail in production.`);
   };
   function _sfc_render$V(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
-    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$5);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -13957,7 +13959,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$W, [["render", _sfc_render$V], ["__scopeId", "data-v-4ccc1478"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loadmore/u-loadmore.vue"]]);
+  const __easycom_1$3 = /* @__PURE__ */ _export_sfc(_sfc_main$W, [["render", _sfc_render$V], ["__scopeId", "data-v-4ccc1478"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loadmore/u-loadmore.vue"]]);
   const _sfc_main$V = {
     __name: "Empty",
     props: {
@@ -13979,7 +13981,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$U(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$4);
+    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex justify-center items-center" }, [
       vue.createVNode(_component_up_empty, {
         mode: $props.mode,
@@ -14097,15 +14099,16 @@ This will fail in production.`);
   };
   function _sfc_render$T(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createElementVNode("view", { class: "flex items-center" }, [
         vue.createVNode(_component_up_search, {
           placeholder: "取保候审人姓名",
           modelValue: $setup.state.nickName,
           "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.nickName = $event),
+          maxlength: "20",
           showAction: false,
           class: "pt-[10px] px-[10px]",
           onSearch: $setup.onSearch
@@ -14252,14 +14255,14 @@ This will fail in production.`);
   };
   function _sfc_render$S(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$7);
-    const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$3);
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
+    const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$6);
+    const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$4);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col items-center" }, [
       vue.createElementVNode("view", { class: "absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]" }),
       vue.createElementVNode("view", { class: "my-[30px]" }, [
         vue.createVNode(_component_up_avatar, {
-          src: _ctx.uni.BASE_FILE_URL + _ctx.item.avatar,
+          src: _ctx.uni.BASE_FILE_URL + $setup.info.avatar,
           size: 60,
           shape: "circle"
         }, null, 8, ["src"])
@@ -14549,7 +14552,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$Q(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       (vue.openBlock(true), vue.createElementBlock(
         vue.Fragment,
@@ -14674,7 +14677,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$P(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
@@ -14855,8 +14858,9 @@ This will fail in production.`);
             let data = userStore.mapDetail;
             res = data.streetNumber.location.split(",");
           } else {
-            res = e;
+            res = [e.longitude, e.latitude];
           }
+          formatAppLog("log", "at pages/map/index.vue:146", e, 333);
           map.latitude = res[1];
           map.longitude = res[0];
           map.marker = [{
@@ -15041,9 +15045,9 @@ This will fail in production.`);
     }
   };
   function _sfc_render$N(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_3$1);
-    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_4$1);
-    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$4);
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
+    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createCommentVNode(' <up-navbar title="每日签到" placeholder="">\r\n			<template #left>\r\n				<view class="u-nav-slot flex">\r\n					<up-icon name="arrow-left" size="19" @click="back"></up-icon>\r\n				</view>\r\n			</template>\r\n			<template #right>\r\n				<view class="text-[#55aaff]" @click="toRecord">\r\n					签到记录\r\n				</view>\r\n			</template>\r\n		</up-navbar> '),
@@ -16038,7 +16042,7 @@ This will fail in production.`);
   };
   function _sfc_render$M(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_u_picker = resolveEasycom(vue.resolveDynamicComponent("u-picker"), __easycom_5$1);
+    const _component_u_picker = resolveEasycom(vue.resolveDynamicComponent("u-picker"), __easycom_5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-datetime-picker" }, [
       _ctx.hasInput ? (vue.openBlock(), vue.createElementBlock("view", {
         key: 0,
@@ -16088,7 +16092,7 @@ This will fail in production.`);
       }, 8, ["show", "popupMode", "closeOnClickOverlay", "columns", "title", "itemHeight", "showToolbar", "visibleItemCount", "defaultIndex", "cancelText", "confirmText", "cancelColor", "confirmColor", "toolbarRightSlot", "onClose", "onCancel", "onConfirm", "onChange"])
     ]);
   }
-  const __easycom_3 = /* @__PURE__ */ _export_sfc(_sfc_main$N, [["render", _sfc_render$M], ["__scopeId", "data-v-e7a0f1eb"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker.vue"]]);
+  const __easycom_3$1 = /* @__PURE__ */ _export_sfc(_sfc_main$N, [["render", _sfc_render$M], ["__scopeId", "data-v-e7a0f1eb"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker.vue"]]);
   const props$7 = defineMixin({
     props: {
       // 吸顶容器到顶部某个距离的时候，进行吸顶，在H5平台，NavigationBar为44px
@@ -16279,7 +16283,7 @@ This will fail in production.`);
       )
     ], 12, ["id"]);
   }
-  const __easycom_1$3 = /* @__PURE__ */ _export_sfc(_sfc_main$M, [["render", _sfc_render$L], ["__scopeId", "data-v-8b303089"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-sticky/u-sticky.vue"]]);
+  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$M, [["render", _sfc_render$L], ["__scopeId", "data-v-8b303089"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-sticky/u-sticky.vue"]]);
   const props$6 = defineMixin({
     props: {
       // 标题
@@ -16438,8 +16442,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$K(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_u_cell = resolveEasycom(vue.resolveDynamicComponent("u-cell"), __easycom_1$7);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_u_cell = resolveEasycom(vue.resolveDynamicComponent("u-cell"), __easycom_1$6);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-collapse-item" }, [
       vue.createVNode(_component_u_cell, {
@@ -16520,7 +16524,7 @@ This will fail in production.`);
       $data.parentData.border ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const __easycom_4 = /* @__PURE__ */ _export_sfc(_sfc_main$L, [["render", _sfc_render$K], ["__scopeId", "data-v-82f3baf9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-collapse-item/u-collapse-item.vue"]]);
+  const __easycom_3 = /* @__PURE__ */ _export_sfc(_sfc_main$L, [["render", _sfc_render$K], ["__scopeId", "data-v-82f3baf9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-collapse-item/u-collapse-item.vue"]]);
   const props$5 = defineMixin({
     props: {
       // 当前展开面板的name，非手风琴模式：[<string | number>]，手风琴模式：string | number
@@ -16606,7 +16610,7 @@ This will fail in production.`);
       vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
     ]);
   }
-  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$K, [["render", _sfc_render$J], ["__scopeId", "data-v-90f85a74"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-collapse/u-collapse.vue"]]);
+  const __easycom_4 = /* @__PURE__ */ _export_sfc(_sfc_main$K, [["render", _sfc_render$J], ["__scopeId", "data-v-90f85a74"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-collapse/u-collapse.vue"]]);
   const _sfc_main$J = {
     __name: "index",
     setup(__props, { expose: __expose }) {
@@ -16614,9 +16618,12 @@ This will fail in production.`);
       const userStore = useUserStore();
       const searchFrom = vue.reactive({
         signStartTime1: null,
+        nickName: "",
         signEndTime1: null,
         signStartTime: void 0,
-        signEndTime: void 0
+        signEndTime: void 0,
+        date1: /* @__PURE__ */ new Date(),
+        date: moment(/* @__PURE__ */ new Date(), 2)
       });
       const dateRef = vue.ref("");
       const dateRef1 = vue.ref("");
@@ -16626,28 +16633,28 @@ This will fail in production.`);
         list: [],
         loadStatus: "loadmore",
         exceptionTypeObj: {
-          "0": "定位异常"
+          0: "定位异常"
         },
         appealStatusObj: {
-          "0": "待处理",
-          "1": "已同意",
-          "2": "已拒绝"
+          0: "待处理",
+          1: "已同意",
+          2: "已拒绝"
         },
         list: [],
         colorObj: {
-          "0": "#f00",
-          "2": "#ffaa00",
-          "1": "#0055ff"
+          0: "#f00",
+          2: "#ffaa00",
+          1: "#0055ff"
         },
         bgcolorObj: {
-          "0": "rgb(255,245,244)",
-          "2": "rgb(248,225,198)",
-          "1": "rgb(225,230,254)"
+          0: "rgb(255,245,244)",
+          2: "rgb(248,225,198)",
+          1: "rgb(225,230,254)"
         },
         statusObj: {
-          "0": "未签到",
-          "2": "位置异常",
-          "1": "已签到"
+          0: "未签到",
+          2: "位置异常",
+          1: "已签到"
         },
         fullName(item, index2) {
           let arr = ["一", "二", "三", "四", "五", "六", "七", "八", "九"];
@@ -16667,10 +16674,19 @@ This will fail in production.`);
         onSearch() {
           state.pageNum = 1;
           state.list = [];
+          if (searchFrom.signEndTime1 > searchFrom.signStartTime1) {
+            uni.showToast({
+              icon: "none",
+              title: "结束时间不能早于开始时间"
+            });
+            searchFrom.signEndTime1 = void 0;
+          }
           if (searchFrom.signStartTime1)
             searchFrom.signStartTime = moment(searchFrom.signStartTime1, 2);
           if (searchFrom.signEndTime1)
             searchFrom.signEndTime = moment(searchFrom.signEndTime1, 2);
+          if (searchFrom.date1)
+            searchFrom.date = moment(searchFrom.date1, 2);
           getList();
         }
       });
@@ -16682,16 +16698,15 @@ This will fail in production.`);
         var _a;
         state.loadStatus = "loading";
         let api = {
-          "0": uni.Request.listSignPage,
-          "1": uni.Request.listSignAppealPage
+          0: uni.Request.listSignPage,
+          1: uni.Request.listSignAppealPage
         };
-        const {
-          retCode,
-          result
-        } = await api[state.selectTab]({
+        const { retCode, result } = await api[state.selectTab]({
           // ...searchFrom,
           signEndTime: searchFrom.signEndTime || void 0,
           signStartTime: searchFrom.signStartTime || void 0,
+          date: searchFrom.date || void 0,
+          nickName: searchFrom.nickName,
           pageSize: "6",
           pageNumber: state.pageNum
         });
@@ -16740,16 +16755,17 @@ This will fail in production.`);
     }
   };
   function _sfc_render$I(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3);
-    const _component_up_sticky = resolveEasycom(vue.resolveDynamicComponent("up-sticky"), __easycom_1$3);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_3$1);
-    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_4$1);
-    const _component_up_collapse_item = resolveEasycom(vue.resolveDynamicComponent("up-collapse-item"), __easycom_4);
-    const _component_up_collapse = resolveEasycom(vue.resolveDynamicComponent("up-collapse"), __easycom_5);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
-    const _component_up_tabbar_item = resolveEasycom(vue.resolveDynamicComponent("up-tabbar-item"), __easycom_8);
-    const _component_up_tabbar = resolveEasycom(vue.resolveDynamicComponent("up-tabbar"), __easycom_9);
+    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
+    const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
+    const _component_up_sticky = resolveEasycom(vue.resolveDynamicComponent("up-sticky"), __easycom_2$1);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
+    const _component_up_collapse_item = resolveEasycom(vue.resolveDynamicComponent("up-collapse-item"), __easycom_3);
+    const _component_up_collapse = resolveEasycom(vue.resolveDynamicComponent("up-collapse"), __easycom_4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
+    const _component_up_tabbar_item = resolveEasycom(vue.resolveDynamicComponent("up-tabbar-item"), __easycom_9);
+    const _component_up_tabbar = resolveEasycom(vue.resolveDynamicComponent("up-tabbar"), __easycom_10);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.selectTab == "0" ? (vue.openBlock(), vue.createElementBlock(
         vue.Fragment,
@@ -16757,7 +16773,10 @@ This will fail in production.`);
         [
           vue.createVNode(_component_up_sticky, null, {
             default: vue.withCtx(() => [
-              vue.createElementVNode("view", { class: "flex gap-10 py-[4px] px-[10px] bg-white" }, [
+              $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", {
+                key: 0,
+                class: "flex gap-10 py-[4px] px-[10px] bg-white"
+              }, [
                 vue.createVNode(_component_up_datetime_picker, {
                   hasInput: "",
                   modelValue: $setup.searchFrom.signStartTime1,
@@ -16777,10 +16796,39 @@ This will fail in production.`);
                   mode: "date",
                   ref: "dateRef1",
                   placeholder: "结束时间",
-                  onConfirm: $setup.state.onSearch,
-                  onClick: _cache[3] || (_cache[3] = ($event) => $setup.state.setDefault($setup.searchFrom.signEndTime1, 1))
-                }, null, 8, ["modelValue", "onConfirm"])
-              ])
+                  onConfirm: _cache[3] || (_cache[3] = ($event) => $setup.state.onSearch(1)),
+                  onClick: _cache[4] || (_cache[4] = ($event) => $setup.state.setDefault($setup.searchFrom.signEndTime1, 1))
+                }, null, 8, ["modelValue"])
+              ])) : vue.createCommentVNode("v-if", true),
+              $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createElementBlock(
+                vue.Fragment,
+                { key: 1 },
+                [
+                  vue.createVNode(_component_up_search, {
+                    placeholder: "取保候审人姓名",
+                    modelValue: $setup.state.nickName,
+                    "onUpdate:modelValue": _cache[5] || (_cache[5] = ($event) => $setup.state.nickName = $event),
+                    maxlength: "20",
+                    showAction: false,
+                    class: "pt-[10px] px-[10px]",
+                    onSearch: _cache[6] || (_cache[6] = ($event) => _ctx.onSearch())
+                  }, null, 8, ["modelValue"]),
+                  vue.createVNode(_component_up_datetime_picker, {
+                    hasInput: "",
+                    modelValue: $setup.searchFrom.date1,
+                    "onUpdate:modelValue": _cache[7] || (_cache[7] = ($event) => $setup.searchFrom.date1 = $event),
+                    title: "选择日期",
+                    class: "w-[200px] m-[10px]",
+                    mode: "date",
+                    ref: "dateRef",
+                    placeholder: "选择日期",
+                    onConfirm: $setup.state.onSearch,
+                    onClick: _cache[8] || (_cache[8] = ($event) => $setup.state.setDefault($setup.searchFrom.date1))
+                  }, null, 8, ["modelValue", "onConfirm"])
+                ],
+                64
+                /* STABLE_FRAGMENT */
+              )) : vue.createCommentVNode("v-if", true)
             ]),
             _: 1
             /* STABLE */
@@ -16815,7 +16863,7 @@ This will fail in production.`);
                     $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createElementBlock("view", {
                       key: 1,
                       class: "font-bold mb-[10px]"
-                    }, " 张三的签到记录 ")) : vue.createCommentVNode("v-if", true),
+                    }, vue.toDisplayString("张三") + "的签到记录 ")) : vue.createCommentVNode("v-if", true),
                     vue.createVNode(_component_up_steps, {
                       current: item.signRecordList.length - 1,
                       activeIcon: "checkmark-circle-fill",
@@ -16838,7 +16886,10 @@ This will fail in production.`);
                                   "view",
                                   {
                                     class: "flex items-center bg-opacity-50 rounded-[10px] p-[8px]",
-                                    style: vue.normalizeStyle({ color: $setup.state.colorObj[subItem.signStatus], background: $setup.state.bgcolorObj[subItem.signStatus] })
+                                    style: vue.normalizeStyle({
+                                      color: $setup.state.colorObj[subItem.signStatus],
+                                      background: $setup.state.bgcolorObj[subItem.signStatus]
+                                    })
                                   },
                                   [
                                     vue.createElementVNode("view", { class: "" }, [
@@ -16977,7 +17028,10 @@ This will fail in production.`);
                       "view",
                       {
                         class: "absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]",
-                        style: vue.normalizeStyle({ color: $setup.state.colorObj[item.type], background: $setup.state.bgcolorObj[item.type] })
+                        style: vue.normalizeStyle({
+                          color: $setup.state.colorObj[item.type],
+                          background: $setup.state.bgcolorObj[item.type]
+                        })
                       },
                       vue.toDisplayString($setup.state.appealStatusObj[item.type]),
                       5
@@ -17499,8 +17553,8 @@ This will fail in production.`);
     }
   };
   function _sfc_render$H(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$6);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$5);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -18049,7 +18103,7 @@ This will fail in production.`);
   };
   function _sfc_render$E(_ctx, _cache, $props, $setup, $data, $options) {
     var _a;
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_upload = resolveEasycom(vue.resolveDynamicComponent("up-upload"), __easycom_1$2);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
@@ -18236,7 +18290,7 @@ This will fail in production.`);
   };
   function _sfc_render$D(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
@@ -18396,7 +18450,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$C(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "overflow-hidden" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
@@ -18684,9 +18738,9 @@ This will fail in production.`);
   };
   function _sfc_render$B(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
-    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3);
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
@@ -18924,7 +18978,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$A(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
@@ -18976,13 +19030,16 @@ This will fail in production.`);
               1
               /* TEXT */
             ),
-            vue.createElementVNode("view", { class: "text-[#0055ff] font-normal" }, [
+            $setup.detailInfo.positionX ? (vue.openBlock(), vue.createElementBlock("view", {
+              key: 0,
+              class: "text-[#0055ff] font-normal"
+            }, [
               vue.createVNode(_component_u_icon, {
                 name: "../../static/icon/guide.png",
                 size: "24",
                 onClick: $setup.state.toMap
               }, null, 8, ["onClick"])
-            ])
+            ])) : vue.createCommentVNode("v-if", true)
           ])
         ]),
         _: 1
@@ -19173,13 +19230,14 @@ This will fail in production.`);
   function _sfc_render$z(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "overflow-hidden" }, [
       $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
         key: 0,
         placeholder: "取保候审人姓名",
         modelValue: $setup.state.nickName,
         "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.nickName = $event),
+        maxlength: "20",
         showAction: false,
         class: "pt-[10px] px-[10px]",
         onSearch: $setup.onSearch
@@ -19257,7 +19315,7 @@ This will fail in production.`);
                       vue.createElementVNode(
                         "view",
                         { class: "my-[10px]" },
-                        " 发起人：" + vue.toDisplayString(item.callName),
+                        " 发起人：" + vue.toDisplayString(item.callName + (item.job ? " (检察官)" : " (民警)")),
                         1
                         /* TEXT */
                       )
@@ -19426,13 +19484,14 @@ This will fail in production.`);
   function _sfc_render$y(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
         key: 0,
         placeholder: "取保候审人姓名",
         modelValue: $setup.state.nickName,
         "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.nickName = $event),
+        maxlength: "20",
         showAction: false,
         class: "pt-[10px] px-[10px]",
         onSearch: _cache[1] || (_cache[1] = ($event) => $setup.onSearch())
@@ -19579,7 +19638,7 @@ This will fail in production.`);
         },
         toMap() {
           uni.navigateTo({
-            url: "/pages/map/index"
+            url: `/pages/map/index?longitude=${detailInfo.value.positionX}&latitude=${detailInfo.value.positionY}`
           });
         }
       });
@@ -19609,7 +19668,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$x(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white relative" }, [
       vue.createVNode(_component_u_icon, {
         name: $setup.state.statusImgObj["0"],
@@ -19642,14 +19701,16 @@ This will fail in production.`);
                   1
                   /* TEXT */
                 ),
-                vue.createElementVNode("view", { class: "text-[#0055ff] font-normal" }, [
-                  $setup.detailInfo.positionX ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
-                    key: 0,
+                $setup.detailInfo.positionX ? (vue.openBlock(), vue.createElementBlock("view", {
+                  key: 0,
+                  class: "text-[#0055ff] font-normal"
+                }, [
+                  vue.createVNode(_component_u_icon, {
                     name: "../../static/icon/guide.png",
                     size: "24",
                     onClick: $setup.state.toMap
-                  }, null, 8, ["onClick"])) : vue.createCommentVNode("v-if", true)
-                ])
+                  }, null, 8, ["onClick"])
+                ])) : vue.createCommentVNode("v-if", true)
               ])
             ]),
             _: 1
@@ -19915,7 +19976,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$w(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -20153,6 +20214,11 @@ This will fail in production.`);
             delta: 1
           });
       };
+      const toMap = () => {
+        uni.navigateTo({
+          url: `/pages/map/index?longitude=${detailInfo.value.positionX}&latitude=${detailInfo.value.positionY}`
+        });
+      };
       onLoad(async (e) => {
         form.spotCheckRecordId = e.id;
         const {
@@ -20164,7 +20230,7 @@ This will fail in production.`);
         if (retCode == "000")
           detailInfo.value = result;
       });
-      const __returned__ = { detailInfo, form, onSubmit, get Description() {
+      const __returned__ = { detailInfo, form, onSubmit, toMap, get Description() {
         return Description;
       }, reactive: vue.reactive, ref: vue.ref, get onLoad() {
         return onLoad;
@@ -20174,7 +20240,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$u(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_radio = resolveEasycom(vue.resolveDynamicComponent("up-radio"), __easycom_0$1);
     const _component_up_radio_group = resolveEasycom(vue.resolveDynamicComponent("up-radio-group"), __easycom_1$1);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
@@ -20202,13 +20268,16 @@ This will fail in production.`);
               1
               /* TEXT */
             ),
-            vue.createElementVNode("view", { class: "text-[#0055ff] font-normal" }, [
+            $setup.detailInfo.positionX ? (vue.openBlock(), vue.createElementBlock("view", {
+              key: 0,
+              class: "text-[#0055ff] font-normal"
+            }, [
               vue.createVNode(_component_u_icon, {
                 name: "../../static/icon/guide.png",
                 size: "24",
-                onClick: _ctx.state.toMap
-              }, null, 8, ["onClick"])
-            ])
+                onClick: $setup.toMap
+              })
+            ])) : vue.createCommentVNode("v-if", true)
           ])
         ]),
         _: 1
@@ -20388,7 +20457,7 @@ This will fail in production.`);
   };
   function _sfc_render$t(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_status_bar = resolveEasycom(vue.resolveDynamicComponent("u-status-bar"), __easycom_0$5);
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -20586,9 +20655,9 @@ This will fail in production.`);
     }
   };
   function _sfc_render$s(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_up_navbar = resolveEasycom(vue.resolveDynamicComponent("up-navbar"), __easycom_1);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(_component_up_navbar, {
         title: "待处理请假",
@@ -20764,11 +20833,13 @@ This will fail in production.`);
           url: "/pages/call/index"
         });
       };
-      onReady(() => {
+      onShow(() => {
+        state.list = [];
+        state.pageNum = 1;
         getList();
       });
-      const __returned__ = { navRef, toAdd, state, back, getList, scrolltolower, toDetail, toRecord, reactive: vue.reactive, ref: vue.ref, get onReady() {
-        return onReady;
+      const __returned__ = { navRef, toAdd, state, back, getList, scrolltolower, toDetail, toRecord, reactive: vue.reactive, ref: vue.ref, get onShow() {
+        return onShow;
       }, get Empty() {
         return Empty;
       } };
@@ -20777,9 +20848,9 @@ This will fail in production.`);
     }
   };
   function _sfc_render$r(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_up_navbar = resolveEasycom(vue.resolveDynamicComponent("up-navbar"), __easycom_1);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(
@@ -20858,7 +20929,7 @@ This will fail in production.`);
                     vue.createElementVNode(
                       "view",
                       { class: "my-[10px]" },
-                      " 发起人：" + vue.toDisplayString(item.callName),
+                      " 发起人：" + vue.toDisplayString(item.callName + (item.job ? " (检察官)" : " (民警)")),
                       1
                       /* TEXT */
                     ),
@@ -20956,12 +21027,34 @@ This will fail in production.`);
       const props2 = __props;
       const emit = __emit;
       const fileList = vue.ref([]);
+      vue.watch(
+        () => props2.value,
+        (newVal) => {
+          if (newVal && newVal.length) {
+            fileList.value = newVal.map((url2) => ({
+              url: BASE_FILE_URL + url2,
+              status: props2.disabled ? "" : "success",
+              message: "",
+              type: "image"
+            }));
+          } else {
+            fileList.value = [];
+          }
+        },
+        { immediate: true }
+      );
       const deletePic = (event) => {
         fileList.value.splice(event.index, 1);
-        emit("update:value", fileList.value);
+        emit(
+          "update:value",
+          fileList.value.map((item) => {
+            var _a;
+            return (_a = item.url) == null ? void 0 : _a.replace(BASE_FILE_URL, "");
+          })
+        );
       };
       const overSize = () => {
-        formatAppLog("log", "at components/Upload.vue:75", props2.limitSize);
+        formatAppLog("log", "at components/Upload.vue:110", props2.limitSize);
         uni.showToast({
           icon: "none",
           title: "文件不可大于" + props2.limitSize / 1024 + "MB"
@@ -20979,15 +21072,21 @@ This will fail in production.`);
         });
         for (let i = 0; i < lists.length; i++) {
           const result = await uploadFilePromise(lists[i].url);
-          formatAppLog("log", "at components/Upload.vue:95", [result], fileListLen);
           let item = fileList.value[fileListLen];
+          formatAppLog("log", "at components/Upload.vue:132", result);
           fileList.value.splice(fileListLen, 1, {
             ...item,
             status: "success",
             message: "",
             url: result
           });
-          emit("update:value", fileList.value.map((item2) => item2.url));
+          emit(
+            "update:value",
+            fileList.value.map((item2) => {
+              var _a;
+              return (_a = item2.url) == null ? void 0 : _a.replace(BASE_FILE_URL, "");
+            })
+          );
           fileListLen++;
         }
       };
@@ -20995,10 +21094,8 @@ This will fail in production.`);
         uni.chooseMessageFile({
           count: 1,
           extension: props2.accessList,
-          success: function({
-            tempFiles
-          }) {
-            formatAppLog("log", "at components/Upload.vue:114", props2.accessList);
+          success: function({ tempFiles }) {
+            formatAppLog("log", "at components/Upload.vue:152", props2.accessList);
             const size = tempFiles[0].size / 1024 / 1024;
             const extension = tempFiles[0].path.split(".").pop();
             const arr = props2.accessList;
@@ -21034,8 +21131,6 @@ This will fail in production.`);
           });
         });
       };
-      vue.watch(() => props2.value, () => {
-      });
       const __returned__ = { props: props2, emit, fileList, deletePic, overSize, afterRead, chooseFile: chooseFile2, uploadFilePromise, ref: vue.ref, watch: vue.watch, get BASE_URL() {
         return BASE_URL;
       }, get BASE_FILE_URL() {
@@ -21046,7 +21141,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$q(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_upload = resolveEasycom(vue.resolveDynamicComponent("up-upload"), __easycom_1$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
@@ -21168,6 +21263,7 @@ This will fail in production.`);
         }]
       });
       const onSubmit = async () => {
+        formatAppLog("log", "at pages/call/add.vue:124", form);
         const valid = await formRef.value.validate();
         if (valid) {
           form.callTime = moment(form.callTime1, 7);
@@ -21226,11 +21322,11 @@ This will fail in production.`);
   };
   function _sfc_render$p(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
-    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
-    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5$1);
+    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
       vue.createVNode(_component_up_form, {
@@ -21380,9 +21476,19 @@ This will fail in production.`);
         scoreDescription: ""
       });
       const onSubmit = async () => {
-        uni.redirectTo({
-          url: "/pages/call/detail?id=" + form.callRecordId
-        });
+        const {
+          retCode,
+          result
+        } = await uni.Request.callAppraise(form);
+        if (retCode == "000") {
+          uni.showToast({
+            icon: "none",
+            title: "操作成功"
+          });
+          uni.redirectTo({
+            url: "/pages/call/detail?id=" + form.callRecordId
+          });
+        }
       };
       onLoad(async (e) => {
         form.callRecordId = e.id;
@@ -21395,7 +21501,7 @@ This will fail in production.`);
         if (retCode == "000")
           detailInfo.value = result;
         const res = await uni.Request.scoreRule({
-          scoreRuleId: "7"
+          scoreRuleId: "5"
         });
         if (res.retCode == "000") {
           score.value = res.result.score + "";
@@ -21490,19 +21596,24 @@ This will fail in production.`);
         callRecordId: ""
       });
       const rules2 = vue.ref({
-        description: [{
-          type: "string",
-          required: true,
-          message: "请输入说明",
-          trigger: ["blur", "change"]
-        }]
+        description: [
+          {
+            type: "string",
+            required: true,
+            message: "请输入说明",
+            trigger: ["blur", "change"]
+          }
+        ]
       });
       const detailInfo = vue.ref({
-        fileList: [{
-          url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
-        }, {
-          url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
-        }]
+        fileList: [
+          {
+            url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
+          },
+          {
+            url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
+          }
+        ]
       });
       const toMap = () => {
         uni.navigateTo({
@@ -21512,10 +21623,7 @@ This will fail in production.`);
       const onSubmit = async (type2) => {
         const valid = await formRef.value.validate();
         if (valid) {
-          const {
-            retCode,
-            result
-          } = await uni.Request.callHandle({
+          const { retCode, result } = await uni.Request.callHandle({
             callRecordId: form.callRecordId,
             description: form.description,
             callResult: type2
@@ -21534,17 +21642,18 @@ This will fail in production.`);
       onLoad(async (e) => {
         form.callRecordId = e.id;
         let api = {
-          "3": uni.Request.callAuditDetail,
-          "5": uni.Request.callDetail
+          3: uni.Request.callAuditDetail,
+          5: uni.Request.callDetail
         };
-        const {
-          retCode,
-          result
-        } = await api[userStore.userInfo.type]({
+        const { retCode, result } = await api[userStore.userInfo.type]({
           callRecordId: e.id
         });
         if (retCode == "000")
           detailInfo.value = result;
+        if (userStore.userInfo.type == "5" && detailInfo.value.callStatus == "0")
+          uni.setNavigationBarTitle({
+            title: "立即处理"
+          });
       });
       const __returned__ = { userStore, formRef, form, rules: rules2, detailInfo, toMap, onSubmit, ref: vue.ref, reactive: vue.reactive, get onLoad() {
         return onLoad;
@@ -21560,12 +21669,12 @@ This will fail in production.`);
     }
   };
   function _sfc_render$n(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
     const _component_up_line = resolveEasycom(vue.resolveDynamicComponent("up-line"), __easycom_0$7);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
@@ -21587,13 +21696,16 @@ This will fail in production.`);
               1
               /* TEXT */
             ),
-            vue.createElementVNode("view", { class: "text-[#0055ff] font-normal" }, [
+            $setup.detailInfo.positionX ? (vue.openBlock(), vue.createElementBlock("view", {
+              key: 0,
+              class: "text-[#0055ff] font-normal"
+            }, [
               vue.createVNode(_component_u_icon, {
                 name: "../../static/icon/guide.png",
                 size: "24",
                 onClick: $setup.toMap
               })
-            ])
+            ])) : vue.createCommentVNode("v-if", true)
           ])
         ]),
         _: 1
@@ -21603,7 +21715,10 @@ This will fail in production.`);
         label: "传唤内容",
         value: $setup.detailInfo.callContent
       }, null, 8, ["value"]),
-      vue.createVNode($setup["Upload"], { disabled: true }),
+      vue.createVNode($setup["Upload"], {
+        disabled: true,
+        value: $setup.detailInfo.filePathList
+      }, null, 8, ["value"]),
       $setup.detailInfo.callStatus != "0" ? (vue.openBlock(), vue.createElementBlock(
         vue.Fragment,
         { key: 0 },
@@ -21884,11 +21999,11 @@ This will fail in production.`);
     }
   };
   function _sfc_render$m(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_up_navbar = resolveEasycom(vue.resolveDynamicComponent("up-navbar"), __easycom_1);
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     const _component_up_modal = resolveEasycom(vue.resolveDynamicComponent("up-modal"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(_component_up_navbar, {
@@ -21916,6 +22031,7 @@ This will fail in production.`);
       vue.createElementVNode("view", null, [
         vue.createVNode(_component_up_search, {
           placeholder: "取保候审人姓名",
+          maxlength: "20",
           modelValue: $setup.state.nickName,
           "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.nickName = $event),
           showAction: false,
@@ -22077,7 +22193,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$l(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
@@ -24043,7 +24159,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$h(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
@@ -24490,7 +24606,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$e(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
@@ -24713,7 +24829,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
@@ -24805,11 +24921,14 @@ This will fail in production.`);
       __expose();
       const userStore = useUserStore();
       const detailInfo = vue.ref({
-        fileList: [{
-          url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
-        }, {
-          url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
-        }]
+        fileList: [
+          {
+            url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
+          },
+          {
+            url: "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AAOEcdM.img"
+          }
+        ]
       });
       const taskId = vue.ref("");
       const toFinish = () => {
@@ -24822,17 +24941,17 @@ This will fail in production.`);
       });
       onShow(async () => {
         let api = {
-          "3": uni.Request.chargeTaskDetail,
-          "5": uni.Request.taskDetail
+          3: uni.Request.chargeTaskDetail,
+          5: uni.Request.taskDetail
         };
-        const {
-          retCode,
-          result
-        } = await api[userStore.userInfo.type]({
+        const { retCode, result } = await api[userStore.userInfo.type]({
           taskId: taskId.value
         });
         if (retCode == "000")
           detailInfo.value = result;
+        detailInfo.value.picList = detailInfo.value.taskCompletionFileRespList.filter(
+          (item) => item.fileType == 1
+        );
       });
       const __returned__ = { userStore, detailInfo, taskId, toFinish, get Description() {
         return Description;
@@ -24842,6 +24961,8 @@ This will fail in production.`);
         return onShow;
       }, get useUserStore() {
         return useUserStore;
+      }, get Upload() {
+        return Upload;
       } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
@@ -24850,10 +24971,9 @@ This will fail in production.`);
   function _sfc_render$b(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$7);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_upload = resolveEasycom(vue.resolveDynamicComponent("up-upload"), __easycom_1$2);
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
-    const _component_up_collapse_item = resolveEasycom(vue.resolveDynamicComponent("up-collapse-item"), __easycom_4);
-    const _component_up_collapse = resolveEasycom(vue.resolveDynamicComponent("up-collapse"), __easycom_5);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
+    const _component_up_collapse_item = resolveEasycom(vue.resolveDynamicComponent("up-collapse-item"), __easycom_3);
+    const _component_up_collapse = resolveEasycom(vue.resolveDynamicComponent("up-collapse"), __easycom_4);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white relative" }, [
       vue.createElementVNode("view", { class: "pb-[50px]" }, [
@@ -24938,18 +25058,10 @@ This will fail in production.`);
                           /* TEXT */
                         ),
                         vue.createElementVNode("view", { class: "my-[10px]" }, " pdf "),
-                        vue.createVNode(_component_up_upload, {
-                          fileList: $setup.detailInfo.fileList,
-                          name: "1",
-                          deletable: false,
-                          maxCount: 3
-                        }, {
-                          default: vue.withCtx(() => [
-                            vue.createElementVNode("view", { class: "" })
-                          ]),
-                          _: 1
-                          /* STABLE */
-                        }, 8, ["fileList"]),
+                        vue.createVNode($setup["Upload"], {
+                          disabled: true,
+                          value: $setup.detailInfo.picList
+                        }, null, 8, ["value"]),
                         subItem.address ? (vue.openBlock(), vue.createElementBlock("view", {
                           key: 0,
                           class: "text-[13px] text-[#999] flex gap-10"
@@ -25034,7 +25146,7 @@ This will fail in production.`);
         if (vaild) {
           form.picList.forEach((item) => {
             form.fileList.push({
-              fileType: 0,
+              fileType: 1,
               filePath: item
             });
           });
@@ -25077,7 +25189,7 @@ This will fail in production.`);
   };
   function _sfc_render$a(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
@@ -25274,9 +25386,9 @@ This will fail in production.`);
     }
   };
   function _sfc_render$9(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
-    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$4);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
+    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createCommentVNode(' <up-navbar title="我的轨迹" placeholder>\r\n				<template #left>\r\n					<view class="u-nav-slot flex">\r\n						<up-icon name="arrow-left" size="19" @click="back"></up-icon>\r\n					</view>\r\n				</template>\r\n				<template #right>\r\n					<view class="text-[#55aaff]" @click="toRecord">\r\n						申诉记录\r\n					</view>\r\n				</template>\r\n			</up-navbar> '),
       vue.createElementVNode("view", { class: "h-[50vh] overflow-hidden" }, [
@@ -25433,7 +25545,7 @@ This will fail in production.`);
   };
   function _sfc_render$8(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
@@ -25577,12 +25689,13 @@ This will fail in production.`);
   function _sfc_render$7(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(_component_up_search, {
         placeholder: "取保候审人姓名",
         modelValue: $setup.state.nickName,
         "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.nickName = $event),
+        maxlength: "20",
         showAction: false,
         class: "pt-[10px] px-[10px]",
         onSearch: $setup.onSearch
@@ -25742,7 +25855,7 @@ This will fail in production.`);
   };
   function _sfc_render$6(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$8);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
@@ -25924,13 +26037,14 @@ This will fail in production.`);
   };
   function _sfc_render$5(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       $setup.userStore.userInfo.type == "3" ? (vue.openBlock(), vue.createBlock(_component_up_search, {
         key: 0,
         placeholder: "取保候审人姓名",
         modelValue: $setup.state.appealName,
         "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.appealName = $event),
+        maxlength: "20",
         showAction: false,
         class: "pt-[10px] px-[10px]",
         onSearch: $setup.onSearch
@@ -26007,7 +26121,7 @@ This will fail in production.`);
         appealRecordId: "",
         auditOpinion: "",
         exceptionTypeObj: {
-          "0": "定位异常"
+          0: "定位异常"
         },
         statusImgObj: {
           0: "../../../static/image/pending.png",
@@ -26016,10 +26130,7 @@ This will fail in production.`);
         }
       });
       const onSubmit = async (auditResult) => {
-        const {
-          retCode,
-          retMessage
-        } = await uni.Request.handleAppealRecord({
+        const { retCode, retMessage } = await uni.Request.handleAppealRecord({
           appealRecordId: state.appealRecordId,
           auditOpinion: state.auditOpinion,
           auditResult
@@ -26035,13 +26146,10 @@ This will fail in production.`);
       onLoad(async (e) => {
         state.appealRecordId = e.id;
         ({
-          "3": uni.Request.appealRecordDetail,
-          "5": uni.Request.getSignAppealInfo
+          3: uni.Request.appealRecordDetail,
+          5: uni.Request.getSignAppealInfo
         });
-        const {
-          retCode,
-          result
-        } = await uni.Request.appealRecordDetail({
+        const { retCode, result } = await uni.Request.appealRecordDetail({
           appealRecordId: e.id
           // signAppealId: e.id
         });
@@ -26054,15 +26162,15 @@ This will fail in production.`);
         return onLoad;
       }, get useUserStore() {
         return useUserStore;
+      }, get Upload() {
+        return Upload;
       } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
   };
   function _sfc_render$4(_ctx, _cache, $props, $setup, $data, $options) {
-    var _a;
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$b);
-    const _component_up_upload = resolveEasycom(vue.resolveDynamicComponent("up-upload"), __easycom_1$2);
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white relative" }, [
@@ -26099,26 +26207,17 @@ This will fail in production.`);
         label: "申诉原因",
         value: $setup.detailInfo.appealReason
       }, null, 8, ["value"]),
-      ((_a = $setup.detailInfo.fileList) == null ? void 0 : _a.length) ? (vue.openBlock(), vue.createBlock(_component_up_upload, {
-        key: 4,
-        fileList: $setup.detailInfo.fileList,
-        name: "1",
-        deletable: false,
-        maxCount: 3
-      }, {
-        default: vue.withCtx(() => [
-          vue.createElementVNode("view", { class: "" })
-        ]),
-        _: 1
-        /* STABLE */
-      }, 8, ["fileList"])) : vue.createCommentVNode("v-if", true),
+      vue.createVNode($setup["Upload"], {
+        disabled: true,
+        value: $setup.detailInfo.filePathList
+      }, null, 8, ["value"]),
       vue.createVNode($setup["Description"], {
         label: "审批人",
         value: ($setup.detailInfo.auditName || $setup.detailInfo.approvalName) + ($setup.detailInfo.job ? " (检察官)" : " (民警)")
       }, null, 8, ["value"]),
       [1, 2].includes($setup.detailInfo.auditStatus) || [1, 2].includes($setup.detailInfo.appealStatus) ? (vue.openBlock(), vue.createElementBlock(
         vue.Fragment,
-        { key: 5 },
+        { key: 4 },
         [
           vue.createVNode($setup["Description"], {
             label: "审批时间",
@@ -26144,7 +26243,7 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true),
       $setup.detailInfo.auditStatus == "0" && $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock(
         vue.Fragment,
-        { key: 6 },
+        { key: 5 },
         [
           vue.createVNode($setup["Description"], {
             label: "审批意见",
@@ -26262,13 +26361,14 @@ This will fail in production.`);
   };
   function _sfc_render$3(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$4);
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col" }, [
       vue.createVNode(_component_up_search, {
         placeholder: "请输入关键词",
         modelValue: $setup.state.title,
         "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.title = $event),
+        maxlength: "20",
         showAction: false,
         class: "pt-[16px] px-[16px]",
         onSearch: $setup.onSearch
@@ -26492,8 +26592,8 @@ This will fail in production.`);
   };
   function _sfc_render$2(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$b);
-    const _component_up_popup = resolveEasycom(vue.resolveDynamicComponent("up-popup"), __easycom_2$2);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
+    const _component_up_popup = resolveEasycom(vue.resolveDynamicComponent("up-popup"), __easycom_2$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "g-picker" }, [
       vue.createElementVNode("view", {
         class: "g-picker-value",
@@ -26695,9 +26795,9 @@ This will fail in production.`);
   };
   function _sfc_render$1(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
-    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$5);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
-    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3);
+    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [

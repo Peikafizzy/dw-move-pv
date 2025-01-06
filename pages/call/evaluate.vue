@@ -43,19 +43,19 @@
 		scoreDescription: ''
 	})
 	const onSubmit = async() => {
-		// const {
-		// 	retCode,
-		// 	result
-		// } = await uni.Request.callAppraise(form)
-		// if (retCode == '000') {
-		// 	uni.showToast({
-		// 		icon: 'none',
-		// 		title: '操作成功'
-		// 	})
+		const {
+			retCode,
+			result
+		} = await uni.Request.callAppraise(form)
+		if (retCode == '000') {
+			uni.showToast({
+				icon: 'none',
+				title: '操作成功'
+			})
 			uni.redirectTo({
 				url: '/pages/call/detail?id=' + form.callRecordId
 			})
-		// }
+		}
 	}
 	onLoad(async (e) => {
 		form.callRecordId = e.id
@@ -68,7 +68,7 @@
 		if (retCode == '000')
 			detailInfo.value = result
 		const res = await uni.Request.scoreRule({
-			scoreRuleId: '7'
+			scoreRuleId: '5'
 		})
 		if (res.retCode == '000') {
 			score.value = res.result.score + ''

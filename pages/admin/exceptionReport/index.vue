@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false" class="pt-[10px] px-[10px]" @search="onSearch"></up-search>
+		<up-search placeholder="取保候审人姓名" v-model="state.nickName" maxlength="20" :showAction="false" class="pt-[10px] px-[10px]" @search="onSearch"></up-search>
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex flex-col justify-center"

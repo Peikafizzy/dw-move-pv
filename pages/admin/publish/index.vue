@@ -1,6 +1,6 @@
 <template>
 	<view class="flex flex-col">
-		<up-search placeholder="请输入关键词" v-model="state.title" :showAction="false" class="pt-[16px] px-[16px]" @search="onSearch"></up-search>
+		<up-search placeholder="请输入关键词" v-model="state.title" maxlength="20" :showAction="false" class="pt-[16px] px-[16px]" @search="onSearch"></up-search>
 		<view class="pb-[50px]">
 			<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view

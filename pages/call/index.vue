@@ -1,6 +1,6 @@
 <template>
 	<view class="overflow-hidden">
-		<up-search placeholder="取保候审人姓名" v-model="state.nickName" :showAction="false" class="pt-[10px] px-[10px]"
+		<up-search placeholder="取保候审人姓名" v-model="state.nickName" maxlength="20" :showAction="false" class="pt-[10px] px-[10px]"
 			v-if="userStore.userInfo.type=='3'" @search="onSearch"></up-search>
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
@@ -25,7 +25,7 @@
 							{{item.createTime}}
 						</view>
 						<view class="my-[10px]">
-							发起人：{{item.callName}}
+							发起人：{{item.callName+(item.job?' (检察官)':' (民警)')}}
 						</view>
 					</template>
 					<view class="my-[10px]">
