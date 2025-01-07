@@ -12795,7 +12795,6 @@ This will fail in production.`);
                     modelValue: $setup.form.idNumber,
                     "onUpdate:modelValue": _cache[11] || (_cache[11] = ($event) => $setup.form.idNumber = $event),
                     border: "bottom",
-                    type: "number",
                     maxlength: "18",
                     placeholder: "请输入身份证号"
                   }, null, 8, ["modelValue"])
@@ -13306,7 +13305,7 @@ This will fail in production.`);
               const res2 = await uni.Request.sendSmsCheck({
                 userPhone: form.userPhone,
                 userType: userStore.userInfo.type,
-                smsCheckType: "0"
+                smsCheckType: "1"
               });
               if (res2.retCode == "000") {
                 const res3 = await uni.Request.getSmsVerifyCode({
@@ -16674,12 +16673,13 @@ This will fail in production.`);
         onSearch() {
           state.pageNum = 1;
           state.list = [];
-          if (searchFrom.signEndTime1 > searchFrom.signStartTime1) {
+          if (searchFrom.signEndTime1 < searchFrom.signStartTime1 && searchFrom.signEndTime1) {
             uni.showToast({
               icon: "none",
               title: "结束时间不能早于开始时间"
             });
             searchFrom.signEndTime1 = void 0;
+            return;
           }
           if (searchFrom.signStartTime1)
             searchFrom.signStartTime = moment(searchFrom.signStartTime1, 2);
@@ -21902,9 +21902,7 @@ This will fail in production.`);
     __name: "list",
     setup(__props, { expose: __expose }) {
       __expose();
-      let {
-        ctx: that
-      } = vue.getCurrentInstance();
+      let { ctx: that } = vue.getCurrentInstance();
       const keyword = vue.ref("");
       const state = vue.reactive({
         list: [],
@@ -21919,20 +21917,19 @@ This will fail in production.`);
         });
       };
       const toDeal = (item) => {
-        if (item.spotCheckRecordId)
+        if (item.spotCheckRecordId) {
+          if (!item.responseStatus)
+            return;
           uni.navigateTo({
             url: "/pages/check/finish?id=" + item.spotCheckRecordId
           });
-        else {
+        } else {
           state.userId = item.userId;
           state.show = true;
         }
       };
       const onStart = async () => {
-        const {
-          retCode,
-          retMessage
-        } = await uni.Request.startCheck({
+        const { retCode, retMessage } = await uni.Request.startCheck({
           userId: state.userId
         });
         if (retCode == "000") {
@@ -21951,23 +21948,20 @@ This will fail in production.`);
       };
       const getList = async (nickName) => {
         state.loadStatus = "loading";
-        const {
-          retCode,
-          result
-        } = await uni.Request.listNonCustodialPage({
+        const { retCode, result } = await uni.Request.listNonCustodialPage({
           pageSize: "6",
           nickName,
           pageNumber: state.pageNum
         });
         if (retCode == "000") {
-          formatAppLog("log", "at pages/check/list.vue:123", 11, result);
+          formatAppLog("log", "at pages/check/list.vue:144", 11, result);
           state.loadStatus = "loadmore";
           if (result && result.records.length) {
             state.list.push(...result.records);
           } else {
             state.loadStatus = "nomore";
           }
-          formatAppLog("log", "at pages/check/list.vue:130", state.list);
+          formatAppLog("log", "at pages/check/list.vue:151", state.list);
         }
       };
       const scrolltolower = () => {
@@ -22095,10 +22089,17 @@ This will fail in production.`);
                       /* TEXT */
                     ),
                     vue.createElementVNode("view", { class: "" }, [
-                      item.spotCheckRecordId ? (vue.openBlock(), vue.createElementBlock("view", {
-                        key: 0,
-                        class: "absolute right-[10px] bottom-[10px] text-[#f00]"
-                      }, " 结束抽查 ")) : (vue.openBlock(), vue.createElementBlock("view", {
+                      item.spotCheckRecordId ? (vue.openBlock(), vue.createElementBlock(
+                        "view",
+                        {
+                          key: 0,
+                          class: "absolute right-[10px] bottom-[10px] text-[#f00]",
+                          style: vue.normalizeStyle({ color: item.responseStatus ? "#f00" : "#999" })
+                        },
+                        " 结束抽查 ",
+                        4
+                        /* STYLE */
+                      )) : (vue.openBlock(), vue.createElementBlock("view", {
                         key: 1,
                         class: "absolute right-[10px] bottom-[10px] text-[#0055ff]"
                       }, " 开始抽查 "))
@@ -24063,8 +24064,8 @@ This will fail in production.`);
         [
           vue.createElementVNode("video", {
             class: "w-full",
-            src: "https://prod-streaming-video-msn-com.akamaized.net/a8c412fa-f696-4ff2-9c76-e8ed9cdffe0f/604a87fc-e7bc-463e-8d56-cde7e661d690.mp4"
-          }),
+            src: _ctx.uni.BASE_FILE_URL + $setup.detailInfo.videoPath
+          }, null, 8, ["src"]),
           vue.createElementVNode(
             "view",
             { class: "text-[16px] font-bold m-[10px]" },
@@ -24241,14 +24242,16 @@ This will fail in production.`);
         index: 0,
         total: 0,
         options: {
-          1: "A",
-          2: "B",
-          3: "C",
-          4: "D",
-          5: "E",
-          6: "F",
-          7: "G",
-          8: "H"
+          0: "A",
+          1: "B",
+          2: "C",
+          3: "D",
+          4: "E",
+          5: "F",
+          6: "G",
+          7: "H",
+          8: "I",
+          9: "J"
         },
         nextText: vue.computed(() => {
           return `下一题(${state.index + 1}/${state.total})`;
@@ -24274,10 +24277,7 @@ This will fail in production.`);
               myAnswerList: answer
             };
           });
-          const {
-            retCode,
-            result
-          } = await uni.Request.saveAnswer({
+          const { retCode, result } = await uni.Request.saveAnswer({
             answerId: state.answerId,
             questionAnswerList
           });
@@ -24292,10 +24292,7 @@ This will fail in production.`);
       });
       onLoad(async (e) => {
         state.answerId = e.id;
-        const {
-          retCode,
-          result
-        } = await uni.Request.answerDetail({
+        const { retCode, result } = await uni.Request.answerDetail({
           answerId: e.id
         });
         if (retCode == "000") {
@@ -24317,8 +24314,8 @@ This will fail in production.`);
       $setup.currentItem.filePath ? (vue.openBlock(), vue.createElementBlock("video", {
         key: 0,
         class: "w-full",
-        src: "https://prod-streaming-video-msn-com.akamaized.net/a8c412fa-f696-4ff2-9c76-e8ed9cdffe0f/604a87fc-e7bc-463e-8d56-cde7e661d690.mp4"
-      })) : vue.createCommentVNode("v-if", true),
+        src: _ctx.uni.BASE_FILE_URL + $setup.currentItem.filePath
+      }, null, 8, ["src"])) : vue.createCommentVNode("v-if", true),
       vue.createElementVNode("view", { class: "p-[16px]" }, [
         vue.createElementVNode("view", { class: "" }, [
           vue.createElementVNode(
@@ -24404,7 +24401,9 @@ This will fail in production.`);
           4: "E",
           5: "F",
           6: "G",
-          7: "H"
+          7: "H",
+          8: "I",
+          9: "J"
         }
       });
       const toAnswer = () => {
@@ -24414,10 +24413,7 @@ This will fail in production.`);
       };
       onLoad(async (e) => {
         state.answerId = e.id;
-        const {
-          retCode,
-          result
-        } = await uni.Request.getAnswerDetail({
+        const { retCode, result } = await uni.Request.getAnswerDetail({
           answerId: e.id
         });
         if (retCode == "000") {
@@ -24503,7 +24499,9 @@ This will fail in production.`);
                   return vue.openBlock(), vue.createElementBlock(
                     "view",
                     {
-                      class: vue.normalizeClass(["bg-[#eee] p-[6px] my-[10px] rounded-[8px]", { "bg-blue-400": item.myAnswerList.includes($setup.state.options[subIndex]) }]),
+                      class: vue.normalizeClass(["bg-[#eee] p-[6px] my-[10px] rounded-[8px]", {
+                        "bg-blue-400": item.myAnswerList.includes($setup.state.options[subIndex])
+                      }]),
                       key: item.value
                     },
                     vue.toDisplayString($setup.state.options[subIndex] + ". " + subItem),
@@ -24738,8 +24736,8 @@ This will fail in production.`);
         [
           vue.createElementVNode("video", {
             class: "w-full",
-            src: "https://prod-streaming-video-msn-com.akamaized.net/a8c412fa-f696-4ff2-9c76-e8ed9cdffe0f/604a87fc-e7bc-463e-8d56-cde7e661d690.mp4"
-          }),
+            src: _ctx.uni.BASE_FILE_URL + $setup.detailInfo.videoPath
+          }, null, 8, ["src"]),
           vue.createElementVNode(
             "view",
             { class: "text-[16px] font-bold m-[10px]" },
@@ -24768,21 +24766,22 @@ This will fail in production.`);
       const state = vue.reactive({
         list: [],
         pageNum: 1,
+        title: "",
         loadStatus: "loadmore",
         colorObj: {
           "0": "#ffaa00",
-          "1": "#0055ff",
-          "2": "#f00"
+          // '1': '#0055ff',
+          "1": "#f00"
         },
         bgcolorObj: {
           "0": "rgb(254,238,177)",
-          "1": "rgb(217,234,250)",
-          "2": "rgb(247,163,163)"
+          // '1': 'rgb(217,234,250)',
+          "1": "rgb(247,163,163)"
         },
         statusObj: {
           "0": "进行中",
-          "1": "已完成",
-          "2": "未完成"
+          "1": "已结束"
+          // '2': '未完成'
         }
       });
       const toDetail = (id) => {
@@ -24796,19 +24795,25 @@ This will fail in production.`);
           retCode,
           result
         } = await uni.Request.taskListPage({
+          title: state.title,
           pageSize: "6",
           pageNumber: state.pageNum
         });
         if (retCode == "000") {
-          formatAppLog("log", "at pages/user/activity/index.vue:77", 11, result);
+          formatAppLog("log", "at pages/user/activity/index.vue:80", 11, result);
           state.loadStatus = "loadmore";
           if (result && result.records.length) {
             state.list.push(...result.records);
           } else {
             state.loadStatus = "nomore";
           }
-          formatAppLog("log", "at pages/user/activity/index.vue:84", state.list);
+          formatAppLog("log", "at pages/user/activity/index.vue:87", state.list);
         }
+      };
+      const onSearch = () => {
+        state.pageNum = 1;
+        state.list = [];
+        getList();
       };
       const scrolltolower = () => {
         if (state.loadStatus !== "loadmore")
@@ -24819,7 +24824,7 @@ This will fail in production.`);
       onLoad(() => {
         getList();
       });
-      const __returned__ = { state, toDetail, getList, scrolltolower, reactive: vue.reactive, ref: vue.ref, get onLoad() {
+      const __returned__ = { state, toDetail, getList, onSearch, scrolltolower, reactive: vue.reactive, ref: vue.ref, get onLoad() {
         return onLoad;
       }, get Empty() {
         return Empty;
@@ -24829,8 +24834,18 @@ This will fail in production.`);
     }
   };
   function _sfc_render$c(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      vue.createVNode(_component_up_search, {
+        placeholder: "请输入关键词",
+        modelValue: $setup.state.title,
+        "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.title = $event),
+        maxlength: "20",
+        showAction: false,
+        class: "pt-[16px] px-[16px]",
+        onSearch: $setup.onSearch
+      }, null, 8, ["modelValue"]),
       $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
         "scroll-view",
         {
@@ -24944,14 +24959,14 @@ This will fail in production.`);
           3: uni.Request.chargeTaskDetail,
           5: uni.Request.taskDetail
         };
-        const { retCode, result } = await api[userStore.userInfo.type]({
+        const {
+          retCode,
+          result
+        } = await api[userStore.userInfo.type]({
           taskId: taskId.value
         });
         if (retCode == "000")
           detailInfo.value = result;
-        detailInfo.value.picList = detailInfo.value.taskCompletionFileRespList.filter(
-          (item) => item.fileType == 1
-        );
       });
       const __returned__ = { userStore, detailInfo, taskId, toFinish, get Description() {
         return Description;
@@ -25015,7 +25030,7 @@ This will fail in production.`);
                     icon: vue.withCtx(() => [
                       vue.createCommentVNode(' <image src="../../../static/logo.png" mode="" class="w-[50px] h-[50px] rounded-[6px]" /> '),
                       vue.createVNode(_component_up_avatar, {
-                        src: _ctx.uni.BASE_FILE_URL + _ctx.item.avatar,
+                        src: _ctx.uni.BASE_FILE_URL + subItem.avatar,
                         size: 50,
                         shape: "square"
                       }, null, 8, ["src"])
@@ -25057,11 +25072,16 @@ This will fail in production.`);
                           1
                           /* TEXT */
                         ),
-                        vue.createElementVNode("view", { class: "my-[10px]" }, " pdf "),
-                        vue.createVNode($setup["Upload"], {
-                          disabled: true,
-                          value: $setup.detailInfo.picList
-                        }, null, 8, ["value"]),
+                        vue.createCommentVNode(' <view class="my-[10px]"> pdf </view> '),
+                        vue.createElementVNode("view", { class: "my-[10px]" }, [
+                          vue.createVNode($setup["Upload"], {
+                            disabled: true,
+                            value: subItem.taskCompletionFileRespList.map((item) => {
+                              if (item.fileType == 1)
+                                return item.filePath;
+                            })
+                          }, null, 8, ["value"])
+                        ]),
                         subItem.address ? (vue.openBlock(), vue.createElementBlock("view", {
                           key: 0,
                           class: "text-[13px] text-[#999] flex gap-10"

@@ -256,12 +256,13 @@ const state = reactive({
   onSearch() {
     state.pageNum = 1;
     state.list = [];
-	if(searchFrom.signEndTime1>searchFrom.signStartTime1){
+	if(searchFrom.signEndTime1<searchFrom.signStartTime1&&searchFrom.signEndTime1){
 		uni.showToast({
 			icon: 'none',
 			title: '结束时间不能早于开始时间'
 		})
 		searchFrom.signEndTime1 = undefined
+		return
 	}
     if (searchFrom.signStartTime1)
       searchFrom.signStartTime = moment(searchFrom.signStartTime1, 2);

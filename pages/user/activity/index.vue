@@ -1,5 +1,6 @@
 <template>
 	<view class="">
+		<up-search placeholder="请输入关键词" v-model="state.title" maxlength="20" :showAction="false" class="pt-[16px] px-[16px]" @search="onSearch"></up-search>
 		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
@@ -42,21 +43,22 @@
 	const state = reactive({
 		list: [],
 		pageNum: 1,
+		title:'',
 		loadStatus: 'loadmore',
 		colorObj: {
 			'0': '#ffaa00',
-			'1': '#0055ff',
-			'2': '#f00'
+			// '1': '#0055ff',
+			'1': '#f00'
 		},
 		bgcolorObj: {
 			'0': 'rgb(254,238,177)',
-			'1': 'rgb(217,234,250)',
-			'2': 'rgb(247,163,163)'
+			// '1': 'rgb(217,234,250)',
+			'1': 'rgb(247,163,163)'
 		},
 		statusObj: {
 			'0': '进行中',
-			'1': '已完成',
-			'2': '未完成'
+			'1': '已结束',
+			// '2': '未完成'
 		}
 	})
 	const toDetail = (id) => {
@@ -70,6 +72,7 @@
 			retCode,
 			result
 		} = await uni.Request.taskListPage({
+			title:state.title,
 			pageSize: '6',
 			pageNumber: state.pageNum
 		})
@@ -83,6 +86,11 @@
 			}
 			console.log(state.list);
 		}
+	}
+	const onSearch = () =>{
+		state.pageNum = 1
+		state.list =[]
+		getList()
 	}
 	const scrolltolower = () => {
 		if (state.loadStatus !== 'loadmore') return

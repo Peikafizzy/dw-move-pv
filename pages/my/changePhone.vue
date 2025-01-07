@@ -110,7 +110,7 @@
 					const res = await uni.Request.sendSmsCheck({
 						userPhone: form.userPhone,
 						userType: userStore.userInfo.type,
-						smsCheckType: '0'
+						smsCheckType: '1'
 					})
 					// console.log(res);
 					if (res.retCode == '000') {

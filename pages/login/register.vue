@@ -56,7 +56,7 @@
 						readonly suffixIcon="arrow-right"></up-input>
 				</up-form-item>
 				<up-form-item label="身份证号" prop="idNumber" borderBottom required>
-					<up-input v-model="form.idNumber" border="bottom" type="number" maxlength="18"
+					<up-input v-model="form.idNumber" border="bottom" maxlength="18"
 						placeholder="请输入身份证号"></up-input>
 				</up-form-item>
 				<up-form-item label="居住地点" prop="address" borderBottom required>
