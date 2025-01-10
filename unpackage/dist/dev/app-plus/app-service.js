@@ -1614,7 +1614,8 @@ This will fail in production.`);
             that.mapDetail = data.addressComponent;
           },
           fail: function() {
-            uni.Request.savePositionAbnormalAlarm();
+            if (that.userInfo.type == "5")
+              uni.Request.savePositionAbnormalAlarm();
             uni.showToast({
               title: "获取地址失败，将导致部分功能不可用",
               icon: "none"
@@ -1623,32 +1624,9 @@ This will fail in production.`);
         });
       },
       async savePos() {
-        this.getLocalAddress();
-        const res = await uni.Request.savePosition({
-          address: this.address,
-          positionX: this.longitude,
-          positionY: this.latitude
-        });
-        if (res.retCode == "000")
-          ;
       },
       //定时保存
       async saveInterval() {
-        const {
-          retCode,
-          result
-        } = await uni.Request.getUserPositionFrequency();
-        if (retCode == "000") {
-          if (result !== this.interval) {
-            this.interval = result;
-          }
-        }
-        if (!this.timer || result !== this.interval) {
-          this.savePos();
-          this.timer = setInterval(async () => {
-            this.savePos();
-          }, 30 * 60 * 1e3);
-        }
       }
     },
     persist: piniaPersistConfig("geeker-user")
@@ -1676,7 +1654,7 @@ This will fail in production.`);
         uni.getSystemInfo({
           success: (e) => {
             pageHeight.value = e.windowHeight;
-            userStore.appVersion = e.appVersion;
+            userStore.appVersion = e.appWgtVersion;
           }
         });
       });
@@ -6637,6 +6615,76 @@ This will fail in production.`);
     }, 8, ["zoom", "show", "class", "customStyle", "closeOnClickOverlay", "onClick"]);
   }
   const __easycom_5$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-f667648f"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-modal/u-modal.vue"]]);
+  const useLocalStore = defineStore({
+    id: "geeker-local",
+    state: () => ({
+      longitude: "",
+      latitude: "",
+      address: "",
+      mapDetail: {},
+      timer: "",
+      interval: ""
+    }),
+    getters: {},
+    actions: {
+      getLocalAddress() {
+        uni.getLocation({
+          type: "gcj02",
+          geocode: true,
+          success: async (res) => {
+            this.latitude = res.latitude;
+            this.longitude = res.longitude;
+            let data = await getAddressByCoordinate({
+              latitude: res.latitude,
+              longitude: res.longitude
+            });
+            this.address = data.formatted_address;
+            this.mapDetail = data.addressComponent;
+          },
+          fail: () => {
+            uni.Request.savePositionAbnormalAlarm();
+            uni.showToast({
+              title: "获取地址失败，将导致部分功能不可用",
+              icon: "none"
+            });
+          }
+        });
+      },
+      savePos() {
+        let that = this;
+        this.getLocalAddress();
+        setTimeout(async () => {
+          const res = await uni.Request.savePosition({
+            address: that.address,
+            positionX: that.longitude,
+            positionY: that.latitude
+          });
+          if (res.retCode == "000")
+            ;
+        }, 1e3);
+      },
+      //定时保存
+      async saveInterval() {
+        let flag2 = false;
+        const {
+          retCode,
+          result
+        } = await uni.Request.getUserPositionFrequency();
+        this.getLocalAddress();
+        if (retCode == "000") {
+          if (result !== this.interval) {
+            this.interval = result;
+            flag2 = true;
+          }
+        }
+        if (!this.timer || flag2) {
+          this.timer = setInterval(async () => {
+            this.savePos();
+          }, this.interval * 60 * 1e3);
+        }
+      }
+    }
+  });
   var commonjsGlobal = typeof globalThis !== "undefined" ? globalThis : typeof window !== "undefined" ? window : typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : {};
   function getDefaultExportFromCjs(x) {
     return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, "default") ? x["default"] : x;
@@ -7539,6 +7587,7 @@ This will fail in production.`);
     setup(__props, { expose: __expose }) {
       __expose();
       const userStore = useUserStore();
+      const localStore = useLocalStore();
       const state = vue.reactive({
         videoShow: false,
         messageShow: false,
@@ -7563,7 +7612,7 @@ This will fail in production.`);
         });
       };
       const toDeal = (item) => {
-        formatAppLog("log", "at pages/home/index.vue:125", item);
+        formatAppLog("log", "at pages/home/index.vue:129", item);
         if (item.bizType == "0") {
           uni.navigateTo({
             url: "/pages/leave/detail?id=" + item.bizId
@@ -7601,7 +7650,6 @@ This will fail in production.`);
         const res = await api[userStore.userInfo.type]();
         if (res.retCode == "000")
           state.mp4Url = res.result.configValue;
-        formatAppLog("log", "at pages/home/index.vue:165", 1244, state.mp4Url);
         if (userStore.userInfo.type == "5") {
           const res2 = await uni.Request.getHomePageMessage();
           if (res2.retCode == "000") {
@@ -7642,7 +7690,7 @@ This will fail in production.`);
       };
       onShow(() => {
         if (userStore.userInfo.type == "5")
-          userStore.saveInterval();
+          localStore.saveInterval();
         getNowTime();
         state.timer = setInterval(() => {
           getNowTime();
@@ -7655,8 +7703,10 @@ This will fail in production.`);
         init();
         getInfo();
       });
-      const __returned__ = { userStore, state, fullIcon, onJump, toDeal, playMp4, init, getInfo, getNowTime, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
+      const __returned__ = { userStore, localStore, state, fullIcon, onJump, toDeal, playMp4, init, getInfo, getNowTime, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
         return useUserStore;
+      }, get useLocalStore() {
+        return useLocalStore;
       }, get onLoad() {
         return onLoad;
       }, get onShow() {
@@ -8532,9 +8582,9 @@ This will fail in production.`);
   formatAppLog("log", "at config/index.js:12", define_import_meta_env_default);
   const baseUrlList = {
     // 开发环境
-    // dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
-    dev: "http://192.168.121.15:7999/ds-service",
-    //鸿鑫
+    dev: "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service",
+    //福生
+    // dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
     // 测试环境
     // test: 'http://120.79.200.251:7999/ds-service',
     test: "http://ds.rohest.cn/gateway/ds-service",
@@ -8545,7 +8595,7 @@ This will fail in production.`);
     // 生产环境
     pro: "https://iot.leelen.com"
   };
-  const BASE_URL = baseUrlList["dev"];
+  const BASE_URL = baseUrlList["test"];
   const BASE_FILE_URL = "http://ds.rohest.cn/data";
   formatAppLog("log", "at config/index.js:44", `BASE_URL`, BASE_URL);
   const _sfc_main$1b = {
@@ -11100,6 +11150,10 @@ This will fail in production.`);
             });
         }
       };
+      onShow(() => {
+        form.userPassword = "";
+        form.smsVerifyCode = "";
+      });
       onLoad(() => {
         onUpdate();
         uni.getSystemInfo({
@@ -11114,6 +11168,8 @@ This will fail in production.`);
         return matchPassword;
       }, reactive: vue.reactive, ref: vue.ref, computed: vue.computed, get onLoad() {
         return onLoad;
+      }, get onShow() {
+        return onShow;
       }, get useUserStore() {
         return useUserStore;
       } };
@@ -14299,7 +14355,9 @@ This will fail in production.`);
         });
       };
       const supervisor = vue.computed(() => {
-        return info.policeUserName && `${info.policeUserName}(民警)` + info.procuratorUserName && `${info.procuratorUserName}(检察官)`;
+        const police = info.value.policeUserName ? `${info.value.policeUserName}(民警)` : "";
+        const procurator = info.value.procuratorUserName ? `${info.value.procuratorUserName}(检察官)` : "";
+        return [police, procurator].filter(Boolean).join("、");
       });
       onLoad(async (e) => {
         const { retCode, result } = await uni.Request.getNonCustodialAccountInfo({
@@ -14396,7 +14454,7 @@ This will fail in production.`);
           }, {
             value: vue.withCtx(() => [
               vue.createTextVNode(
-                vue.toDisplayString(),
+                vue.toDisplayString($setup.supervisor),
                 1
                 /* TEXT */
               )
@@ -16523,12 +16581,12 @@ This will fail in production.`);
                 [
                   vue.createVNode(_component_up_search, {
                     placeholder: "取保候审人姓名",
-                    modelValue: $setup.state.nickName,
-                    "onUpdate:modelValue": _cache[5] || (_cache[5] = ($event) => $setup.state.nickName = $event),
+                    modelValue: $setup.searchFrom.nickName,
+                    "onUpdate:modelValue": _cache[5] || (_cache[5] = ($event) => $setup.searchFrom.nickName = $event),
                     maxlength: "20",
                     showAction: false,
                     class: "pt-[10px] px-[10px]",
-                    onSearch: _cache[6] || (_cache[6] = ($event) => _ctx.onSearch())
+                    onSearch: _cache[6] || (_cache[6] = ($event) => $setup.state.onSearch())
                   }, null, 8, ["modelValue"]),
                   vue.createVNode(_component_up_datetime_picker, {
                     hasInput: "",
@@ -17196,7 +17254,7 @@ This will fail in production.`);
           detailInfo.value = result;
           if (result.appealStatus == "0") {
             uni.setNavigationBarTitle({
-              title: "签到申诉"
+              title: "申诉处理"
             });
           }
         }
@@ -25013,18 +25071,18 @@ This will fail in production.`);
             (vue.openBlock(true), vue.createElementBlock(
               vue.Fragment,
               null,
-              vue.renderList($setup.detailInfo.taskCompletionRespList, (subItem) => {
+              vue.renderList($setup.detailInfo.taskCompletionRespList, (item) => {
                 return vue.openBlock(), vue.createBlock(
                   _component_up_collapse_item,
                   {
                     border: false,
-                    key: subItem
+                    key: item
                   },
                   {
                     icon: vue.withCtx(() => [
                       vue.createCommentVNode(' <image src="../../../static/logo.png" mode="" class="w-[50px] h-[50px] rounded-[6px]" /> '),
                       vue.createVNode(_component_up_avatar, {
-                        src: _ctx.uni.BASE_FILE_URL + subItem.avatar,
+                        src: _ctx.uni.BASE_FILE_URL + item.avatar,
                         size: 50,
                         shape: "square"
                       }, null, 8, ["src"])
@@ -25035,12 +25093,12 @@ This will fail in production.`);
                           vue.createElementVNode(
                             "text",
                             { class: "text-[16px] font-bold text-[#333]" },
-                            vue.toDisplayString(subItem.completeName),
+                            vue.toDisplayString(item.completeName),
                             1
                             /* TEXT */
                           ),
                           vue.createTextVNode(
-                            " (" + vue.toDisplayString(subItem.accusationTypeStr) + ") ",
+                            " (" + vue.toDisplayString(item.accusationTypeStr) + ") ",
                             1
                             /* TEXT */
                           )
@@ -25048,7 +25106,7 @@ This will fail in production.`);
                         vue.createElementVNode(
                           "view",
                           { class: "" },
-                          vue.toDisplayString(subItem.completeTime),
+                          vue.toDisplayString(item.completeTime),
                           1
                           /* TEXT */
                         )
@@ -25058,11 +25116,65 @@ This will fail in production.`);
                       vue.createElementVNode("text", { class: "text-[13px] text-[#999]" }, "折叠")
                     ]),
                     default: vue.withCtx(() => [
-                      vue.createElementVNode("view", { class: "" }, [
+                      $setup.userStore.userInfo.type == "3" ? (vue.openBlock(true), vue.createElementBlock(
+                        vue.Fragment,
+                        { key: 0 },
+                        vue.renderList(item.taskCompletionRespList, (subItem) => {
+                          var _a;
+                          return vue.openBlock(), vue.createElementBlock("view", {
+                            class: "mt-[10px]",
+                            key: subItem
+                          }, [
+                            vue.createElementVNode(
+                              "view",
+                              { class: "" },
+                              vue.toDisplayString(subItem.remark),
+                              1
+                              /* TEXT */
+                            ),
+                            vue.createCommentVNode(' <view class="my-[10px]"> pdf </view> '),
+                            vue.createElementVNode("view", { class: "my-[10px]" }, [
+                              vue.createVNode($setup["Upload"], {
+                                disabled: true,
+                                value: (_a = subItem.taskCompletionFileRespList) == null ? void 0 : _a.map((item2) => {
+                                  if (item2.fileType == 1)
+                                    return item2.filePath;
+                                })
+                              }, null, 8, ["value"])
+                            ]),
+                            vue.createElementVNode(
+                              "view",
+                              { class: "my-[10px] text-[13px] text-[#999]" },
+                              vue.toDisplayString(subItem.completeTime),
+                              1
+                              /* TEXT */
+                            ),
+                            subItem.address ? (vue.openBlock(), vue.createElementBlock("view", {
+                              key: 0,
+                              class: "text-[13px] text-[#999] flex gap-10"
+                            }, [
+                              vue.createVNode(_component_up_icon, { name: "map-fill" }),
+                              vue.createElementVNode(
+                                "text",
+                                null,
+                                vue.toDisplayString(subItem.address),
+                                1
+                                /* TEXT */
+                              )
+                            ])) : vue.createCommentVNode("v-if", true)
+                          ]);
+                        }),
+                        128
+                        /* KEYED_FRAGMENT */
+                      )) : vue.createCommentVNode("v-if", true),
+                      $setup.userStore.userInfo.type == "5" ? (vue.openBlock(), vue.createElementBlock("view", {
+                        key: 1,
+                        class: ""
+                      }, [
                         vue.createElementVNode(
                           "view",
                           { class: "" },
-                          vue.toDisplayString(subItem.remark),
+                          vue.toDisplayString(item.remark),
                           1
                           /* TEXT */
                         ),
@@ -25070,13 +25182,13 @@ This will fail in production.`);
                         vue.createElementVNode("view", { class: "my-[10px]" }, [
                           vue.createVNode($setup["Upload"], {
                             disabled: true,
-                            value: subItem.taskCompletionFileRespList.map((item) => {
-                              if (item.fileType == 1)
-                                return item.filePath;
+                            value: item.taskCompletionFileRespList.map((item2) => {
+                              if (item2.fileType == 1)
+                                return item2.filePath;
                             })
                           }, null, 8, ["value"])
                         ]),
-                        subItem.address ? (vue.openBlock(), vue.createElementBlock("view", {
+                        item.address ? (vue.openBlock(), vue.createElementBlock("view", {
                           key: 0,
                           class: "text-[13px] text-[#999] flex gap-10"
                         }, [
@@ -25084,12 +25196,12 @@ This will fail in production.`);
                           vue.createElementVNode(
                             "text",
                             null,
-                            vue.toDisplayString(subItem.address),
+                            vue.toDisplayString(item.address),
                             1
                             /* TEXT */
                           )
                         ])) : vue.createCommentVNode("v-if", true)
-                      ])
+                      ])) : vue.createCommentVNode("v-if", true)
                     ]),
                     _: 2
                     /* DYNAMIC */
@@ -27821,13 +27933,13 @@ This will fail in production.`);
   __definePage("pages/map/index", PagesMapIndex);
   __definePage("pages/map/search", PagesMapSearch);
   const _sfc_main = {
-    onLaunch: function() {
+    onLaunch: async function() {
     },
     onShow: function() {
-      formatAppLog("log", "at App.vue:7", "App Show");
+      formatAppLog("log", "at App.vue:6", "App Show");
     },
     onHide: function() {
-      formatAppLog("log", "at App.vue:10", "App Hide");
+      formatAppLog("log", "at App.vue:9", "App Hide");
     }
   };
   const App = /* @__PURE__ */ _export_sfc(_sfc_main, [["__file", "C:/Users/admin/Desktop/work/ds-move/App.vue"]]);

@@ -11,8 +11,8 @@
 						@click="state.setDefault(searchFrom.signEndTime1, 1)"></up-datetime-picker>
 				</view>
 				<template v-if="userStore.userInfo.type == '3'">
-					<up-search placeholder="取保候审人姓名" v-model="state.nickName" maxlength="20" :showAction="false"
-						class="pt-[10px] px-[10px]" @search="onSearch()"></up-search>
+					<up-search placeholder="取保候审人姓名" v-model="searchFrom.nickName" maxlength="20" :showAction="false"
+						class="pt-[10px] px-[10px]" @search="state.onSearch()"></up-search>
 					<up-datetime-picker hasInput v-model="searchFrom.date1" title="选择日期" class="w-[200px] m-[10px]"
 						mode="date" ref="dateRef" placeholder="选择日期" @confirm="state.onSearch"
 						@click="state.setDefault(searchFrom.date1)"></up-datetime-picker>
@@ -257,5 +257,9 @@
 	:deep(.u-steps-item__content--column) {
 		margin-top: 0px !important;
 		padding-bottom: 16px !important;
+	}
+	:deep(.u-datetime-picker__has-input){
+		z-index: 99;
+		background-color: #fff;
 	}
 </style>

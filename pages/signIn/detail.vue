@@ -102,7 +102,7 @@ onLoad(async (e) => {
     detailInfo.value = result;
     if (result.appealStatus == "0") {
       uni.setNavigationBarTitle({
-        title: "签到申诉",
+        title: "申诉处理",
       });
     }
   }

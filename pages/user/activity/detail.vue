@@ -9,39 +9,57 @@
 			<u-line></u-line>
 			<view class="text-[18px] font-bold my-[20px]"> 完成情况 </view>
 			<up-collapse :border="false">
-				<up-collapse-item :border="false" v-for="subItem in detailInfo.taskCompletionRespList" :key="subItem">
+				<up-collapse-item :border="false" v-for="item in detailInfo.taskCompletionRespList" :key="item">
 					<template #icon>
 						<!-- <image src="../../../static/logo.png" mode="" class="w-[50px] h-[50px] rounded-[6px]" /> -->
-						<up-avatar :src="uni.BASE_FILE_URL + subItem.avatar" :size="50" shape="square"></up-avatar>
+						<up-avatar :src="uni.BASE_FILE_URL + item.avatar" :size="50" shape="square"></up-avatar>
 					</template>
 					<template #title>
 						<view class="flex flex-col justify-between gap-20 text-[13px] text-[#999]">
 							<view class="">
 								<text class="text-[16px] font-bold text-[#333]">{{
-                  subItem.completeName
+                  item.completeName
                 }}</text>
-								({{ subItem.accusationTypeStr }})
+								({{ item.accusationTypeStr }})
 							</view>
 							<view class="">
-								{{ subItem.completeTime }}
+								{{ item.completeTime }}
 							</view>
 						</view>
 					</template>
 					<template #value>
 						<text class="text-[13px] text-[#999]">折叠</text>
 					</template>
-					<view class="">
+					<view class="mt-[10px]" v-for="subItem in item.taskCompletionRespList" :key="subItem"
+						v-if="userStore.userInfo.type=='3'">
 						<view class="">
 							{{ subItem.remark }}
 						</view>
 						<!-- <view class="my-[10px]"> pdf </view> -->
 						<view class="my-[10px]">
 							<Upload :disabled="true"
-								:value="subItem.taskCompletionFileRespList.map(item=>{if(item.fileType==1)return item.filePath})" />
+								:value="subItem.taskCompletionFileRespList?.map(item=>{if(item.fileType==1)return item.filePath})" />
+						</view>
+						<view class="my-[10px] text-[13px] text-[#999]">
+							{{subItem.completeTime}}
 						</view>
 						<view class="text-[13px] text-[#999] flex gap-10" v-if="subItem.address">
 							<up-icon name="map-fill"></up-icon>
 							<text>{{ subItem.address }}</text>
+						</view>
+					</view>
+					<view class="" v-if="userStore.userInfo.type=='5'">
+						<view class="">
+							{{ item.remark }}
+						</view>
+						<!-- <view class="my-[10px]"> pdf </view> -->
+						<view class="my-[10px]">
+							<Upload :disabled="true"
+								:value="item.taskCompletionFileRespList.map(item=>{if(item.fileType==1)return item.filePath})" />
+						</view>
+						<view class="text-[13px] text-[#999] flex gap-10" v-if="item.address">
+							<up-icon name="map-fill"></up-icon>
+							<text>{{ item.address }}</text>
 						</view>
 					</view>
 				</up-collapse-item>

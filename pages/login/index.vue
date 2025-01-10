@@ -78,7 +78,8 @@
 		computed
 	} from 'vue';
 	import {
-		onLoad
+		onLoad,
+		onShow
 	} from '@dcloudio/uni-app'
 	import {
 		useUserStore
@@ -232,6 +233,10 @@
 				})
 		}
 	}
+	onShow(()=>{
+		form.userPassword =''
+		form.smsVerifyCode =''
+	})
 	onLoad(() => {
 		onUpdate()
 		uni.getSystemInfo({

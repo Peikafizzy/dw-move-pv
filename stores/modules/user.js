@@ -12,7 +12,7 @@ export const useUserStore = defineStore({
 		longitude: '',
 		latitude: '',
 		address: '',
-		appVersion:'',
+		appVersion: '',
 		mapDetail: {},
 		timer: '',
 		interval: '',
@@ -43,7 +43,7 @@ export const useUserStore = defineStore({
 				retCode,
 				retMessage
 			} = await uni.Request.exit()
-			if (retCode == '000'||retCode=='401') {
+			if (retCode == '000' || retCode == '401') {
 				this.token = ''
 				// uni.showToast({
 				// 	icon: 'none',
@@ -83,7 +83,8 @@ export const useUserStore = defineStore({
 					that.mapDetail = data.addressComponent
 				},
 				fail: function() {
-					uni.Request.savePositionAbnormalAlarm()
+					if (that.userInfo.type == '5')
+						uni.Request.savePositionAbnormalAlarm()
 					uni.showToast({
 						title: '获取地址失败，将导致部分功能不可用',
 						icon: 'none'
@@ -92,33 +93,34 @@ export const useUserStore = defineStore({
 			});
 		},
 		async savePos() {
-			this.getLocalAddress()
-			const res = await uni.Request.savePosition({
-				address: this.address,
-				positionX: this.longitude,
-				positionY: this.latitude
-			})
-			if (res.retCode == '000') {
+			// this.getLocalAddress()
+			// const res = await uni.Request.savePosition({
+			// 	address: this.address,
+			// 	positionX: this.longitude,
+			// 	positionY: this.latitude
+			// })
+			// if (res.retCode == '000') {
 
-			}
+			// }
 		},
 		//定时保存
 		async saveInterval() {
-			const {
-				retCode,
-				result
-			} = await uni.Request.getUserPositionFrequency()
-			if (retCode == '000')
-				if (result !== this.interval) {
-					// 如果频率变了,更新
-					this.interval = result
-				}
-			if (!this.timer || result !== this.interval) {
-				this.savePos()
-				this.timer = setInterval(async () => {
-					this.savePos()
-				}, 30 * 60 * 1000)
-			}
+			// let flag = false
+			// const {
+			// 	retCode,
+			// 	result
+			// } = await uni.Request.getUserPositionFrequency()
+			// if (retCode == '000')
+			// 	if (result !== this.interval) {
+			// 		// 如果频率变了,更新
+			// 		this.interval = result
+			// 		flag = true
+			// 	}
+			// if (!this.timer || flag) {
+			// 	this.timer = setInterval(async () => {
+			// 		this.savePos()
+			// 	},  10000)
+			// }
 		}
 	},
 	persist: piniaPersistConfig("geeker-user")

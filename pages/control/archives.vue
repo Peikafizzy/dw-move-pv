@@ -65,9 +65,7 @@
       ></up-cell>
       <up-cell size="large" title="监管人" :border="false">
         <template #value>
-          {{
-            
-          }}
+          {{ supervisor }}
         </template>
       </up-cell>
       <up-cell
@@ -107,10 +105,16 @@ const toCode = () => {
     url: "/pages/control/qrcode?id=" + info.value.accountId,
   });
 };
-const supervisor = computed(()=>{
-	// if()
-	return info.policeUserName&& `${info.policeUserName}(民警)`+info.procuratorUserName&&`${info.procuratorUserName}(检察官)`
-})
+const supervisor = computed(() => {
+  // if()
+  const police = info.value.policeUserName
+    ? `${info.value.policeUserName}(民警)`
+    : "";
+  const procurator = info.value.procuratorUserName
+    ? `${info.value.procuratorUserName}(检察官)`
+    : "";
+  return [police, procurator].filter(Boolean).join("、");
+});
 onLoad(async (e) => {
   const { retCode, result } = await uni.Request.getNonCustodialAccountInfo({
     accountId: e.id,

@@ -84,6 +84,9 @@
 		useUserStore
 	} from '@/stores/modules/user'
 	import {
+		useLocalStore
+	} from '@/stores/modules/locate'
+	import {
 		onLoad,
 		onShow,
 		onHide
@@ -98,6 +101,7 @@
 	import Tabbar from '@/components/Tabbar';
 	import cellGroup from '../../uni_modules/uview-plus/components/u-cell-group/cellGroup';
 	const userStore = useUserStore()
+	const localStore = useLocalStore()
 	const state = reactive({
 		videoShow: false,
 		messageShow:false,
@@ -162,7 +166,6 @@
 		const res = await api[userStore.userInfo.type]()
 		if (res.retCode == '000')
 			state.mp4Url = res.result.configValue
-		console.log(1244,state.mp4Url);
 		if (userStore.userInfo.type == '5') {
 			// 最新一条消息
 			const res2 = await uni.Request.getHomePageMessage()
@@ -207,7 +210,7 @@
 	}
 	onShow(() => {
 		if (userStore.userInfo.type == '5')
-			userStore.saveInterval()
+			localStore.saveInterval()
 		getNowTime()
 		state.timer = setInterval(() => {
 			getNowTime()
