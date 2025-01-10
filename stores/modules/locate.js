@@ -48,13 +48,13 @@ export const useLocalStore = defineStore({
 			this.getLocalAddress()
 			setTimeout(async () => {
 				const res = await uni.Request.savePosition({
+					apiFile: 111,
 					address: that.address,
 					positionX: that.longitude,
 					positionY: that.latitude
 				})
 				if (res.retCode == '000') {}
 			}, 1000)
-
 		},
 		//定时保存
 		async saveInterval() {
@@ -71,6 +71,7 @@ export const useLocalStore = defineStore({
 					flag = true
 				}
 			if (!this.timer || flag) {
+				this.savePos()
 				this.timer = setInterval(async () => {
 					this.savePos()
 				}, this.interval* 60*1000)

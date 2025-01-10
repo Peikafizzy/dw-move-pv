@@ -77,10 +77,10 @@
 					class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px]"
 					v-for="item in state.list" :key="item" @click="toDetail(item)">
 					<view class="absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]" :style="{
-              color: state.colorObj[item.type],
-              background: state.bgcolorObj[item.type],
+              color: state.colorObj[item.appealStatus],
+              background: state.bgcolorObj[item.appealStatus],
             }">
-						{{ state.appealStatusObj[item.type] }}
+						{{ state.appealStatusObj[item.appealStatus] }}
 					</view>
 					<view class="font-bold text-[18px] text-[#333]">
 						{{ item.nickName + "提交的签到申诉" }}

@@ -6655,6 +6655,7 @@ This will fail in production.`);
         this.getLocalAddress();
         setTimeout(async () => {
           const res = await uni.Request.savePosition({
+            apiFile: 111,
             address: that.address,
             positionX: that.longitude,
             positionY: that.latitude
@@ -6678,6 +6679,7 @@ This will fail in production.`);
           }
         }
         if (!this.timer || flag2) {
+          this.savePos();
           this.timer = setInterval(async () => {
             this.savePos();
           }, this.interval * 60 * 1e3);
@@ -16777,11 +16779,11 @@ This will fail in production.`);
                       {
                         class: "absolute right-0 top-0 px-[10px] py-[4px] rounded-[4px]",
                         style: vue.normalizeStyle({
-                          color: $setup.state.colorObj[item.type],
-                          background: $setup.state.bgcolorObj[item.type]
+                          color: $setup.state.colorObj[item.appealStatus],
+                          background: $setup.state.bgcolorObj[item.appealStatus]
                         })
                       },
-                      vue.toDisplayString($setup.state.appealStatusObj[item.type]),
+                      vue.toDisplayString($setup.state.appealStatusObj[item.appealStatus]),
                       5
                       /* TEXT, STYLE */
                     ),
@@ -27933,13 +27935,13 @@ This will fail in production.`);
   __definePage("pages/map/index", PagesMapIndex);
   __definePage("pages/map/search", PagesMapSearch);
   const _sfc_main = {
-    onLaunch: async function() {
+    onLaunch: function() {
     },
     onShow: function() {
-      formatAppLog("log", "at App.vue:6", "App Show");
+      formatAppLog("log", "at App.vue:7", "App Show");
     },
     onHide: function() {
-      formatAppLog("log", "at App.vue:9", "App Hide");
+      formatAppLog("log", "at App.vue:10", "App Hide");
     }
   };
   const App = /* @__PURE__ */ _export_sfc(_sfc_main, [["__file", "C:/Users/admin/Desktop/work/ds-move/App.vue"]]);
