@@ -46,7 +46,6 @@
 	const h5FaceVerifyPlugin = uni.requireNativePlugin('DC-WBH5FaceVerifyService');
 	// #endif
 	import {
-		onLoad,
 		onShow,
 		onHide
 	} from '@dcloudio/uni-app'
@@ -122,7 +121,8 @@
 							retCode,
 							retMessage
 						} = await uni.Request.signIn({
-							signRecordId: state.signRecordId
+							signRecordId: state.signRecordId,
+							address:userStore.address
 						})
 						if (retCode == '000') {
 							uni.showToast({
@@ -142,10 +142,8 @@
 			});
 		}
 	}
-	onLoad(() => {
-		init()
-	})
 	onShow(() => {
+		init()
 		state.timer = setInterval(() => {
 			state.currentTime = moment(undefined, 3)
 		}, 1000)

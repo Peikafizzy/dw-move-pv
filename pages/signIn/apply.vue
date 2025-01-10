@@ -7,8 +7,8 @@
 				<up-textarea v-model="form.appealReason" placeholder="请输入申诉原因" count maxlength="200"></up-textarea>
 			</up-form-item>
 			<up-form-item label="审批人" prop="auditName" borderBottom required>
-				<view class="">
-					{{form.auditName}}
+				<view class="" v-if="form.auditName">
+					{{form.auditName}} (民警)
 				</view>
 			</up-form-item>
 		</up-form>

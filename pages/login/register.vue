@@ -77,7 +77,7 @@
 
 		<view class="my-[60px] flex justify-center">
 			<view class="w-[250px]">
-				<up-button type="primary" @click="onSubmit" shape="circle" v-if="state.current=='2'">
+				<up-button type="primary" @click="onSubmit" shape="circle" v-if="state.current=='2'" :loading="state.loading">
 					提交
 				</up-button>
 				<up-button type="primary" @click="onNext" shape="circle" v-else>
@@ -125,6 +125,7 @@
 		current: '0',
 		password: true,
 		cpassword: true,
+		loading:false,
 		sexShow: false,
 		columns: [
 			[{
@@ -189,7 +190,7 @@
 				trigger: ['blur', 'change'],
 			}, ],
 			idNumber: [{
-					type: 'number',
+					type: 'any',
 					required: true,
 					message: '请输入身份证号',
 					trigger: ['blur', 'change'],
@@ -287,6 +288,7 @@
 		console.log(form);
 		const valid = await formRef.value.validate();
 		if (valid) {
+			state.loading = true
 			form.provinceCode = form.address[2].districtCode
 			form.cityCode = form.address[1].districtCode
 			form.areaCode = form.address[0].districtCode
@@ -294,6 +296,7 @@
 				...form
 			})
 			if (res.retCode === '000') {
+				state.loading = false
 				uni.reLaunch({
 					url: '/pages/login/index'
 				})

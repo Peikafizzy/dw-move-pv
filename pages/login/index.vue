@@ -44,7 +44,7 @@
 			</up-form>
 			<view class="my-[20px] flex justify-center">
 				<view class="w-[250px] mt-[40px]">
-					<up-button type="primary" @click="onSubmit" shape="circle">
+					<up-button type="primary" @click="onSubmit" shape="circle" :loading="state.loading">
 						登录
 					</up-button>
 				</view>
@@ -95,6 +95,7 @@
 		message: false,
 		device: null,
 		show: false,
+		loading:false,
 		percentage: 0,
 	})
 
@@ -144,6 +145,7 @@
 	const onSubmit = async () => {
 		const valid = await loginForm.value.validate();
 		if (valid) {
+			state.loading = true
 			const {
 				retCode,
 				result
@@ -155,6 +157,7 @@
 				oaid: state.device.oaid,
 				userType: userStore.userInfo.type,
 			})
+			state.loading = false
 			if (retCode == '000') {
 				userStore.setToken(result)
 				uni.reLaunch({

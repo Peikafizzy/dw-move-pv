@@ -4,8 +4,7 @@
 			<up-form-item label="完成情况描述" prop="remark" borderBottom required>
 				<up-textarea v-model="form.remark" placeholder="请输入完成情况描述" count maxlength="200"></up-textarea>
 			</up-form-item>
-
-			<up-form-item label="附件" prop="pList" borderBottom>
+			<up-form-item label="附件" prop="pList" borderBottom v-if="false">
 				<Upload :type="0" :pathType="2" />
 			</up-form-item>
 			<up-form-item label="图片(仅支持jpg,jpeg,png)" prop="picList" borderBottom required>
@@ -13,7 +12,7 @@
 			</up-form-item>
 			<up-form-item label="位置地点" prop="address" borderBottom>
 				<view class="flex-1" @click="toMap">
-					<up-input v-model="form.address" border="bottom" readonly placeholder="请选择省市区" suffixIcon="map-fill"
+					<up-input v-model="form.address" border="bottom" readonly placeholder="请选择位置地点" suffixIcon="map-fill"
 						style="pointer-events: none;"></up-input>
 				</view>
 			</up-form-item>

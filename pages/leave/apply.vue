@@ -28,8 +28,11 @@
 				<up-textarea v-model="form.leaveReason" placeholder="请输入请假事由" count maxlength="200"></up-textarea>
 			</up-form-item>
 			<up-form-item label="审批人" prop="auditId" borderBottom required>
-				<view class="my-[10px]">
+				<view class="my-[10px]" v-if="form.auditId">
 					{{form.auditName +' (民警)'}}
+				</view>
+				<view class="my-[10px]" v-else>
+					--
 				</view>
 			</up-form-item>
 		</up-form>

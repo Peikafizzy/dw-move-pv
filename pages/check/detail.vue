@@ -3,13 +3,13 @@
 		<u-icon :name="state.statusImgObj['0']" class="absolute right-[20px] top-[20px]" size="60"></u-icon>
 		<Description label="抽查对象" :value="detailInfo.nickName" />
 		<Description label="抽查时间" :value="detailInfo.spotCheckStartTime" />
-		<template v-if="detailInfo.spotCheckResult!=2">
-			<Description label="回复时间" :value="detailInfo.answerTime" />
+		<template v-if="detailInfo.spotCheckResult!=2||userStore.userInfo.type=='3'">
+			<Description label="回复时间" :value="detailInfo.answerTime||'--'" />
 			<Description label="位置地点">
 				<template #value>
 					<view class="flex justify-between">
 						<view class="">
-							{{detailInfo.address}}
+							{{detailInfo.address||'--'}}
 						</view>
 						<view class="text-[#0055ff] font-normal" v-if="detailInfo.positionX">
 							<u-icon name="../../static/icon/guide.png" size="24" @click="state.toMap" ></u-icon>

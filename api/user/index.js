@@ -9,6 +9,11 @@ export default {
 		url: '/app/nonCustodial/account/getUserPositionFrequency',
 		method: 'get'
 	},
+	getHomePageMessage: {
+		title: '获取首页消息弹窗',
+		url: '/app/nonCustodial/message/getHomePageMessage',
+		method: 'get'
+	},
 	savePosition: {
 		title: '保存定位信息',
 		url: '/app/position/savePosition',

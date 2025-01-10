@@ -16,7 +16,7 @@ export default {
   },
   listNonCustodialSignPage: {
   	title: '非羁押人员签到记录分页列表',
-  	url: '/app/signAppeal/listNonCustodialSignPage',
+  	url: '/app/sign/listNonCustodialSignPage',
   	method: 'GET'
   },
   signAppealApproval: {
@@ -96,7 +96,7 @@ export default {
   },
   listExceptionPage: {
   	title: '获取异常报告分页列表',
-  	url: '/app/charge/scoreRecord/listExceptionPage',
+  	url: '/app/alarm/listExceptionPage',
   	method: 'get'
   },
   insertTask: {

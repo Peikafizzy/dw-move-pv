@@ -110,7 +110,7 @@ const overSize = () => {
   console.log(props.limitSize);
   uni.showToast({
     icon: "none",
-    title: "文件不可大于" + props.limitSize / 1024 + "MB",
+    title: "文件不可大于" + props.limitSize / 1024 / 1024 + "MB",
   });
 };
 
@@ -128,19 +128,25 @@ const afterRead = async (event) => {
   });
   for (let i = 0; i < lists.length; i++) {
     const result = await uploadFilePromise(lists[i].url);
-    let item = fileList.value[fileListLen];
-	console.log(result);
-    fileList.value.splice(fileListLen, 1, {
-      ...item,
-      status: "success",
-      message: "",
-      url: result,
-    });
-    emit(
-      "update:value",
-      fileList.value.map((item) => item.url?.replace(BASE_FILE_URL,''))
-    );
-    fileListLen++;
+	if(result){
+		let item = fileList.value[fileListLen];
+		console.log(result);
+		fileList.value.splice(fileListLen, 1, {
+		  ...item,
+		  status: "success",
+		  message: "",
+		  url: result,
+		});
+		emit(
+		  "update:value",
+		  fileList.value.map((item) => item.url?.replace(BASE_FILE_URL,''))
+		);
+		fileListLen++;
+	}else{
+		console.log(123);
+		fileList.value.pop()
+	}
+    
   }
 };
 
@@ -181,8 +187,16 @@ const uploadFilePromise = (url) => {
       name: "file",
       success: (res) => {
         setTimeout(() => {
-          // if (res.data.retCode == '000')
-          resolve(JSON.parse(res.data).result);
+			let data = JSON.parse(res.data)
+          if (data.retCode == '000')
+          resolve(data.result);
+		  else{
+			  uni.showToast({
+			  	icon:'none',
+			  			title:data.retMessage
+			  })
+			  resolve(false);
+		  }
         }, 1000);
       },
     });

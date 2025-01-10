@@ -41,6 +41,7 @@
 				<view class="text-[13px] bg-white rounded-[8px] border border-[#ccc] border-solid my-[10px] p-[10px]">
 					<view class="" v-if="state.paddingList.length">
 						<view class="flex justify-between items-center py-[6px]" v-for="item in state.paddingList"
+						@click="toDeal(item)"
 							:key="item">
 							<view class="flex space-x-2 items-center">
 								<view class="border-[4px] w-0 h-0 rounded-[4px] border-solid border-[#2979ff]">
@@ -68,6 +69,7 @@
 					:src="uni.BASE_FILE_URL+state.mp4Url" :show-mute-btn="true"></video>
 			</view>
 		</view>
+		<up-modal :show="state.messageShow" title="提示" :content='state.message'  @confirm="state.messageShow=false"></up-modal>
 		<!-- 自定义tabbar -->
 		<Tabbar :type="userStore.userInfo.type"></Tabbar>
 	</view>
@@ -98,6 +100,9 @@
 	const userStore = useUserStore()
 	const state = reactive({
 		videoShow: false,
+		messageShow:false,
+		loading:false,
+		message:'',
 		info: '',
 		currentTime: '',
 		currentDate: '',
@@ -116,9 +121,26 @@
 			url: path
 		})
 	}
-	const playMp4 = () =>{
-		if(state.mp4Url)
-		state.videoShow=true
+	const toDeal = (item) => {
+		console.log(item);
+		
+		if(item.bizType == '0'){
+			uni.navigateTo({
+				url: '/pages/leave/detail?id=' + item.bizId,
+			});
+		}else if(item.bizType == '1'){
+			uni.navigateTo({
+				url: '/pages/signIn/detail?id=' + item.bizId,
+			});
+		}else if(item.bizType == '2'){
+			uni.navigateTo({
+				url: '/pages/admin/appeal/detail?id=' + item.bizId,
+			});
+		}
+
+	};
+	const playMp4 = () => {
+		if (state.mp4Url) state.videoShow = true;
 		else uni.showToast({
 			icon:'none',
 			title:'暂无操作视频'
@@ -141,16 +163,25 @@
 		if (res.retCode == '000')
 			state.mp4Url = res.result.configValue
 		console.log(1244,state.mp4Url);
-		//获取二维码
 		if (userStore.userInfo.type == '5') {
+			// 最新一条消息
+			const res2 = await uni.Request.getHomePageMessage()
+			if (res2.retCode == '000') {
+				if(res2.result){
+					state.messageShow =true
+					state.message =res2.result
+				}
+			}
+			//获取二维码
 			const res1 = await uni.Request.generateCodeToStream({
 				apiFile: 111
 			})
 			if (res1.retCode == '000') {
 				state.codeImg = res1.result.qrCode
 			}
-			// state.codeImg = getObjectURL(res1,'image/png');
+			
 		} else {
+			// 待办审批
 			const res1 = await uni.Request.listPendApprovalMessage()
 			if (res1.retCode == '000') {
 				state.paddingList = res1.result

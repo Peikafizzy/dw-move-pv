@@ -23,6 +23,10 @@
 			type: String,
 			default: '60'
 		},
+		limitSize:{
+			type: Number,
+			default: 10,
+		},
 		shape: {
 			type: String,
 			default: 'circle'
@@ -47,7 +51,16 @@
 			count: 1, // 默认选择一张图片
 			success: function(res) {
 				const tempFilePaths = res.tempFilePaths;
-				console.log('选择的图片路径：', res, tempFilePaths[0]);
+				console.log('选择的图片路径：', res);
+				const size = res.tempFiles[0].size / 1024 / 1024; // 计算文件大小（单位：M）
+				console.log(size);
+				if (size > props.limitSize) {
+				  uni.showToast({
+				    title: `文件大小不能超过${props.limitSize}M`,
+				    icon: "none",
+				  });
+				  return
+				}
 				uni.uploadFile({
 					url: BASE_URL + '/sys/common/upload/5',
 					filePath: tempFilePaths[0],

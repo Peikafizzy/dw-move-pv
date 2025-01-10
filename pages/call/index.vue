@@ -2,7 +2,7 @@
 	<view class="overflow-hidden">
 		<up-search placeholder="取保候审人姓名" v-model="state.nickName" maxlength="20" :showAction="false" class="pt-[10px] px-[10px]"
 			v-if="userStore.userInfo.type=='3'" @search="onSearch"></up-search>
-		<scroll-view class="h-[90vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
+		<scroll-view class="h-[92vh] mb-[50px]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view
 				class="relative text-[#666] bg-white rounded-[6px] border border-[#ccc] border-solid m-[16px] p-[16px] flex items-center"
 				v-for="item in state.list" :key="item" @click="toDetail(item.callRecordId)">
@@ -11,7 +11,7 @@
 					{{state.statusObj[item.callStatus]}}
 				</view>
 				<!-- <image :src="uni.BASE_FILE_URL+item.avatar" mode="" class="w-[72px] h-[72px] rounded-[4px] mr-[10px]"></image> -->
-				<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="72" shape="square" class="mr-[10px]"></up-avatar>
+				<up-avatar :src="uni.BASE_FILE_URL+item.avatar" :size="72" shape="square" class="mr-[10px]" v-if="userStore.userInfo.type=='5'"></up-avatar>
 				<view class="flex-1">
 					<view v-if="userStore.userInfo.type=='5'">
 						<text class="font-bold text-[18px] text-[#333]">{{item.callName}}</text>

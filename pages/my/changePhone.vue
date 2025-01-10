@@ -86,12 +86,13 @@
 			} = await uni.Request.updateUserPhone(form)
 			if (retCode == '000') {
 				let res = await userStore.Logout()
-				if (res)
+				if (res) {
 					globalStore.setGlobalState('selectTab', '0')
-				// uni.showToast({
-				// 	title: '修改成功',
-				// 	icon: 'none'
-				// })
+					uni.showToast({
+						title: '修改成功',
+						icon: 'none'
+					})
+				}
 			}
 		}
 	}

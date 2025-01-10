@@ -12,24 +12,12 @@
       :value="detailInfo.appealName || detailInfo.nickName"
     />
     <Description
-      label="签到时间"
-      :value="detailInfo.signTime"
-      v-if="userStore.userInfo.type == '5'"
-    />
-    <Description
       label="提交时间"
       :value="detailInfo.appealTime"
-      v-if="userStore.userInfo.type == '3'"
     />
     <Description
       label="申诉事件"
       :value="detailInfo.appealEvent"
-      v-if="userStore.userInfo.type == '3'"
-    />
-    <Description
-      label="异常类型"
-      :value="state.exceptionTypeObj[detailInfo.exceptionType]"
-      v-if="userStore.userInfo.type == '5'"
     />
     <Description label="申诉原因" :value="detailInfo.appealReason" />
     <Upload :disabled="true" :value="detailInfo.filePathList" />
@@ -53,12 +41,6 @@
       <Description
         label="审批结果"
         :value="detailInfo.auditResult == '1' ? '通过' : '拒绝'"
-        v-if="userStore.userInfo.type == '3'"
-      />
-      <Description
-        label="审批结果"
-        :value="detailInfo.appealStatus == '1' ? '通过' : '拒绝'"
-        v-if="userStore.userInfo.type == '5'"
       />
       <Description
         label="审批意见"
@@ -66,7 +48,7 @@
       />
     </template>
     <template
-      v-if="detailInfo.auditStatus == '0' && userStore.userInfo.type == '5'"
+      v-if="detailInfo.auditStatus == '0' && userStore.userInfo.type == '3'"
     >
       <Description label="审批意见" bold>
         <template #value>
@@ -129,15 +111,12 @@ const onSubmit = async (auditResult) => {
 };
 onLoad(async (e) => {
   state.appealRecordId = e.id;
-  let api = {
-    3: uni.Request.appealRecordDetail,
-    5: uni.Request.getSignAppealInfo,
-  };
   const { retCode, result } = await uni.Request.appealRecordDetail({
     appealRecordId: e.id,
     // signAppealId: e.id
   });
-  if (retCode == "000") detailInfo.value = result;
+  if (retCode == "000") {detailInfo.value = result;
+  detailInfo.value.filePathList = result.fileRespList.map(item=>item.filePath)}
 });
 </script>
 

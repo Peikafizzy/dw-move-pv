@@ -9,8 +9,8 @@
 				<Upload v-model:value="form.filePathList" :max="6" :pathType="4" />
 			</up-form-item>
 			<up-form-item label="审批人" prop="auditName" borderBottom required>
-				<view class="">
-					{{form.auditName}}
+				<view class="" v-if="form.auditName">
+					{{form.auditName}} (民警)
 				</view>
 			</up-form-item>
 		</up-form>

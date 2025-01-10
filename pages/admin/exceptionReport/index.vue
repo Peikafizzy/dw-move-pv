@@ -18,12 +18,12 @@
 					</view>
 				</view>
 				<view class="bg-[#fff5f4] text-[#f00] flex justify-between px-[10px] py-[6px] my-[5px] rounded-[4px]"
-					v-for="subItem in item.scoreRecordList" :key="subItem">
+					v-for="subItem in item.alarmRecordList" :key="subItem">
 					<view class="">
 						{{subItem.exceptionNum}}次
 					</view>
 					<view class="">
-						{{subItem.behavior}}
+						{{subItem.remark}}
 					</view>
 					<view class="">
 						{{subItem.totalScore}}分

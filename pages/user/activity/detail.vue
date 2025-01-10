@@ -47,7 +47,7 @@
 				</up-collapse-item>
 			</up-collapse>
 		</view>
-		<view class="fixed bottom-0 w-[90%]" v-if="userStore.userInfo.type == '5'">
+		<view class="fixed bottom-0 w-[90%]" v-if="userStore.userInfo.type == '5'&&detailInfo.taskCompleteResult=='0'">
 			<up-button type="primary" text="填写完成情况" shape="square" @click="toFinish"></up-button>
 		</view>
 	</view>
