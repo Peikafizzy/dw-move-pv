@@ -1,9 +1,10 @@
 import { BASE_URL } from '@/config'
 import { useUserStore } from '@/stores/modules/user'
-
+import { useLocalStore } from '@/stores/modules/locate'
 class Http {
   config() {
     const userStore = useUserStore()
+	const localStore = useLocalStore()
     // 基础配置
     const config = {
       // 超时
@@ -11,7 +12,7 @@ class Http {
       header: {
         'Content-Type': 'application/json',
         Authorization: userStore.token,
-		PositionFrequency:userStore.interval,
+		PositionFrequency:localStore.interval,
 		appVersion:userStore.appVersion
         // account: '13045951949',
         // companyId: '7542624237258260480'

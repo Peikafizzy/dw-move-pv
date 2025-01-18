@@ -7,7 +7,7 @@
 				<view class="mr-[12px] relative w-[80px]">
 					<!-- <image src="@/static/image/1.png" mode="" class="w-[50px] h-[50px] rounded-[25px] absolute"
 						:style="{left: `${index*20}px`}" v-for="(item,index) in 2"></image> -->
-					<up-avatar :src="state.getUrl(item)[index]" :size="50" shape="circle" class="absolute" :style="{left: `${index*20}px`}" v-for="(item,index) in 2"></up-avatar>
+					<up-avatar :src="state.getUrl(item)[index]" :size="50" shape="circle" class="absolute" :style="{left: `${index*20}px`}" v-for="(subItem,index) in 2" :key="index"></up-avatar>
 				</view>
 				<view class="flex-1">
 					<view>
@@ -48,7 +48,7 @@
 		nickName:'',
 		loadStatus: 'loadmore',
 		getUrl(item){
-			return [item.firstUserAvatar,item.secondUserAvatar]
+			return [uni.BASE_FILE_URL+item.firstUserAvatar,uni.BASE_FILE_URL+item.secondUserAvatar]
 		}
 	})
 	const getList = async () => {

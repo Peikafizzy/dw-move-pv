@@ -71,10 +71,14 @@ export const useLocalStore = defineStore({
 					flag = true
 				}
 			if (!this.timer || flag) {
-				this.savePos()
-				this.timer = setInterval(async () => {
+				let that =this
+				setTimeout(async () => {
 					this.savePos()
-				}, this.interval* 60*1000)
+					this.timer = setInterval(async () => {
+						this.savePos()
+					}, this.interval* 60*1000)
+				},1000)
+				
 			}
 		}
 	},

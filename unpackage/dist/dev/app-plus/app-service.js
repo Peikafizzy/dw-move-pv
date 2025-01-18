@@ -6679,10 +6679,12 @@ This will fail in production.`);
           }
         }
         if (!this.timer || flag2) {
-          this.savePos();
-          this.timer = setInterval(async () => {
+          setTimeout(async () => {
             this.savePos();
-          }, this.interval * 60 * 1e3);
+            this.timer = setInterval(async () => {
+              this.savePos();
+            }, this.interval * 60 * 1e3);
+          }, 1e3);
         }
       }
     }
@@ -7613,8 +7615,12 @@ This will fail in production.`);
           url: path
         });
       };
+      const videoRef = vue.ref(null);
+      const closeVideo = async () => {
+        state.videoShow = false;
+      };
       const toDeal = (item) => {
-        formatAppLog("log", "at pages/home/index.vue:129", item);
+        formatAppLog("log", "at pages/home/index.vue:134", item);
         if (item.bizType == "0") {
           uni.navigateTo({
             url: "/pages/leave/detail?id=" + item.bizId
@@ -7705,7 +7711,7 @@ This will fail in production.`);
         init();
         getInfo();
       });
-      const __returned__ = { userStore, localStore, state, fullIcon, onJump, toDeal, playMp4, init, getInfo, getNowTime, computed: vue.computed, reactive: vue.reactive, get useUserStore() {
+      const __returned__ = { userStore, localStore, state, fullIcon, onJump, videoRef, closeVideo, toDeal, playMp4, init, getInfo, getNowTime, computed: vue.computed, reactive: vue.reactive, ref: vue.ref, get useUserStore() {
         return useUserStore;
       }, get useLocalStore() {
         return useLocalStore;
@@ -7868,7 +7874,7 @@ This will fail in production.`);
       $setup.state.videoShow ? (vue.openBlock(), vue.createElementBlock("view", {
         key: 0,
         class: "overlay",
-        onClick: _cache[1] || (_cache[1] = ($event) => $setup.state.videoShow = false)
+        onClick: $setup.closeVideo
       }, [
         vue.createElementVNode("view", { class: "relative font-bold" }, [
           vue.createVNode(_component_u_icon, {
@@ -7876,9 +7882,11 @@ This will fail in production.`);
             class: "absolute right-0 top-0 z-20",
             size: "20",
             color: "#fff",
-            onClick: _cache[0] || (_cache[0] = ($event) => $setup.state.videoShow = false)
+            onClick: $setup.closeVideo
           }),
           vue.createElementVNode("video", {
+            ref: "videoRef",
+            id: "videoplay",
             src: _ctx.uni.BASE_FILE_URL + $setup.state.mp4Url,
             "show-mute-btn": true
           }, null, 8, ["src"])
@@ -7888,7 +7896,7 @@ This will fail in production.`);
         show: $setup.state.messageShow,
         title: "提示",
         content: $setup.state.message,
-        onConfirm: _cache[2] || (_cache[2] = ($event) => $setup.state.messageShow = false)
+        onConfirm: _cache[0] || (_cache[0] = ($event) => $setup.state.messageShow = false)
       }, null, 8, ["show", "content"]),
       vue.createCommentVNode(" 自定义tabbar "),
       vue.createVNode($setup["Tabbar"], {
@@ -14887,7 +14895,7 @@ This will fail in production.`);
                   spotCheckRecordId: map.id,
                   positionX: map.longitude,
                   positionY: map.latitude,
-                  address: "fasfsf"
+                  address: userStore.address
                 });
                 if (retCode2 == "000") {
                   uni.showToast({
@@ -25921,7 +25929,7 @@ This will fail in production.`);
         nickName: "",
         loadStatus: "loadmore",
         getUrl(item) {
-          return [item.firstUserAvatar, item.secondUserAvatar];
+          return [uni.BASE_FILE_URL + item.firstUserAvatar, uni.BASE_FILE_URL + item.secondUserAvatar];
         }
       });
       const getList = async () => {
@@ -25998,13 +26006,14 @@ This will fail in production.`);
                   (vue.openBlock(), vue.createElementBlock(
                     vue.Fragment,
                     null,
-                    vue.renderList(2, (item2, index2) => {
+                    vue.renderList(2, (subItem, index2) => {
                       return vue.createVNode(_component_up_avatar, {
-                        src: $setup.state.getUrl(item2)[index2],
+                        src: $setup.state.getUrl(item)[index2],
                         size: 50,
                         shape: "circle",
                         class: "absolute",
-                        style: vue.normalizeStyle({ left: `${index2 * 20}px` })
+                        style: vue.normalizeStyle({ left: `${index2 * 20}px` }),
+                        key: index2
                       }, null, 8, ["src", "style"]);
                     }),
                     64
@@ -29290,13 +29299,14 @@ This will fail in production.`);
   class Http {
     config() {
       const userStore = useUserStore();
+      const localStore = useLocalStore();
       const config2 = {
         // 超时
         timeout: 1e4,
         header: {
           "Content-Type": "application/json",
           Authorization: userStore.token,
-          PositionFrequency: userStore.interval,
+          PositionFrequency: localStore.interval,
           appVersion: userStore.appVersion
           // account: '13045951949',
           // companyId: '7542624237258260480'

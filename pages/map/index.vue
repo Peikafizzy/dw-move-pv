@@ -73,7 +73,7 @@
 							spotCheckRecordId: map.id,
 							positionX: map.longitude,
 							positionY: map.latitude,
-							address: 'fasfsf'
+							address: userStore.address
 						})
 						if (retCode == '000') {
 							uni.showToast({
