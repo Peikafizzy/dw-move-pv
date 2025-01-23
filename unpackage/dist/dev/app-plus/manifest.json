@@ -70,7 +70,8 @@
         ]
       },
       "apple": {
-        "dSYMs": false
+        "dSYMs": false,
+        "UIBackgroundModes": ""
       },
       "plugins": {
         "maps": {
@@ -112,6 +113,20 @@
           "isCloud": false,
           "bought": -1,
           "pid": "",
+          "parameters": {}
+        }
+      },
+      "Ba-KeepAliveSuit": {
+        "__plugin_info__": {
+          "name": "安卓保活套装（通用、常驻通知、电池优化、自启管理、后台运行等） - [试用版，仅用于自定义调试基座]",
+          "description": "在Ba-KeepAlive的基础上，新增了忽略电池优化、自启管理、常驻通知。为定位、推送、websocket、定时任务、蓝牙、聊天等保驾护航（**注意：**不保证支持所有机型和场景，建议先试用再购买）",
+          "platforms": "Android",
+          "url": "https://ext.dcloud.net.cn/plugin?id=11765",
+          "android_package_name": "",
+          "ios_bundle_id": "",
+          "isCloud": true,
+          "bought": 0,
+          "pid": "11765",
           "parameters": {}
         }
       }

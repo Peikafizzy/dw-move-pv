@@ -3,7 +3,7 @@
 		<view class="text-white text-center">
 			请选择您的身份
 		</view>
-		
+
 		<view class="bg-white p-[20px] rounded-[10px] my-[20px] text-center" @click="toLogin(5)">
 			<view class="text-[20px] font-bold"> 非羁押人员 </view>
 			<view class="text-[#999] my-[10px] text-[13px]"> 进入非羁押人员端 </view>
@@ -26,6 +26,7 @@
 		ref,
 		computed
 	} from 'vue';
+	const keepAlive = uni.requireNativePlugin('Ba-KeepAliveSuit')
 	const userStore = useUserStore()
 	const toLogin = (type) => {
 		userStore.userInfo.type = type
@@ -38,9 +39,17 @@
 		uni.getSystemInfo({
 			success: (e) => {
 				pageHeight.value = e.windowHeight
-				userStore.appVersion =e.appWgtVersion
+				userStore.appVersion = e.appWgtVersion
 			}
 		})
+		keepAlive.isIgnoringBattery(
+			res => {
+				if (!res.data.isIgnoring)
+					keepAlive.requestIgnoreBattery(
+						res => {
+							console.log(res);
+						});
+			});
 	})
 </script>
 

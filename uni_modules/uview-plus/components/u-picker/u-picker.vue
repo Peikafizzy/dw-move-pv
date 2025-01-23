@@ -146,6 +146,7 @@ export default {
             let items = this.innerColumns.map((item, index) => item[this.innerIndex[index]])
             let res = []
             items.forEach(element => {
+				if(element)
                 res.push(element['id'])
             });
             return res

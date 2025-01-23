@@ -4,6 +4,7 @@ import {
 import {
 	getAddressByCoordinate
 } from '@/utils/tools'
+const keepAlive = uni.requireNativePlugin('Ba-KeepAliveSuit')
 export const useLocalStore = defineStore({
 	id: "geeker-local",
 	state: () => ({
@@ -17,22 +18,29 @@ export const useLocalStore = defineStore({
 	getters: {},
 	actions: {
 		getLocalAddress() {
-			// 这个函数中的 that.latitude 赋值失败可能有以下几个原因:
-			// 1. 在回调函数中使用 let that = this 的方式可能会有作用域问题
-			// 2. uni.getLocation 的回调函数中 this 指向已经改变
-			// 建议改用箭头函数来保持 this 的指向:
+			let that = this
 			uni.getLocation({
-				type: 'gcj02', 
+				type: 'gcj02',
 				geocode: true,
 				success: async (res) => {
-					this.latitude = res.latitude
-					this.longitude = res.longitude
+					that.latitude = res.latitude
+					that.longitude = res.longitude
 					let data = await getAddressByCoordinate({
 						latitude: res.latitude,
 						longitude: res.longitude
 					})
-					this.address = data.formatted_address
-					this.mapDetail = data.addressComponent
+					that.address = data.formatted_address
+					that.mapDetail = data.addressComponent
+					const res1 = await uni.Request.savePosition({
+						apiFile: 111,
+						address: that.address,
+						positionX: that.longitude,
+						positionY: that.latitude
+					})
+					uni.showToast({
+						icon: 'none',
+						title: res1.retMessage
+					})
 				},
 				fail: () => {
 					uni.Request.savePositionAbnormalAlarm()
@@ -45,16 +53,10 @@ export const useLocalStore = defineStore({
 		},
 		savePos() {
 			let that = this
-			this.getLocalAddress()
-			setTimeout(async () => {
-				const res = await uni.Request.savePosition({
-					apiFile: 111,
-					address: that.address,
-					positionX: that.longitude,
-					positionY: that.latitude
-				})
-				if (res.retCode == '000') {}
-			}, 1000)
+			// this.getLocalAddress()
+
+			// 	if (res.retCode == '000') {}
+			// }, 1000)
 		},
 		//定时保存
 		async saveInterval() {
@@ -63,7 +65,6 @@ export const useLocalStore = defineStore({
 				retCode,
 				result
 			} = await uni.Request.getUserPositionFrequency()
-			this.getLocalAddress()
 			if (retCode == '000')
 				if (result !== this.interval) {
 					// 如果频率变了,更新
@@ -71,14 +72,21 @@ export const useLocalStore = defineStore({
 					flag = true
 				}
 			if (!this.timer || flag) {
-				let that =this
-				setTimeout(async () => {
-					this.savePos()
-					this.timer = setInterval(async () => {
-						this.savePos()
-					}, this.interval* 60*1000)
-				},1000)
-				
+				let that = this
+				this.getLocalAddress()
+				keepAlive.onKeep({
+						//channelId: "Ba-KeepAlive",
+						//channelName: "Ba-KeepAlive",
+						title: "定位",
+						content: "常驻定位通知",
+						// isRogue: true
+					},
+					(res) => {
+						console.log(this.interval);
+						this.timer = setInterval(async () => {
+							this.getLocalAddress()
+						}, this.interval * 60 * 1000)
+					});
 			}
 		}
 	},

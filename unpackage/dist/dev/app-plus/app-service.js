@@ -1642,6 +1642,7 @@ This will fail in production.`);
     __name: "role",
     setup(__props, { expose: __expose }) {
       __expose();
+      const keepAlive2 = requireNativePlugin("Ba-KeepAliveSuit");
       const userStore = useUserStore();
       const toLogin = (type2) => {
         userStore.userInfo.type = type2;
@@ -1657,8 +1658,18 @@ This will fail in production.`);
             userStore.appVersion = e.appWgtVersion;
           }
         });
+        keepAlive2.isIgnoringBattery(
+          (res) => {
+            if (!res.data.isIgnoring)
+              keepAlive2.requestIgnoreBattery(
+                (res2) => {
+                  formatAppLog("log", "at pages/login/role.vue:50", res2);
+                }
+              );
+          }
+        );
       });
-      const __returned__ = { userStore, toLogin, pageHeight, get onLoad() {
+      const __returned__ = { keepAlive: keepAlive2, userStore, toLogin, pageHeight, get onLoad() {
         return onLoad;
       }, get useUserStore() {
         return useUserStore;
@@ -6615,6 +6626,7 @@ This will fail in production.`);
     }, 8, ["zoom", "show", "class", "customStyle", "closeOnClickOverlay", "onClick"]);
   }
   const __easycom_5$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-f667648f"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-modal/u-modal.vue"]]);
+  const keepAlive = requireNativePlugin("Ba-KeepAliveSuit");
   const useLocalStore = defineStore({
     id: "geeker-local",
     state: () => ({
@@ -6628,18 +6640,29 @@ This will fail in production.`);
     getters: {},
     actions: {
       getLocalAddress() {
+        let that = this;
         uni.getLocation({
           type: "gcj02",
           geocode: true,
           success: async (res) => {
-            this.latitude = res.latitude;
-            this.longitude = res.longitude;
+            that.latitude = res.latitude;
+            that.longitude = res.longitude;
             let data = await getAddressByCoordinate({
               latitude: res.latitude,
               longitude: res.longitude
             });
-            this.address = data.formatted_address;
-            this.mapDetail = data.addressComponent;
+            that.address = data.formatted_address;
+            that.mapDetail = data.addressComponent;
+            const res1 = await uni.Request.savePosition({
+              apiFile: 111,
+              address: that.address,
+              positionX: that.longitude,
+              positionY: that.latitude
+            });
+            uni.showToast({
+              icon: "none",
+              title: res1.retMessage
+            });
           },
           fail: () => {
             uni.Request.savePositionAbnormalAlarm();
@@ -6651,18 +6674,6 @@ This will fail in production.`);
         });
       },
       savePos() {
-        let that = this;
-        this.getLocalAddress();
-        setTimeout(async () => {
-          const res = await uni.Request.savePosition({
-            apiFile: 111,
-            address: that.address,
-            positionX: that.longitude,
-            positionY: that.latitude
-          });
-          if (res.retCode == "000")
-            ;
-        }, 1e3);
       },
       //定时保存
       async saveInterval() {
@@ -6671,7 +6682,6 @@ This will fail in production.`);
           retCode,
           result
         } = await uni.Request.getUserPositionFrequency();
-        this.getLocalAddress();
         if (retCode == "000") {
           if (result !== this.interval) {
             this.interval = result;
@@ -6679,12 +6689,22 @@ This will fail in production.`);
           }
         }
         if (!this.timer || flag2) {
-          setTimeout(async () => {
-            this.savePos();
-            this.timer = setInterval(async () => {
-              this.savePos();
-            }, this.interval * 60 * 1e3);
-          }, 1e3);
+          this.getLocalAddress();
+          keepAlive.onKeep(
+            {
+              //channelId: "Ba-KeepAlive",
+              //channelName: "Ba-KeepAlive",
+              title: "定位",
+              content: "常驻定位通知"
+              // isRogue: true
+            },
+            (res) => {
+              formatAppLog("log", "at stores/modules/locate.js:85", this.interval);
+              this.timer = setInterval(async () => {
+                this.getLocalAddress();
+              }, this.interval * 60 * 1e3);
+            }
+          );
         }
       }
     }
@@ -12027,7 +12047,8 @@ This will fail in production.`);
         let items = this.innerColumns.map((item, index2) => item[this.innerIndex[index2]]);
         let res = [];
         items.forEach((element) => {
-          res.push(element["id"]);
+          if (element)
+            res.push(element["id"]);
         });
         return res;
       }
@@ -12290,11 +12311,14 @@ This will fail in production.`);
       const state = vue.reactive({
         areaShow: false,
         loading: false,
+        isEdit: false,
         address: "",
         areaColumns: [],
         async openPicker() {
           var _a;
-          formatAppLog("log", "at components/AreaPicker.vue:43", props2.value);
+          formatAppLog("log", "at components/AreaPicker.vue:44", props2.value);
+          if (!state.isEdit)
+            uPickerRef.value.setIndexs([]);
           state.areaShow = true;
           const res = await uni.Request.getDistrict({
             districtCode: 86
@@ -12303,7 +12327,7 @@ This will fail in production.`);
             let provinceCode = res.result[0].districtCode;
             if (props2.value[0])
               provinceCode = props2.value[0].districtCode;
-            formatAppLog("log", "at components/AreaPicker.vue:52", provinceCode);
+            formatAppLog("log", "at components/AreaPicker.vue:53", provinceCode);
             const {
               retCode,
               result
@@ -12333,6 +12357,7 @@ This will fail in production.`);
             index: index2,
             value: value2
           } = e;
+          formatAppLog("log", "at components/AreaPicker.vue:83", columnIndex);
           if (columnIndex == "0") {
             state.loading = true;
             const {
@@ -12345,10 +12370,12 @@ This will fail in production.`);
               result.forEach((item) => {
                 item.id = item.districtCode;
                 item.label = item.districtName;
-                item.children.forEach((subItem) => {
-                  subItem.id = subItem.districtCode;
-                  subItem.label = subItem.districtName;
-                });
+                if (item.children) {
+                  item.children.forEach((subItem) => {
+                    subItem.id = subItem.districtCode;
+                    subItem.label = subItem.districtName;
+                  });
+                }
               });
               uPickerRef.value.setColumnValues(1, result);
               uPickerRef.value.setColumnValues(2, result[0].children);
@@ -12356,23 +12383,26 @@ This will fail in production.`);
             }
           } else if (columnIndex == "1") {
             state.loading = true;
-            const {
+            let {
               retCode,
               result
             } = await uni.Request.getDistrict({
               districtCode: value2[1].districtCode
             });
             if (retCode == "000") {
-              result.forEach((item) => {
-                item.id = item.districtCode;
-                item.label = item.districtName;
-              });
+              if (result && result.length) {
+                result.forEach((item) => {
+                  item.id = item.districtCode;
+                  item.label = item.districtName;
+                });
+              }
               uPickerRef.value.setColumnValues(2, result);
               state.loading = false;
             }
           }
         },
         selectArea(e) {
+          state.isEdit = true;
           state.address = e.value.reduce((acc, cur) => {
             if (acc)
               return acc + "/" + cur.districtName;
@@ -12382,20 +12412,23 @@ This will fail in production.`);
           state.areaShow = false;
           emits("update:value", e.value);
           emits("onSelect", e);
-          formatAppLog("log", "at components/AreaPicker.vue:129", e);
+          formatAppLog("log", "at components/AreaPicker.vue:136", e);
         }
       });
-      vue.watch(() => props2.value, (newVal) => {
-        if (newVal) {
-          state.address = newVal.reduce((acc, cur) => {
-            if (acc)
-              return acc + "/" + cur.districtName;
-            else
-              return acc + cur.districtName;
-          }, "");
-          formatAppLog("log", "at components/AreaPicker.vue:138", state.address);
+      vue.watch(
+        () => props2.value,
+        (newVal) => {
+          if (newVal) {
+            state.address = newVal.reduce((acc, cur) => {
+              if (acc)
+                return acc + "/" + cur.districtName;
+              else
+                return acc + cur.districtName;
+            }, "");
+            formatAppLog("log", "at components/AreaPicker.vue:147", state.address);
+          }
         }
-      });
+      );
       const __returned__ = { props: props2, emits, uPickerRef, state, reactive: vue.reactive, ref: vue.ref, watch: vue.watch };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
