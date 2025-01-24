@@ -26,7 +26,9 @@
 		ref,
 		computed
 	} from 'vue';
+	// #ifndef H5
 	const keepAlive = uni.requireNativePlugin('Ba-KeepAliveSuit')
+	// #endif
 	const userStore = useUserStore()
 	const toLogin = (type) => {
 		userStore.userInfo.type = type

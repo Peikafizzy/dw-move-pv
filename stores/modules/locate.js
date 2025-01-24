@@ -4,7 +4,9 @@ import {
 import {
 	getAddressByCoordinate
 } from '@/utils/tools'
+// #ifndef H5
 const keepAlive = uni.requireNativePlugin('Ba-KeepAliveSuit')
+// #endif
 export const useLocalStore = defineStore({
 	id: "geeker-local",
 	state: () => ({

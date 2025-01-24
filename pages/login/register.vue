@@ -289,9 +289,9 @@
 		const valid = await formRef.value.validate();
 		if (valid) {
 			state.loading = true
-			form.provinceCode = form.address[2].districtCode
+			form.provinceCode = form.address[0].districtCode
 			form.cityCode = form.address[1].districtCode
-			form.areaCode = form.address[0].districtCode
+			form.areaCode = form.address[2].districtCode
 			const res = await uni.Request.register({
 				...form
 			})
