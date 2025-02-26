@@ -159,6 +159,21 @@ export default {
   	url: '/app/nonCustodial/account/getNonCustodialAccountInfo',
   	method: 'get'
   },
+  updateNoncustodialAccount: {
+  	title: '编辑管控人员',
+  	url: '/app/nonCustodial/account/updateNoncustodialAccount',
+  	method: 'post'
+  },
+  listAccomplice: {
+  	title: '同案人员列表',
+  	url: '/app/nonCustodial/account/listAccomplicePage',
+  	method: 'get'
+  },
+  updateScore: {
+  	title: '加/减分',
+  	url: '/app/nonCustodial/account/updateScore',
+  	method: 'post'
+  },
   listUserScore: {
   	title: '管控人员得分列表',
   	url: '/app/charge/scoreRecord/listUserScore',

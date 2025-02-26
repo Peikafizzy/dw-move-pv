@@ -21,8 +21,8 @@
 				</up-input>
 			</up-form-item>
 			<up-form-item label="登录密码" prop="userPassword" borderBottom v-if="state.current =='1'">
-				<up-input v-model="form.userPassword" border="bottom" :password="state.password"
-					placeholder="密码长度8位须包含数字、字母、字符组合" maxlength="8">
+				<up-input v-model="form.userPassword" type="number" border="bottom" :password="state.password"
+					placeholder="密码长度6位纯数字" maxlength="6">
 					<template #suffix v-if="form.userPassword">
 						<u-icon v-if="!state.password" name="eye" size="20" @click="state.password=!state.password" />
 						<u-icon v-if="state.password" name="eye-off" size="20"
@@ -31,8 +31,8 @@
 				</up-input>
 			</up-form-item>
 			<up-form-item label="确认密码" prop="confirmPassword" borderBottom v-if="state.current =='1'">
-				<up-input v-model="form.confirmPassword" border="bottom" :password="state.cpassword"
-					placeholder="请输入确认密码" maxlength="8">
+				<up-input v-model="form.confirmPassword" type="number" border="bottom" :password="state.cpassword"
+					placeholder="请输入确认密码" maxlength="6">
 					<template #suffix v-if="form.confirmPassword">
 						<u-icon v-if="!state.cpassword" name="eye" size="20"
 							@click="state.cpassword=!state.cpassword" />
@@ -122,7 +122,7 @@
 		faceAddress: ''
 	})
 	const state = reactive({
-		current: '0',
+		current: '1',
 		password: true,
 		cpassword: true,
 		loading:false,
@@ -164,12 +164,12 @@
 					message: '请输入密码',
 					trigger: ['blur', 'change'],
 				},
-				{
-					type: 'string',
-					message: '密码长度8位须包含数字、字母、字符组合',
-					pattern: matchPassword,
-					trigger: ['blur', 'change'],
-				},
+				// {
+				// 	type: 'string',
+				// 	message: '密码长度8位须包含数字、字母、字符组合',
+				// 	pattern: matchPassword,
+				// 	trigger: ['blur', 'change'],
+				// },
 			],
 			nickName: [{
 				type: 'string',

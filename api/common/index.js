@@ -24,6 +24,16 @@ export default {
 		url: '/app/user/updateUser',
 		method: 'post'
 	},
+	listAccusationPage: {
+		title: '获取罪名列表',
+		url: '/app/accusation/listAccusationPage',
+		method: 'get'
+	},
+	scoreRuleList: {
+		title: '获取得分规则列表',
+		url: '/app/scoreRule/list',
+		method: 'get'
+	},
 	getFaceCheckLink: {
 		title: '获取非羁押端操作视频',
 		url: '/app/user/getFaceCheckLink',

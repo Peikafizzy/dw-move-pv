@@ -1,10 +1,10 @@
 <template>
-	<view class="p-[16px] text-center bg-white">
+	<view class="py-[16px] pb-[50px] text-center bg-white">
 		<image :src="state.imgUrl" mode="" class="w-[200px] h-[200px]"></image>
 		<view class="text-[24px] font-bold mt-[20px] mb-[30px]">
 			{{state.score}}分
 		</view>
-		<view class="text-left my-[10px]" v-for="item in state.list" :key="item.date">
+		<view class="text-left my-[10px] p-[16px]" v-for="item in state.list" :key="item.date">
 			<view class="text-[16px] font-bold">
 				{{item.date}}
 			</view>
@@ -18,8 +18,13 @@
 					{{subitem.behavior}}
 				</view>
 				<view class="">
-					{{(subitem.scoreType?'-':'+')+ subitem.score}}分
+					{{(subitem.scoreType?'':'+')+ subitem.score}}分
 				</view>
+			</view>
+		</view>
+		<view class="fixed bottom-0 w-full">
+			<view class="px-[20px]">
+				<up-button type="primary" text="加/扣分" shape="square" @click="state.toEdit"></up-button>
 			</view>
 		</view>
 	</view>
@@ -31,30 +36,42 @@
 		ref,
 	} from 'vue';
 	import {
-		onLoad
+		onLoad,
+		onShow
 	} from '@dcloudio/uni-app'
 	const state = reactive({
 		list: [],
 		imgUrl: '',
-		score: ''
+		score: '',
+		accountId:'',
+		toEdit(){
+			uni.navigateTo({
+				url:'/pages/control/editScore?id='+state.accountId
+			})
+		},
+		async getData(){
+			const {
+				retCode,
+				result
+			} = await uni.Request.generateCodeToStream({
+				accountId: state.accountId
+			})
+			if (retCode == '000') {
+				state.imgUrl = result.qrCode
+				state.score = result.score
+			}
+			const res = await uni.Request.listUserScore({
+				accountId: state.accountId
+			})
+			if (res.retCode == '000')
+				state.list = res.result
+		}
+	})
+	onShow(()=>{
+		state.getData()
 	})
 	onLoad(async (e) => {
-		const {
-			retCode,
-			result
-		} = await uni.Request.generateCodeToStream({
-			accountId: e.id
-		})
-		if (retCode == '000') {
-			state.imgUrl = result.qrCode
-			state.score = result.score
-		}
-		const res = await uni.Request.listUserScore({
-			accountId: e.id
-		})
-		if (res.retCode == '000')
-			state.list = res.result
-		console.log(state.list);
+		state.accountId =e.id
 	})
 </script>
 

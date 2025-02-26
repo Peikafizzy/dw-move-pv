@@ -15,7 +15,7 @@
 				</up-form-item>
 				<up-form-item label="" prop="userPassword" borderBottom v-if="!state.message">
 					<up-input v-model="form.userPassword" border="bottom" prefixIcon="lock" :password="state.password"
-						placeholder="密码" maxlength="8">
+						placeholder="密码" maxlength="10">
 						<template #suffix v-if="form.userPassword">
 							<u-icon v-if="!state.password" name="eye" size="20"
 								@click="state.password=!state.password" />

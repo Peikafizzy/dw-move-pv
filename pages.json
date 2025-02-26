@@ -68,9 +68,33 @@
 			}
 		}, 
 		{
+			"path": "pages/control/editArchives",
+			"style": {
+				"navigationBarTitleText": "编辑档案"
+			}
+		}, 
+		{
+			"path": "pages/control/crimeList",
+			"style": {
+				"navigationBarTitleText": "罪名选择"
+			}
+		}, 
+		{
+			"path": "pages/control/co-officer",
+			"style": {
+				"navigationBarTitleText": "同案人员选择"
+			}
+		}, 
+		{
 			"path": "pages/control/qrcode",
 			"style": {
 				"navigationBarTitleText": "行为记录"
+			}
+		},
+		{
+			"path": "pages/control/editScore",
+			"style": {
+				"navigationBarTitleText": "加/扣分"
 			}
 		},
 		{

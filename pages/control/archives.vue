@@ -1,5 +1,5 @@
 <template>
-  <view class="flex flex-col items-center">
+  <view class="flex pb-[50px] flex-col items-center">
     <view class="absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]">
     </view>
     <view class="my-[30px]">
@@ -89,6 +89,11 @@
         </template>
       </up-cell>
     </up-cell-group>
+	<view class="fixed bottom-0 w-full">
+		<view class="px-[20px]">
+			<up-button type="primary" text="编辑" shape="square" @click="toEdit"></up-button>
+		</view>
+	</view>
   </view>
 </template>
 <script setup>
@@ -105,8 +110,12 @@ const toCode = () => {
     url: "/pages/control/qrcode?id=" + info.value.accountId,
   });
 };
+const toEdit = () =>{
+	uni.navigateTo({
+	  url: "/pages/control/editArchives?id=" + info.value.accountId,
+	});
+}
 const supervisor = computed(() => {
-  // if()
   const police = info.value.policeUserName
     ? `${info.value.policeUserName}(民警)`
     : "";

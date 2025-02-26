@@ -1638,7 +1638,7 @@ This will fail in production.`);
     }
     return target;
   };
-  const _sfc_main$1x = {
+  const _sfc_main$1C = {
     __name: "role",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -1663,7 +1663,7 @@ This will fail in production.`);
             if (!res.data.isIgnoring)
               keepAlive2.requestIgnoreBattery(
                 (res2) => {
-                  formatAppLog("log", "at pages/login/role.vue:50", res2);
+                  formatAppLog("log", "at pages/login/role.vue:52", res2);
                 }
               );
           }
@@ -1678,7 +1678,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$1w(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1B(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -1706,7 +1706,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const PagesLoginRole = /* @__PURE__ */ _export_sfc(_sfc_main$1x, [["render", _sfc_render$1w], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/role.vue"]]);
+  const PagesLoginRole = /* @__PURE__ */ _export_sfc(_sfc_main$1C, [["render", _sfc_render$1B], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/role.vue"]]);
   const icons = {
     "uicon-level": "",
     "uicon-column-line": "",
@@ -4562,7 +4562,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1w = {
+  const _sfc_main$1B = {
     name: "u-icon",
     data() {
       return {};
@@ -4621,7 +4621,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1v(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1A(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -4665,7 +4665,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_1$a = /* @__PURE__ */ _export_sfc(_sfc_main$1w, [["render", _sfc_render$1v], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
+  const __easycom_1$a = /* @__PURE__ */ _export_sfc(_sfc_main$1B, [["render", _sfc_render$1A], ["__scopeId", "data-v-ac70166d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-icon/u-icon.vue"]]);
   const props$B = defineMixin({
     props: {
       // 文字颜色
@@ -4705,7 +4705,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1v = {
+  const _sfc_main$1A = {
     name: "u-link",
     mixins: [mpMixin, mixin, props$B],
     computed: {
@@ -4729,7 +4729,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1u(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1z(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "text",
       {
@@ -4742,7 +4742,7 @@ This will fail in production.`);
       /* TEXT, STYLE */
     );
   }
-  const __easycom_1$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1v, [["render", _sfc_render$1u], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
+  const __easycom_1$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1A, [["render", _sfc_render$1z], ["__scopeId", "data-v-12f6646d"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-link/u-link.vue"]]);
   const props$A = defineMixin({
     props: {
       // 主题颜色
@@ -4927,7 +4927,7 @@ This will fail in production.`);
       }
     }
   };
-  const _sfc_main$1u = {
+  const _sfc_main$1z = {
     name: "up-text",
     mixins: [mpMixin, mixin, value, props$A],
     emits: ["click"],
@@ -4969,7 +4969,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1t(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1y(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_link = resolveEasycom(vue.resolveDynamicComponent("u-link"), __easycom_1$9);
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
@@ -5058,7 +5058,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1u, [["render", _sfc_render$1t], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
+  const __easycom_1$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1z, [["render", _sfc_render$1y], ["__scopeId", "data-v-0a574502"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-text/u-text.vue"]]);
   const props$z = defineMixin({
     props: {
       // 头像图片路径(不能为相对路径)
@@ -5138,7 +5138,7 @@ This will fail in production.`);
     }
   });
   const base64Avatar = "data:image/jpg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAAA8AAD/4QMraHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA1LjMtYzAxMSA2Ni4xNDU2NjEsIDIwMTIvMDIvMDYtMTQ6NTY6MjcgICAgICAgICI+IDxyZGY6UkRGIHhtbG5zOnJkZj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+IDxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBDUzYgKFdpbmRvd3MpIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjREMEQwRkY0RjgwNDExRUE5OTY2RDgxODY3NkJFODMxIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOjREMEQwRkY1RjgwNDExRUE5OTY2RDgxODY3NkJFODMxIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6NEQwRDBGRjJGODA0MTFFQTk5NjZEODE4Njc2QkU4MzEiIHN0UmVmOmRvY3VtZW50SUQ9InhtcC5kaWQ6NEQwRDBGRjNGODA0MTFFQTk5NjZEODE4Njc2QkU4MzEiLz4gPC9yZGY6RGVzY3JpcHRpb24+IDwvcmRmOlJERj4gPC94OnhtcG1ldGE+IDw/eHBhY2tldCBlbmQ9InIiPz7/7gAOQWRvYmUAZMAAAAAB/9sAhAAGBAQEBQQGBQUGCQYFBgkLCAYGCAsMCgoLCgoMEAwMDAwMDBAMDg8QDw4MExMUFBMTHBsbGxwfHx8fHx8fHx8fAQcHBw0MDRgQEBgaFREVGh8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx8fHx//wAARCADIAMgDAREAAhEBAxEB/8QAcQABAQEAAwEBAAAAAAAAAAAAAAUEAQMGAgcBAQAAAAAAAAAAAAAAAAAAAAAQAAIBAwICBgkDBQAAAAAAAAABAhEDBCEFMVFBYXGREiKBscHRMkJSEyOh4XLxYjNDFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8A/fAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHbHFyZ/Dam+yLA+Z2L0Pjtyj2poD4AAAAAAAAAAAAAAAAAAAAAAAAKWFs9y6lcvvwQeqj8z9wFaziY1n/HbUX9XF97A7QAGXI23EvJ1goyfzR0YEfN269jeZ+a03pNe0DIAAAAAAAAAAAAAAAAAAAACvtO3RcVkXlWutuL9YFYAAAAAOJRjKLjJVi9GmB5/csH/mu1h/in8PU+QGMAAAAAAAAAAAAAAAAAAaMDG/6MmMH8C80+xAelSSVFolwQAAAAAAAHVlWI37ErUulaPk+hgeYnCUJuElSUXRrrQHAAAAAAAAAAAAAAAAABa2Oz4bM7r4zdF2ICmAAAAAAAAAg7zZ8GX41wuJP0rRgYAAAAAAAAAAAAAAAAAD0m2R8ODaXU33tsDSAAAAAAAAAlb9HyWZcnJd9PcBHAAAAAAAAAAAAAAAAAPS7e64Vn+KA0AAAAAAAAAJm+v8Ftf3ewCKAAAAAAAAAAAAAAAAAX9muqeGo9NttP06+0DcAAAAAAAAAjb7dTu2ra+VOT9P8AQCWAAAAAAAAAAAAAAAAAUNmyPt5Ltv4bui/kuAF0AAAAAAADiUlGLlJ0SVW+oDzOXfd/Ind6JPRdS0QHSAAAAAAAAAAAAAAAAAE2nVaNcGB6Lbs6OTao9LsF51z60BrAAAAAABJ3jOVHjW3r/sa9QEgAAAAAAAAAAAAAAAAAAAPu1duWriuW34ZR4MC9hbnZyEoy8l36XwfYBsAAADaSq9EuLAlZ+7xSdrGdW9Hc5dgEdtt1erfFgAAAAAAAAAAAAAAAAADVjbblX6NR8MH80tEBRs7HYivyzlN8lovaBPzduvY0m6eK10TXtAyAarO55lpJK54orolr+4GqO/Xaea1FvqbXvA+Z77kNeW3GPbV+4DJfzcm/pcm3H6Vou5AdAFLC2ed2Pjv1txa8sV8T6wOL+yZEKu1JXFy4MDBOE4ScZxcZLinoB8gAAAAAAAAAAAB242LeyJ+C3GvN9C7QLmJtePYpKS+5c+p8F2IDYAANJqj1T4oCfk7Nj3G5Wn9qXJax7gJ93Z82D8sVNc4v30A6Xg5i42Z+iLfqARwcyT0sz9MWvWBps7LlTf5Grce9/oBTxdtxseklHxT+uWr9AGoAB138ezfj4bsFJdD6V2MCPm7RdtJzs1uW1xXzL3gTgAAAAAAAAADRhYc8q74I6RWs5ckB6GxYtWLat21SK731sDsAAAAAAAAAAAAAAAASt021NO/YjrxuQXT1oCOAAAAAAABzGLlJRSq26JAelwsWONYjbXxcZvmwO8AAAAAAAAAAAAAAAAAAef3TEWPkVivx3NY9T6UBiAAAAAABo2+VmGXblddIJ8eivRUD0oAAAAAAAAAAAAAAAAAAAYt4tKeFKVNYNSXfRgefAAAAAAAAr7VuSSWPedKaW5v1MCsAAAAAAAAAAAAAAAAAAIe6bj96Ts2n+JPzSXzP3ATgAAAAAAAAFbbt1UUrOQ9FpC4/UwK6aaqtU+DAAAAAAAAAAAAAAA4lKMIuUmoxWrb4ARNx3R3q2rLpa4Sl0y/YCcAAAAAAAAAAANmFud7G8r89r6X0dgFvGzLGRGtuWvTF6NAdwAAAAAAAAAAAy5W442PVN+K59EePp5ARMvOv5MvO6QXCC4AZwAAAAAAAAAAAAAcxlKLUotprg1owN+PvORborq+7Hnwl3gUbO74VzRydt8pKn68ANcJwmqwkpLmnUDkAAAAfNy9atqtyagut0AxXt5xIV8Fbj6lRd7Am5G65V6qUvtwfyx94GMAAAAAAAAAAAAAAAAAAAOU2nVOj5gdsc3LiqRvTpyqwOxbnnrhdfpSfrQB7pnv/AGvuS9gHXPMy5/Fem1yq0v0A6W29XqwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAf//Z";
-  const _sfc_main$1t = {
+  const _sfc_main$1y = {
     name: "u-avatar",
     mixins: [mpMixin, mixin, props$z],
     data() {
@@ -5212,7 +5212,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1s(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1x(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$8);
     return vue.openBlock(), vue.createElementBlock(
@@ -5263,7 +5263,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1t, [["render", _sfc_render$1s], ["__scopeId", "data-v-34d954f9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-avatar/u-avatar.vue"]]);
+  const __easycom_0$9 = /* @__PURE__ */ _export_sfc(_sfc_main$1y, [["render", _sfc_render$1x], ["__scopeId", "data-v-34d954f9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-avatar/u-avatar.vue"]]);
   const props$y = defineMixin({
     props: {
       // 内置图标名称，或图片路径，建议绝对路径
@@ -5323,7 +5323,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1s = {
+  const _sfc_main$1x = {
     name: "u-empty",
     mixins: [mpMixin, mixin, props$y],
     data() {
@@ -5370,7 +5370,7 @@ This will fail in production.`);
       addUnit
     }
   };
-  function _sfc_render$1r(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1w(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
@@ -5416,7 +5416,7 @@ This will fail in production.`);
       /* STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_2$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["render", _sfc_render$1r], ["__scopeId", "data-v-8dd5928e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-empty/u-empty.vue"]]);
+  const __easycom_2$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1x, [["render", _sfc_render$1w], ["__scopeId", "data-v-8dd5928e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-empty/u-empty.vue"]]);
   const props$x = defineMixin({
     props: {
       color: {
@@ -5450,7 +5450,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1r = {
+  const _sfc_main$1w = {
     name: "u-line",
     mixins: [mpMixin, mixin, props$x],
     computed: {
@@ -5475,7 +5475,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1q(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1v(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5487,7 +5487,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_0$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["render", _sfc_render$1q], ["__scopeId", "data-v-72791e59"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line/u-line.vue"]]);
+  const __easycom_0$8 = /* @__PURE__ */ _export_sfc(_sfc_main$1w, [["render", _sfc_render$1v], ["__scopeId", "data-v-72791e59"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line/u-line.vue"]]);
   const props$w = defineMixin({
     props: {
       // 是否显示组件
@@ -5657,7 +5657,7 @@ This will fail in production.`);
     rgbToHex,
     colorToRgba
   };
-  const _sfc_main$1q = {
+  const _sfc_main$1v = {
     name: "u-loading-icon",
     mixins: [mpMixin, mixin, props$w],
     data() {
@@ -5719,7 +5719,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1p(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1u(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5782,7 +5782,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$1p], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
+  const __easycom_1$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1v, [["render", _sfc_render$1u], ["__scopeId", "data-v-2af81691"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loading-icon/u-loading-icon.vue"]]);
   const props$v = defineMixin({
     props: {
       // 是否展示组件
@@ -5865,7 +5865,7 @@ This will fail in production.`);
       }
     }
   };
-  const _sfc_main$1p = {
+  const _sfc_main$1u = {
     name: "u-transition",
     data() {
       return {
@@ -5909,7 +5909,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1o(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1t(_ctx, _cache, $props, $setup, $data, $options) {
     return $data.inited ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -5927,7 +5927,7 @@ This will fail in production.`);
       /* CLASS, STYLE, NEED_HYDRATION */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_4$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1p, [["render", _sfc_render$1o], ["__scopeId", "data-v-5cec8177"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-transition/u-transition.vue"]]);
+  const __easycom_4$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1u, [["render", _sfc_render$1t], ["__scopeId", "data-v-5cec8177"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-transition/u-transition.vue"]]);
   const props$u = defineMixin({
     props: {
       // 是否显示遮罩
@@ -5952,7 +5952,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1o = {
+  const _sfc_main$1t = {
     name: "u-overlay",
     mixins: [mpMixin, mixin, props$u],
     computed: {
@@ -5976,7 +5976,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1n(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1s(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_transition = resolveEasycom(vue.resolveDynamicComponent("u-transition"), __easycom_4$3);
     return vue.openBlock(), vue.createBlock(_component_u_transition, {
       show: _ctx.show,
@@ -5992,7 +5992,7 @@ This will fail in production.`);
       /* FORWARDED */
     }, 8, ["show", "duration", "custom-style", "onClick"]);
   }
-  const __easycom_0$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$1n], ["__scopeId", "data-v-9112bed9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-overlay/u-overlay.vue"]]);
+  const __easycom_0$7 = /* @__PURE__ */ _export_sfc(_sfc_main$1t, [["render", _sfc_render$1s], ["__scopeId", "data-v-9112bed9"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-overlay/u-overlay.vue"]]);
   const props$t = defineMixin({
     props: {
       bgColor: {
@@ -6001,7 +6001,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1n = {
+  const _sfc_main$1s = {
     name: "u-status-bar",
     mixins: [mpMixin, mixin, props$t],
     data() {
@@ -6016,7 +6016,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1m(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1r(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -6030,11 +6030,11 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_0$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1n, [["render", _sfc_render$1m], ["__scopeId", "data-v-eb8e0cdd"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-status-bar/u-status-bar.vue"]]);
+  const __easycom_0$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1s, [["render", _sfc_render$1r], ["__scopeId", "data-v-eb8e0cdd"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-status-bar/u-status-bar.vue"]]);
   const props$s = defineMixin({
     props: {}
   });
-  const _sfc_main$1m = {
+  const _sfc_main$1r = {
     name: "u-safe-bottom",
     mixins: [mpMixin, mixin, props$s],
     data() {
@@ -6052,7 +6052,7 @@ This will fail in production.`);
     mounted() {
     }
   };
-  function _sfc_render$1l(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1q(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -6064,7 +6064,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1m, [["render", _sfc_render$1l], ["__scopeId", "data-v-f3d22cfe"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-safe-bottom/u-safe-bottom.vue"]]);
+  const __easycom_0$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1r, [["render", _sfc_render$1q], ["__scopeId", "data-v-f3d22cfe"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-safe-bottom/u-safe-bottom.vue"]]);
   const props$r = defineMixin({
     props: {
       // 是否展示弹窗
@@ -6144,7 +6144,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1l = {
+  const _sfc_main$1q = {
     name: "u-popup",
     mixins: [mpMixin, mixin, props$r],
     data() {
@@ -6260,7 +6260,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1k(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1p(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_overlay = resolveEasycom(vue.resolveDynamicComponent("u-overlay"), __easycom_0$7);
     const _component_u_status_bar = resolveEasycom(vue.resolveDynamicComponent("u-status-bar"), __easycom_0$6);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
@@ -6334,7 +6334,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_2$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1l, [["render", _sfc_render$1k], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
+  const __easycom_2$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1q, [["render", _sfc_render$1p], ["__scopeId", "data-v-05c24e9b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-popup/u-popup.vue"]]);
   const props$q = defineMixin({
     props: {
       // 是否展示modal
@@ -6424,7 +6424,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1k = {
+  const _sfc_main$1p = {
     name: "u-modal",
     mixins: [mpMixin, mixin, props$q],
     data() {
@@ -6468,7 +6468,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1j(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1o(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$7);
     const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$4);
@@ -6625,7 +6625,7 @@ This will fail in production.`);
       /* FORWARDED */
     }, 8, ["zoom", "show", "class", "customStyle", "closeOnClickOverlay", "onClick"]);
   }
-  const __easycom_5$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-f667648f"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-modal/u-modal.vue"]]);
+  const __easycom_5$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1p, [["render", _sfc_render$1o], ["__scopeId", "data-v-f667648f"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-modal/u-modal.vue"]]);
   const keepAlive = requireNativePlugin("Ba-KeepAliveSuit");
   const useLocalStore = defineStore({
     id: "geeker-local",
@@ -6653,15 +6653,11 @@ This will fail in production.`);
             });
             that.address = data.formatted_address;
             that.mapDetail = data.addressComponent;
-            const res1 = await uni.Request.savePosition({
+            await uni.Request.savePosition({
               apiFile: 111,
               address: that.address,
               positionX: that.longitude,
               positionY: that.latitude
-            });
-            uni.showToast({
-              icon: "none",
-              title: res1.retMessage
             });
           },
           fail: () => {
@@ -6699,7 +6695,7 @@ This will fail in production.`);
               // isRogue: true
             },
             (res) => {
-              formatAppLog("log", "at stores/modules/locate.js:85", this.interval);
+              formatAppLog("log", "at stores/modules/locate.js:87", this.interval);
               this.timer = setInterval(async () => {
                 this.getLocalAddress();
               }, this.interval * 60 * 1e3);
@@ -7112,7 +7108,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1j = {
+  const _sfc_main$1o = {
     name: "u-badge",
     mixins: [mpMixin, props$p, mixin],
     computed: {
@@ -7158,7 +7154,7 @@ This will fail in production.`);
       addStyle
     }
   };
-  function _sfc_render$1i(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1n(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show && ((Number(_ctx.value) === 0 ? _ctx.showZero : true) || _ctx.isDot) ? (vue.openBlock(), vue.createElementBlock(
       "text",
       {
@@ -7171,7 +7167,7 @@ This will fail in production.`);
       /* TEXT, CLASS, STYLE */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$1i], ["__scopeId", "data-v-06cca9b7"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-badge/u-badge.vue"]]);
+  const __easycom_1$6 = /* @__PURE__ */ _export_sfc(_sfc_main$1o, [["render", _sfc_render$1n], ["__scopeId", "data-v-06cca9b7"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-badge/u-badge.vue"]]);
   const props$o = defineMixin({
     props: {
       // item标签的名称，作为与u-tabbar的value参数匹配的标识符
@@ -7206,7 +7202,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1i = {
+  const _sfc_main$1n = {
     name: "u-tabbar-item",
     mixins: [mpMixin, mixin, props$o],
     data() {
@@ -7258,7 +7254,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1h(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1m(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_badge = resolveEasycom(vue.resolveDynamicComponent("u-badge"), __easycom_1$6);
     return vue.openBlock(), vue.createElementBlock(
@@ -7312,7 +7308,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_8 = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$1h], ["__scopeId", "data-v-e01cdc2c"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar-item/u-tabbar-item.vue"]]);
+  const __easycom_8 = /* @__PURE__ */ _export_sfc(_sfc_main$1n, [["render", _sfc_render$1m], ["__scopeId", "data-v-e01cdc2c"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar-item/u-tabbar-item.vue"]]);
   const props$n = defineMixin({
     props: {
       // 当前匹配项的name
@@ -7357,7 +7353,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1h = {
+  const _sfc_main$1m = {
     name: "u-tabbar",
     mixins: [mpMixin, mixin, props$n],
     data() {
@@ -7409,7 +7405,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1g(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1l(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_safe_bottom = resolveEasycom(vue.resolveDynamicComponent("u-safe-bottom"), __easycom_0$5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-tabbar" }, [
       vue.createElementVNode(
@@ -7444,7 +7440,7 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const __easycom_9 = /* @__PURE__ */ _export_sfc(_sfc_main$1h, [["render", _sfc_render$1g], ["__scopeId", "data-v-b9276d10"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar/u-tabbar.vue"]]);
+  const __easycom_9 = /* @__PURE__ */ _export_sfc(_sfc_main$1m, [["render", _sfc_render$1l], ["__scopeId", "data-v-b9276d10"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-tabbar/u-tabbar.vue"]]);
   const useGlobalStore = defineStore({
     id: "geeker-global",
     // 修改默认值之后，需清除 localStorage 数据
@@ -7517,7 +7513,7 @@ This will fail in production.`);
     }
   };
   uni.addInterceptor("reLaunch", navigateToInterceptor);
-  const _sfc_main$1g = {
+  const _sfc_main$1l = {
     __name: "Tabbar",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -7576,7 +7572,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$1f(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1k(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_tabbar_item = resolveEasycom(vue.resolveDynamicComponent("up-tabbar-item"), __easycom_8);
     const _component_up_tabbar = resolveEasycom(vue.resolveDynamicComponent("up-tabbar"), __easycom_9);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
@@ -7605,8 +7601,8 @@ This will fail in production.`);
       }, 8, ["value"])
     ]);
   }
-  const Tabbar = /* @__PURE__ */ _export_sfc(_sfc_main$1g, [["render", _sfc_render$1f], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Tabbar.vue"]]);
-  const _sfc_main$1f = {
+  const Tabbar = /* @__PURE__ */ _export_sfc(_sfc_main$1l, [["render", _sfc_render$1k], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Tabbar.vue"]]);
+  const _sfc_main$1k = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -7756,7 +7752,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$1e(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1j(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
@@ -7924,7 +7920,7 @@ This will fail in production.`);
       }, null, 8, ["type"])
     ]);
   }
-  const PagesHomeIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1f, [["render", _sfc_render$1e], ["__scopeId", "data-v-4978fed5"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/home/index.vue"]]);
+  const PagesHomeIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1k, [["render", _sfc_render$1j], ["__scopeId", "data-v-4978fed5"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/home/index.vue"]]);
   const props$m = defineMixin({
     props: {
       // 标题
@@ -8035,7 +8031,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1e = {
+  const _sfc_main$1j = {
     name: "u-cell",
     data() {
       return {};
@@ -8062,7 +8058,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1d(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1i(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     return vue.openBlock(), vue.createElementBlock("view", {
@@ -8166,7 +8162,7 @@ This will fail in production.`);
       _ctx.border ? (vue.openBlock(), vue.createBlock(_component_u_line, { key: 0 })) : vue.createCommentVNode("v-if", true)
     ], 14, ["hover-class"]);
   }
-  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["render", _sfc_render$1d], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
+  const __easycom_1$5 = /* @__PURE__ */ _export_sfc(_sfc_main$1j, [["render", _sfc_render$1i], ["__scopeId", "data-v-3fd6feca"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell/u-cell.vue"]]);
   const props$l = defineMixin({
     props: {
       // 分组标题
@@ -8181,14 +8177,14 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$1d = {
+  const _sfc_main$1i = {
     name: "u-cell-group",
     mixins: [mpMixin, mixin, props$l],
     methods: {
       addStyle
     }
   };
-  function _sfc_render$1c(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1h(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     return vue.openBlock(), vue.createElementBlock(
       "view",
@@ -8220,7 +8216,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_2$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$1c], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
+  const __easycom_2$3 = /* @__PURE__ */ _export_sfc(_sfc_main$1i, [["render", _sfc_render$1h], ["__scopeId", "data-v-014d39dc"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-cell-group/u-cell-group.vue"]]);
   const props$k = defineMixin({
     props: {
       // 是否细边框
@@ -8396,7 +8392,7 @@ This will fail in production.`);
       }, wait);
     }
   }
-  const _sfc_main$1c = {
+  const _sfc_main$1h = {
     name: "u-button",
     mixins: [mpMixin, mixin, props$k],
     data() {
@@ -8526,7 +8522,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$1b(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1g(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$7);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock("button", {
@@ -8605,16 +8601,16 @@ This will fail in production.`);
       ))
     ], 46, ["hover-start-time", "hover-stay-time", "form-type", "open-type", "app-parameter", "hover-stop-propagation", "send-message-title", "send-message-path", "lang", "data-name", "session-from", "send-message-img", "show-message-card", "hover-class"]);
   }
-  const __easycom_5$2 = /* @__PURE__ */ _export_sfc(_sfc_main$1c, [["render", _sfc_render$1b], ["__scopeId", "data-v-5ce41ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-button/u-button.vue"]]);
+  const __easycom_5$2 = /* @__PURE__ */ _export_sfc(_sfc_main$1h, [["render", _sfc_render$1g], ["__scopeId", "data-v-5ce41ee6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-button/u-button.vue"]]);
   var define_import_meta_env_default = { VITE_CJS_IGNORE_WARNING: "true", VITE_ROOT_DIR: "C:/Users/admin/Desktop/work/ds-move", VITE_USER_NODE_ENV: "development", BASE_URL: "/", MODE: "development", DEV: true, PROD: false, SSR: false };
   const systemInfo = uni.getSystemInfoSync();
   formatAppLog("log", "at config/index.js:11", "系统信息", systemInfo);
   formatAppLog("log", "at config/index.js:12", define_import_meta_env_default);
   const baseUrlList = {
     // 开发环境
-    dev: "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service",
-    //福生
-    // dev: 'http://192.168.121.15:7999/ds-service',//鸿鑫
+    // dev: 'https://olkll1wkwt4x.ngrok.xiaomiqiu123.top/ds-service',//福生
+    dev: "http://192.168.121.15:7999/ds-service",
+    //鸿鑫
     // 测试环境
     // test: 'http://120.79.200.251:7999/ds-service',
     test: "http://ds.rohest.cn/gateway/ds-service",
@@ -8625,10 +8621,10 @@ This will fail in production.`);
     // 生产环境
     pro: "https://iot.leelen.com"
   };
-  const BASE_URL = baseUrlList["test"];
+  const BASE_URL = baseUrlList["dev"];
   const BASE_FILE_URL = "http://ds.rohest.cn/data";
   formatAppLog("log", "at config/index.js:44", `BASE_URL`, BASE_URL);
-  const _sfc_main$1b = {
+  const _sfc_main$1g = {
     __name: "UploadAvatar",
     props: {
       url: {
@@ -8719,7 +8715,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$1a(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1f(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createVNode(_component_up_avatar, {
@@ -8730,8 +8726,8 @@ This will fail in production.`);
       }, null, 8, ["src", "size", "shape"])
     ]);
   }
-  const UploadAvatar = /* @__PURE__ */ _export_sfc(_sfc_main$1b, [["render", _sfc_render$1a], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/UploadAvatar.vue"]]);
-  const _sfc_main$1a = {
+  const UploadAvatar = /* @__PURE__ */ _export_sfc(_sfc_main$1g, [["render", _sfc_render$1f], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/UploadAvatar.vue"]]);
+  const _sfc_main$1f = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -8796,7 +8792,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$19(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1e(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$5);
     const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$3);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
@@ -8931,7 +8927,7 @@ This will fail in production.`);
       }, null, 8, ["type"])
     ]);
   }
-  const PagesMyIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1a, [["render", _sfc_render$19], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/my/index.vue"]]);
+  const PagesMyIndex = /* @__PURE__ */ _export_sfc(_sfc_main$1f, [["render", _sfc_render$1e], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/my/index.vue"]]);
   const props$j = defineMixin({
     props: {
       // 绑定的值
@@ -9135,7 +9131,7 @@ This will fail in production.`);
       }, wait);
     }
   }
-  const _sfc_main$19 = {
+  const _sfc_main$1e = {
     name: "u-input",
     mixins: [mpMixin, mixin, props$j],
     data() {
@@ -9305,7 +9301,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$18(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1d(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
@@ -9394,7 +9390,7 @@ This will fail in production.`);
       /* CLASS, STYLE */
     );
   }
-  const __easycom_0$4 = /* @__PURE__ */ _export_sfc(_sfc_main$19, [["render", _sfc_render$18], ["__scopeId", "data-v-df79975b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-input/u-input.vue"]]);
+  const __easycom_0$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1e, [["render", _sfc_render$1d], ["__scopeId", "data-v-df79975b"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-input/u-input.vue"]]);
   const props$i = defineMixin({
     props: {
       // input的label提示语
@@ -9448,7 +9444,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$18 = {
+  const _sfc_main$1d = {
     name: "u-form-item",
     mixins: [mpMixin, mixin, props$i],
     data() {
@@ -9527,7 +9523,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$17(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1c(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     return vue.openBlock(), vue.createElementBlock(
@@ -9636,7 +9632,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$17], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
+  const __easycom_1$4 = /* @__PURE__ */ _export_sfc(_sfc_main$1d, [["render", _sfc_render$1c], ["__scopeId", "data-v-42bac3de"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form-item/u-form-item.vue"]]);
   const props$h = defineMixin({
     props: {
       // 倒计时总秒数
@@ -9671,7 +9667,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$17 = {
+  const _sfc_main$1c = {
     name: "u-code",
     mixins: [mpMixin, mixin, props$h],
     data() {
@@ -9761,12 +9757,12 @@ This will fail in production.`);
       this.timer = null;
     }
   };
-  function _sfc_render$16(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1b(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-code" }, [
       vue.createCommentVNode(" 此组件功能由js完成，无需写html逻辑 ")
     ]);
   }
-  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$16], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
+  const __easycom_2$2 = /* @__PURE__ */ _export_sfc(_sfc_main$1c, [["render", _sfc_render$1b], ["__scopeId", "data-v-8783e3d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-code/u-code.vue"]]);
   const props$g = defineMixin({
     props: {
       // 当前form的需要验证字段的集合
@@ -10706,7 +10702,7 @@ This will fail in production.`);
   Schema.messages = messages;
   Schema.warning = function() {
   };
-  const _sfc_main$16 = {
+  const _sfc_main$1b = {
     name: "u-form",
     mixins: [mpMixin, mixin, props$g],
     provide() {
@@ -10893,12 +10889,12 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$15(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$1a(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-form" }, [
       vue.renderSlot(_ctx.$slots, "default")
     ]);
   }
-  const __easycom_4$2 = /* @__PURE__ */ _export_sfc(_sfc_main$16, [["render", _sfc_render$15], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form/u-form.vue"]]);
+  const __easycom_4$2 = /* @__PURE__ */ _export_sfc(_sfc_main$1b, [["render", _sfc_render$1a], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-form/u-form.vue"]]);
   const props$f = defineMixin({
     props: {
       // 激活部分的颜色
@@ -10927,7 +10923,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$15 = {
+  const _sfc_main$1a = {
     name: "u-line-progress",
     mixins: [mpMixin, mixin, props$f],
     data() {
@@ -10976,7 +10972,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$14(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$19(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -11026,12 +11022,12 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_7 = /* @__PURE__ */ _export_sfc(_sfc_main$15, [["render", _sfc_render$14], ["__scopeId", "data-v-eeee7090"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line-progress/u-line-progress.vue"]]);
+  const __easycom_7 = /* @__PURE__ */ _export_sfc(_sfc_main$1a, [["render", _sfc_render$19], ["__scopeId", "data-v-eeee7090"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-line-progress/u-line-progress.vue"]]);
   const matchMobile = /^1[3456789]\d{9}$/;
   const matchPassword = /^(?=.*[a-zA-Z])(?=.*\d)(?=.*[\W_]).{8}$/;
   const matchIdNumber = /^[1-9]\d{5}[1-9]\d{3}((0\d)|(1[0-2]))(([0|1|2]\d)|3[0-1])\d{3}([0-9]|X)$/;
   const _imports_0 = "/static/logo.png";
-  const _sfc_main$14 = {
+  const _sfc_main$19 = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -11207,7 +11203,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$13(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$18(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
@@ -11271,7 +11267,7 @@ This will fail in production.`);
                   prefixIcon: "lock",
                   password: $setup.state.password,
                   placeholder: "密码",
-                  maxlength: "8"
+                  maxlength: "10"
                 }, vue.createSlots({
                   _: 2
                   /* DYNAMIC */
@@ -11409,7 +11405,7 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesLoginIndex = /* @__PURE__ */ _export_sfc(_sfc_main$14, [["render", _sfc_render$13], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/index.vue"]]);
+  const PagesLoginIndex = /* @__PURE__ */ _export_sfc(_sfc_main$19, [["render", _sfc_render$18], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/index.vue"]]);
   const props$e = defineMixin({
     props: {
       // 标题
@@ -11439,7 +11435,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$13 = {
+  const _sfc_main$18 = {
     name: "u-steps-item",
     mixins: [mpMixin, mixin, props$e],
     data() {
@@ -11565,7 +11561,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$12(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$17(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_text = resolveEasycom(vue.resolveDynamicComponent("up-text"), __easycom_1$8);
     return vue.openBlock(), vue.createElementBlock(
@@ -11683,7 +11679,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["render", _sfc_render$12], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
+  const __easycom_4$1 = /* @__PURE__ */ _export_sfc(_sfc_main$18, [["render", _sfc_render$17], ["__scopeId", "data-v-3c8d19a1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps-item/u-steps-item.vue"]]);
   const props$d = defineMixin({
     props: {
       // 排列方向
@@ -11723,7 +11719,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$12 = {
+  const _sfc_main$17 = {
     name: "u-steps",
     mixins: [mpMixin, mixin, props$d],
     data() {
@@ -11762,7 +11758,7 @@ This will fail in production.`);
       virtualHost: false
     }
   };
-  function _sfc_render$11(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$16(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -11775,7 +11771,7 @@ This will fail in production.`);
       /* CLASS */
     );
   }
-  const __easycom_5$1 = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["render", _sfc_render$11], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
+  const __easycom_5$1 = /* @__PURE__ */ _export_sfc(_sfc_main$17, [["render", _sfc_render$16], ["__scopeId", "data-v-504c0814"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-steps/u-steps.vue"]]);
   const props$c = defineMixin({
     props: {
       // 是否展示工具条
@@ -11815,7 +11811,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$11 = {
+  const _sfc_main$16 = {
     name: "u-toolbar",
     mixins: [mpMixin, mixin, props$c],
     emits: ["confirm", "cancel"],
@@ -11832,7 +11828,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$10(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$15(_ctx, _cache, $props, $setup, $data, $options) {
     return _ctx.show ? (vue.openBlock(), vue.createElementBlock(
       "view",
       {
@@ -11897,7 +11893,7 @@ This will fail in production.`);
       /* NEED_HYDRATION */
     )) : vue.createCommentVNode("v-if", true);
   }
-  const __easycom_0$3 = /* @__PURE__ */ _export_sfc(_sfc_main$11, [["render", _sfc_render$10], ["__scopeId", "data-v-eadae74e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-toolbar/u-toolbar.vue"]]);
+  const __easycom_0$3 = /* @__PURE__ */ _export_sfc(_sfc_main$16, [["render", _sfc_render$15], ["__scopeId", "data-v-eadae74e"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-toolbar/u-toolbar.vue"]]);
   const props$b = defineMixin({
     props: {
       modelValue: {
@@ -11999,7 +11995,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$10 = {
+  const _sfc_main$15 = {
     name: "u-picker",
     mixins: [mpMixin, mixin, props$b],
     data() {
@@ -12175,7 +12171,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$$(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$14(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_toolbar = resolveEasycom(vue.resolveDynamicComponent("u-toolbar"), __easycom_0$3);
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$7);
     const _component_u_popup = resolveEasycom(vue.resolveDynamicComponent("u-popup"), __easycom_2$4);
@@ -12281,8 +12277,8 @@ This will fail in production.`);
       }, 8, ["show", "mode", "onClose"])
     ]);
   }
-  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$$], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
-  const _sfc_main$$ = {
+  const __easycom_5 = /* @__PURE__ */ _export_sfc(_sfc_main$15, [["render", _sfc_render$14], ["__scopeId", "data-v-91b05052"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-picker/u-picker.vue"]]);
+  const _sfc_main$14 = {
     __name: "AreaPicker",
     props: {
       value: {
@@ -12434,7 +12430,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$_(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$13(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5);
     return vue.openBlock(), vue.createElementBlock("view", {
@@ -12462,8 +12458,8 @@ This will fail in production.`);
       }, null, 8, ["show", "columns", "loading", "onConfirm", "onChange"])
     ]);
   }
-  const AreaPicker = /* @__PURE__ */ _export_sfc(_sfc_main$$, [["render", _sfc_render$_], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/AreaPicker.vue"]]);
-  const _sfc_main$_ = {
+  const AreaPicker = /* @__PURE__ */ _export_sfc(_sfc_main$14, [["render", _sfc_render$13], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/AreaPicker.vue"]]);
+  const _sfc_main$13 = {
     __name: "register",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -12483,7 +12479,7 @@ This will fail in production.`);
         faceAddress: ""
       });
       const state = vue.reactive({
-        current: "0",
+        current: "1",
         password: true,
         cpassword: true,
         loading: false,
@@ -12526,13 +12522,13 @@ This will fail in production.`);
               required: true,
               message: "请输入密码",
               trigger: ["blur", "change"]
-            },
-            {
-              type: "string",
-              message: "密码长度8位须包含数字、字母、字符组合",
-              pattern: matchPassword,
-              trigger: ["blur", "change"]
             }
+            // {
+            // 	type: 'string',
+            // 	message: '密码长度8位须包含数字、字母、字符组合',
+            // 	pattern: matchPassword,
+            // 	trigger: ['blur', 'change'],
+            // },
           ],
           nickName: [{
             type: "string",
@@ -12649,9 +12645,9 @@ This will fail in production.`);
         const valid = await formRef.value.validate();
         if (valid) {
           state.loading = true;
-          form.provinceCode = form.address[2].districtCode;
+          form.provinceCode = form.address[0].districtCode;
           form.cityCode = form.address[1].districtCode;
-          form.areaCode = form.address[0].districtCode;
+          form.areaCode = form.address[2].districtCode;
           const res = await uni.Request.register({
             ...form
           });
@@ -12713,7 +12709,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$Z(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$12(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
     const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
@@ -12818,10 +12814,11 @@ This will fail in production.`);
               vue.createVNode(_component_up_input, {
                 modelValue: $setup.form.userPassword,
                 "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.userPassword = $event),
+                type: "number",
                 border: "bottom",
                 password: $setup.state.password,
-                placeholder: "密码长度8位须包含数字、字母、字符组合",
-                maxlength: "8"
+                placeholder: "密码长度6位纯数字",
+                maxlength: "6"
               }, vue.createSlots({
                 _: 2
                 /* DYNAMIC */
@@ -12859,10 +12856,11 @@ This will fail in production.`);
               vue.createVNode(_component_up_input, {
                 modelValue: $setup.form.confirmPassword,
                 "onUpdate:modelValue": _cache[7] || (_cache[7] = ($event) => $setup.form.confirmPassword = $event),
+                type: "number",
                 border: "bottom",
                 password: $setup.state.cpassword,
                 placeholder: "请输入确认密码",
-                maxlength: "8"
+                maxlength: "6"
               }, vue.createSlots({
                 _: 2
                 /* DYNAMIC */
@@ -13039,8 +13037,8 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesLoginRegister = /* @__PURE__ */ _export_sfc(_sfc_main$_, [["render", _sfc_render$Z], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/register.vue"]]);
-  const _sfc_main$Z = {
+  const PagesLoginRegister = /* @__PURE__ */ _export_sfc(_sfc_main$13, [["render", _sfc_render$12], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/register.vue"]]);
+  const _sfc_main$12 = {
     __name: "forget",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -13084,12 +13082,12 @@ This will fail in production.`);
               required: true,
               message: "请输入密码",
               trigger: ["blur", "change"]
-            },
-            {
-              type: "string",
-              message: "密码不正确",
-              pattern: matchPassword
             }
+            // {
+            // 	type: 'string',
+            // 	message: '密码不正确',
+            // 	pattern: matchPassword
+            // },
           ],
           confirmPassword: [
             {
@@ -13184,7 +13182,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$Y(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$11(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
     const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
@@ -13287,10 +13285,11 @@ This will fail in production.`);
               vue.createVNode(_component_up_input, {
                 modelValue: $setup.form.userPassword,
                 "onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => $setup.form.userPassword = $event),
+                type: "number",
                 border: "bottom",
                 password: $setup.state.password,
-                placeholder: "密码长度8位须包含数字、字母、字符组合",
-                maxlength: "8"
+                placeholder: "密码长度6位纯数字",
+                maxlength: "6"
               }, vue.createSlots({
                 _: 2
                 /* DYNAMIC */
@@ -13392,8 +13391,8 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesLoginForget = /* @__PURE__ */ _export_sfc(_sfc_main$Z, [["render", _sfc_render$Y], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/forget.vue"]]);
-  const _sfc_main$Y = {
+  const PagesLoginForget = /* @__PURE__ */ _export_sfc(_sfc_main$12, [["render", _sfc_render$11], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/login/forget.vue"]]);
+  const _sfc_main$11 = {
     __name: "changePhone",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -13495,7 +13494,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$X(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$10(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_code = resolveEasycom(vue.resolveDynamicComponent("up-code"), __easycom_2$2);
@@ -13590,7 +13589,7 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesMyChangePhone = /* @__PURE__ */ _export_sfc(_sfc_main$Y, [["render", _sfc_render$X], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/my/changePhone.vue"]]);
+  const PagesMyChangePhone = /* @__PURE__ */ _export_sfc(_sfc_main$11, [["render", _sfc_render$10], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/my/changePhone.vue"]]);
   const props$a = defineMixin({
     props: {
       // 搜索框形状，round-圆形，square-方形
@@ -13723,7 +13722,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$X = {
+  const _sfc_main$10 = {
     name: "u-search",
     mixins: [mpMixin, mixin, props$a],
     data() {
@@ -13817,7 +13816,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$W(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$$(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock(
       "view",
@@ -13913,7 +13912,7 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_0$2 = /* @__PURE__ */ _export_sfc(_sfc_main$X, [["render", _sfc_render$W], ["__scopeId", "data-v-e082a34a"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-search/u-search.vue"]]);
+  const __easycom_0$2 = /* @__PURE__ */ _export_sfc(_sfc_main$10, [["render", _sfc_render$$], ["__scopeId", "data-v-e082a34a"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-search/u-search.vue"]]);
   const props$9 = defineMixin({
     props: {
       // 组件状态，loadmore-加载前的状态，loading-加载中的状态，nomore-没有更多的状态
@@ -14008,7 +14007,7 @@ This will fail in production.`);
       }
     }
   });
-  const _sfc_main$W = {
+  const _sfc_main$$ = {
     name: "u-loadmore",
     mixins: [mpMixin, mixin, props$9],
     data() {
@@ -14051,7 +14050,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$V(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$_(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     const _component_u_loading_icon = resolveEasycom(vue.resolveDynamicComponent("u-loading-icon"), __easycom_1$7);
     return vue.openBlock(), vue.createElementBlock(
@@ -14121,8 +14120,8 @@ This will fail in production.`);
       /* STYLE */
     );
   }
-  const __easycom_1$3 = /* @__PURE__ */ _export_sfc(_sfc_main$W, [["render", _sfc_render$V], ["__scopeId", "data-v-4ccc1478"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loadmore/u-loadmore.vue"]]);
-  const _sfc_main$V = {
+  const __easycom_1$3 = /* @__PURE__ */ _export_sfc(_sfc_main$$, [["render", _sfc_render$_], ["__scopeId", "data-v-4ccc1478"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-loadmore/u-loadmore.vue"]]);
+  const _sfc_main$_ = {
     __name: "Empty",
     props: {
       text: {
@@ -14142,7 +14141,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$U(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$Z(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "flex justify-center items-center" }, [
       vue.createVNode(_component_up_empty, {
@@ -14151,8 +14150,8 @@ This will fail in production.`);
       }, null, 8, ["mode", "text"])
     ]);
   }
-  const Empty = /* @__PURE__ */ _export_sfc(_sfc_main$V, [["render", _sfc_render$U], ["__scopeId", "data-v-ffd264d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Empty.vue"]]);
-  const _sfc_main$U = {
+  const Empty = /* @__PURE__ */ _export_sfc(_sfc_main$_, [["render", _sfc_render$Z], ["__scopeId", "data-v-ffd264d0"], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Empty.vue"]]);
+  const _sfc_main$Z = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -14259,7 +14258,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$T(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$Y(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
@@ -14381,8 +14380,8 @@ This will fail in production.`);
       }, null, 8, ["type"])
     ]);
   }
-  const PagesControlIndex = /* @__PURE__ */ _export_sfc(_sfc_main$U, [["render", _sfc_render$T], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/index.vue"]]);
-  const _sfc_main$T = {
+  const PagesControlIndex = /* @__PURE__ */ _export_sfc(_sfc_main$Z, [["render", _sfc_render$Y], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/index.vue"]]);
+  const _sfc_main$Y = {
     __name: "archives",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -14395,6 +14394,11 @@ This will fail in production.`);
       const toCode = () => {
         uni.navigateTo({
           url: "/pages/control/qrcode?id=" + info.value.accountId
+        });
+      };
+      const toEdit = () => {
+        uni.navigateTo({
+          url: "/pages/control/editArchives?id=" + info.value.accountId
         });
       };
       const supervisor = vue.computed(() => {
@@ -14410,19 +14414,20 @@ This will fail in production.`);
           info.value = result;
         }
       });
-      const __returned__ = { info, toTrace, toCode, supervisor, computed: vue.computed, reactive: vue.reactive, ref: vue.ref, get onLoad() {
+      const __returned__ = { info, toTrace, toCode, toEdit, supervisor, computed: vue.computed, reactive: vue.reactive, ref: vue.ref, get onLoad() {
         return onLoad;
       } };
       Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
       return __returned__;
     }
   };
-  function _sfc_render$S(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$X(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     const _component_up_cell = resolveEasycom(vue.resolveDynamicComponent("up-cell"), __easycom_1$5);
     const _component_up_cell_group = resolveEasycom(vue.resolveDynamicComponent("up-cell-group"), __easycom_2$3);
     const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
-    return vue.openBlock(), vue.createElementBlock("view", { class: "flex flex-col items-center" }, [
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "flex pb-[50px] flex-col items-center" }, [
       vue.createElementVNode("view", { class: "absolute h-[200px] w-full bg-[#00aaff] rounded-b-[24px]" }),
       vue.createElementVNode("view", { class: "my-[30px]" }, [
         vue.createVNode(_component_up_avatar, {
@@ -14534,718 +14539,464 @@ This will fail in production.`);
         ]),
         _: 1
         /* STABLE */
-      })
-    ]);
-  }
-  const PagesControlArchives = /* @__PURE__ */ _export_sfc(_sfc_main$T, [["render", _sfc_render$S], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/archives.vue"]]);
-  const _sfc_main$S = {
-    __name: "qrcode",
-    setup(__props, { expose: __expose }) {
-      __expose();
-      const state = vue.reactive({
-        list: [],
-        imgUrl: "",
-        score: ""
-      });
-      onLoad(async (e) => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.generateCodeToStream({
-          accountId: e.id
-        });
-        if (retCode == "000") {
-          state.imgUrl = result.qrCode;
-          state.score = result.score;
-        }
-        const res = await uni.Request.listUserScore({
-          accountId: e.id
-        });
-        if (res.retCode == "000")
-          state.list = res.result;
-        formatAppLog("log", "at pages/control/qrcode.vue:57", state.list);
-      });
-      const __returned__ = { state, reactive: vue.reactive, ref: vue.ref, get onLoad() {
-        return onLoad;
-      } };
-      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
-      return __returned__;
-    }
-  };
-  function _sfc_render$R(_ctx, _cache, $props, $setup, $data, $options) {
-    return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] text-center bg-white" }, [
-      vue.createElementVNode("image", {
-        src: $setup.state.imgUrl,
-        mode: "",
-        class: "w-[200px] h-[200px]"
-      }, null, 8, ["src"]),
-      vue.createElementVNode(
-        "view",
-        { class: "text-[24px] font-bold mt-[20px] mb-[30px]" },
-        vue.toDisplayString($setup.state.score) + "分 ",
-        1
-        /* TEXT */
-      ),
-      (vue.openBlock(true), vue.createElementBlock(
-        vue.Fragment,
-        null,
-        vue.renderList($setup.state.list, (item) => {
-          return vue.openBlock(), vue.createElementBlock("view", {
-            class: "text-left my-[10px]",
-            key: item.date
-          }, [
-            vue.createElementVNode(
-              "view",
-              { class: "text-[16px] font-bold" },
-              vue.toDisplayString(item.date),
-              1
-              /* TEXT */
-            ),
-            (vue.openBlock(true), vue.createElementBlock(
-              vue.Fragment,
-              null,
-              vue.renderList(item.appUserScoreRecordListRespList, (subitem) => {
-                return vue.openBlock(), vue.createElementBlock(
-                  "view",
-                  {
-                    class: vue.normalizeClass(["flex my-[10px] p-[8px] rounded-[6px] gap-[10px]", subitem.scoreType ? "bg-[#fff5f4] text-[#f00]" : "bg-[#e1edcf] text-[#9bc2a0]"]),
-                    key: subitem
-                  },
-                  [
-                    vue.createElementVNode(
-                      "view",
-                      { class: "" },
-                      vue.toDisplayString(subitem.createTime),
-                      1
-                      /* TEXT */
-                    ),
-                    vue.createElementVNode(
-                      "view",
-                      { class: "flex-1" },
-                      vue.toDisplayString(subitem.behavior),
-                      1
-                      /* TEXT */
-                    ),
-                    vue.createElementVNode(
-                      "view",
-                      { class: "" },
-                      vue.toDisplayString((subitem.scoreType ? "-" : "+") + subitem.score) + "分 ",
-                      1
-                      /* TEXT */
-                    )
-                  ],
-                  2
-                  /* CLASS */
-                );
-              }),
-              128
-              /* KEYED_FRAGMENT */
-            ))
-          ]);
-        }),
-        128
-        /* KEYED_FRAGMENT */
-      ))
-    ]);
-  }
-  const PagesControlQrcode = /* @__PURE__ */ _export_sfc(_sfc_main$S, [["render", _sfc_render$R], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/qrcode.vue"]]);
-  const _sfc_main$R = {
-    __name: "index",
-    setup(__props, { expose: __expose }) {
-      __expose();
-      const userStore = useUserStore();
-      const state = vue.reactive({
-        messageTypeObj: {
-          0: "告警消息",
-          1: "提醒通知",
-          2: "系统消息"
-        },
-        iconObj: {
-          0: "warning-fill",
-          1: "email-fill",
-          2: "setting-fill"
-        },
-        iconClassObj: {
-          0: "bg-[#f00]",
-          1: "bg-[#ffaa00]",
-          2: "bg-[#00aaff]"
-        }
-      });
-      const toDetail = (item) => {
-        uni.navigateTo({
-          url: "/pages/message/detail?type=" + item.messageType
-        });
-      };
-      onShow(async () => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.messageListPage();
-        if (retCode == "000")
-          state.list = result;
-      });
-      const __returned__ = { userStore, state, toDetail, reactive: vue.reactive, ref: vue.ref, get Tabbar() {
-        return Tabbar;
-      }, get useUserStore() {
-        return useUserStore;
-      }, get onShow() {
-        return onShow;
-      }, get Empty() {
-        return Empty;
-      } };
-      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
-      return __returned__;
-    }
-  };
-  function _sfc_render$Q(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
-    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      (vue.openBlock(true), vue.createElementBlock(
-        vue.Fragment,
-        null,
-        vue.renderList($setup.state.list, (item) => {
-          return vue.openBlock(), vue.createElementBlock("view", {
-            class: "m-[10px] rounded-[16px] border border-[#ccc] border-solid flex items-center px-[10px] py-[4px] shadow-black shadow",
-            key: item.messageType,
-            onClick: ($event) => $setup.toDetail(item)
-          }, [
-            vue.createElementVNode(
-              "view",
-              {
-                class: vue.normalizeClass(["w-[60px] h-[60px] flex justify-center items-center rounded-[8px]", $setup.state.iconClassObj[item.messageType]])
-              },
-              [
-                vue.createVNode(_component_u_icon, {
-                  name: $setup.state.iconObj[item.messageType],
-                  color: "#fff",
-                  size: "36"
-                }, null, 8, ["name"])
-              ],
-              2
-              /* CLASS */
-            ),
-            vue.createElementVNode("view", { class: "w-[78vw] pl-[10px]" }, [
-              vue.createElementVNode("view", { class: "flex justify-between items-center mb-[10px]" }, [
-                vue.createElementVNode(
-                  "view",
-                  { class: "text-[18px] font-bold" },
-                  vue.toDisplayString($setup.state.messageTypeObj[item.messageType]),
-                  1
-                  /* TEXT */
-                ),
-                vue.createElementVNode(
-                  "view",
-                  { class: "text-[13px] text-[#999]" },
-                  vue.toDisplayString($setup.state.createTime),
-                  1
-                  /* TEXT */
-                )
-              ]),
-              vue.createElementVNode(
-                "view",
-                { class: "up-line-1" },
-                vue.toDisplayString(item.messageContent),
-                1
-                /* TEXT */
-              )
-            ])
-          ], 8, ["onClick"]);
-        }),
-        128
-        /* KEYED_FRAGMENT */
-      )),
-      !$setup.state.list.length ? (vue.openBlock(), vue.createBlock($setup["Empty"], {
-        key: 0,
-        text: "暂无消息"
-      })) : vue.createCommentVNode("v-if", true),
-      vue.createVNode($setup["Tabbar"], {
-        type: $setup.userStore.userInfo.type
-      }, null, 8, ["type"])
-    ]);
-  }
-  const PagesMessageIndex = /* @__PURE__ */ _export_sfc(_sfc_main$R, [["render", _sfc_render$Q], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/message/index.vue"]]);
-  const _sfc_main$Q = {
-    __name: "detail",
-    setup(__props, { expose: __expose }) {
-      __expose();
-      const state = vue.reactive({
-        list: [],
-        pageNum: 1,
-        messageType: "0",
-        loadStatus: "loadmore"
-      });
-      const getList = async () => {
-        state.loadStatus = "loading";
-        const {
-          retCode,
-          result
-        } = await uni.Request.listMessageByType({
-          pageSize: "8",
-          messageType: state.messageType,
-          pageNumber: state.pageNum
-        });
-        if (retCode == "000") {
-          formatAppLog("log", "at pages/message/detail.vue:41", 11, result);
-          state.loadStatus = "loadmore";
-          if (result && result.records.length) {
-            state.list.push(...result.records);
-          } else {
-            state.loadStatus = "nomore";
-          }
-          formatAppLog("log", "at pages/message/detail.vue:48", state.list);
-        }
-      };
-      const scrolltolower = () => {
-        if (state.loadStatus !== "loadmore")
-          return;
-        state.pageNum += 1;
-        getList();
-      };
-      onLoad((e) => {
-        state.messageType = e.type;
-        getList();
-        let title = {
-          "0": "告警消息",
-          "1": "提醒消息",
-          "2": "系统消息"
-        };
-        uni.setNavigationBarTitle({
-          title: title[e.type]
-        });
-      });
-      const __returned__ = { state, getList, scrolltolower, get onLoad() {
-        return onLoad;
-      }, reactive: vue.reactive, get Empty() {
-        return Empty;
-      } };
-      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
-      return __returned__;
-    }
-  };
-  function _sfc_render$P(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
-    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
-        "scroll-view",
-        {
-          key: 0,
-          class: "h-[90vh]",
-          "scroll-y": "",
-          onScrolltolower: $setup.scrolltolower
-        },
-        [
-          (vue.openBlock(true), vue.createElementBlock(
-            vue.Fragment,
-            null,
-            vue.renderList($setup.state.list, (item) => {
-              return vue.openBlock(), vue.createElementBlock("view", {
-                class: "bg-white rounded-[10px] p-[15px] m-[10px]",
-                key: item
-              }, [
-                vue.createElementVNode(
-                  "view",
-                  { class: "" },
-                  vue.toDisplayString(item.messageContent),
-                  1
-                  /* TEXT */
-                ),
-                vue.createElementVNode(
-                  "view",
-                  { class: "mt-[12px] text-[13px]" },
-                  vue.toDisplayString(item.createTime),
-                  1
-                  /* TEXT */
-                )
-              ]);
-            }),
-            128
-            /* KEYED_FRAGMENT */
-          )),
-          vue.createVNode(_component_up_loadmore, {
-            status: $setup.state.loadStatus
-          }, null, 8, ["status"])
-        ],
-        32
-        /* NEED_HYDRATION */
-      )) : (vue.openBlock(), vue.createBlock($setup["Empty"], {
-        key: 1,
-        text: "暂无消息记录"
-      }))
-    ]);
-  }
-  const PagesMessageDetail = /* @__PURE__ */ _export_sfc(_sfc_main$Q, [["render", _sfc_render$P], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/message/detail.vue"]]);
-  const iconImg = "/static/icon/locate.png";
-  const _sfc_main$P = {
-    __name: "index",
-    props: {
-      position: {
-        type: Object,
-        default: {}
-      }
-    },
-    setup(__props, { expose: __expose }) {
-      __expose();
-      const h5FaceVerifyPlugin = requireNativePlugin("DC-WBH5FaceVerifyService");
-      const props2 = __props;
-      const userStore = useUserStore();
-      const map = vue.reactive({
-        type: void 0,
-        latitude: "24.48",
-        longitude: "118.18",
-        address: "",
-        id: "",
-        marker: []
-      });
-      const enterH5FaceVerify = async () => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.getFaceCheckLink({
-          userPhone: userStore.userInfo.userPhone,
-          nickName: userStore.userInfo.nickName,
-          idNumber: userStore.userInfo.idNumber
-        });
-        if (retCode == "000") {
-          let orderNo = result.match(/orderNo=([^&]+)&/)[1];
-          let url2 = result;
-          let thirdurl = "http://se.rohest.cn";
-          h5FaceVerifyPlugin.startH5FaceVerify({
-            h5faceurl: url2,
-            h5thirdurl: thirdurl
-          }, (result2) => {
-            formatAppLog("log", "at pages/map/index.vue:61", result2, "H5刷脸后跳转到thirdurl所在h5页面的回调");
-            uni.Request.queryFacialVerificationResults({
-              userPhone: userStore.userInfo.userPhone,
-              orderNo,
-              whetherSave: 0,
-              getFile: "2"
-            }).then(async (res) => {
-              if (res.retCode == "000") {
-                const {
-                  retCode: retCode2,
-                  retMessage
-                } = await uni.Request.checkHandle({
-                  spotCheckRecordId: map.id,
-                  positionX: map.longitude,
-                  positionY: map.latitude,
-                  address: userStore.address
-                });
-                if (retCode2 == "000") {
-                  uni.showToast({
-                    icon: "none",
-                    title: retMessage
-                  });
-                  uni.redirectTo({
-                    url: "/pages/check/index"
-                  });
-                }
-              }
-            });
-            h5FaceVerifyPlugin.destroyH5Activity(null);
-          }, (result2) => {
-            formatAppLog("log", "at pages/map/index.vue:91", result2, "自定义回调");
-          });
-        }
-      };
-      const touchAlarm = async () => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.getTouchAlarmInfo({
-          accompliceTouchAlarmId: map.id
-        });
-        if (retCode == "000") {
-          map.longitude = result.firstPositionList[0].positionX;
-          map.latitude = result.firstPositionList[0].positionY;
-          map.marker = [{
-            id: 0,
-            latitude: map.latitude,
-            longitude: map.longitude,
-            iconPath: iconImg,
-            //显示的图标
-            rotate: 0,
-            // 旋转度数
-            width: 30,
-            //宽
-            height: 30,
-            //高
-            //   title:'我在这里',//标注点名
-            alpha: 0.5
-            //透明度
-          }, {
-            id: 1,
-            latitude: result.secondPositionList[0].positionY,
-            longitude: result.secondPositionList[0].positionX,
-            iconPath: iconImg,
-            //显示的图标
-            rotate: 0,
-            // 旋转度数
-            width: 30,
-            //宽
-            height: 30,
-            //高
-            //   title:'我在这里',//标注点名
-            alpha: 0.5
-            //透明度
-          }];
-          formatAppLog("log", "at pages/map/index.vue:127", map);
-        }
-      };
-      onLoad((e) => {
-        map.id = e.id;
-        if ((e == null ? void 0 : e.type) == "2") {
-          touchAlarm();
-        } else {
-          if (e.type == "1")
-            map.type = e.type;
-          let res;
-          if (!e.longitude) {
-            userStore.getLocalAddress();
-            let data = userStore.mapDetail;
-            res = data.streetNumber.location.split(",");
-          } else {
-            res = [e.longitude, e.latitude];
-          }
-          map.latitude = res[1];
-          map.longitude = res[0];
-          map.marker = [{
-            id: 0,
-            latitude: map.latitude,
-            longitude: map.longitude,
-            iconPath: iconImg,
-            //显示的图标
-            rotate: 0,
-            // 旋转度数
-            width: 30,
-            //宽
-            height: 30,
-            //高
-            //   title:'我在这里',//标注点名
-            alpha: 0.5
-            //透明度
-          }];
-        }
-      });
-      vue.watch(() => props2.position, (newVal) => {
-        if (newVal) {
-          map.latitude = newVal.latitude;
-          map.longitude = newVal.longitude;
-          map.marker = [{
-            id: 0,
-            latitude: map.latitude,
-            longitude: map.longitude,
-            iconPath: iconImg,
-            //显示的图标
-            rotate: 0,
-            // 旋转度数
-            width: 30,
-            //宽
-            height: 30,
-            //高
-            //   title:'我在这里',//标注点名
-            alpha: 0.5
-            //透明度
-          }];
-        }
-      });
-      const __returned__ = { h5FaceVerifyPlugin, props: props2, userStore, map, enterH5FaceVerify, touchAlarm, get onLoad() {
-        return onLoad;
-      }, reactive: vue.reactive, ref: vue.ref, watch: vue.watch, get iconImg() {
-        return iconImg;
-      }, get useUserStore() {
-        return useUserStore;
-      } };
-      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
-      return __returned__;
-    }
-  };
-  function _sfc_render$O(_ctx, _cache, $props, $setup, $data, $options) {
-    return vue.openBlock(), vue.createElementBlock("view", { class: "h-full relative flex flex-col items-center" }, [
-      vue.createElementVNode("map", {
-        style: { "width": "100%", "height": "100%" },
-        scale: 13,
-        markers: $setup.map.marker,
-        latitude: $setup.map.latitude,
-        longitude: $setup.map.longitude
-      }, null, 8, ["markers", "latitude", "longitude"]),
-      $setup.map.type == "1" ? (vue.openBlock(), vue.createElementBlock("cover-view", {
-        key: 0,
-        class: "absolute bg-[#00aaff] bottom-[100px] w-[200px] py-[10px] rounded-[16px] text-center text-white",
-        onClick: $setup.enterH5FaceVerify
-      }, " 签到 ")) : vue.createCommentVNode("v-if", true)
-    ]);
-  }
-  const PagesMapIndex = /* @__PURE__ */ _export_sfc(_sfc_main$P, [["render", _sfc_render$O], ["__scopeId", "data-v-a3704cdf"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/map/index.vue"]]);
-  const _sfc_main$O = {
-    __name: "signIn",
-    setup(__props, { expose: __expose }) {
-      __expose();
-      const h5FaceVerifyPlugin = requireNativePlugin("DC-WBH5FaceVerifyService");
-      const userStore = useUserStore();
-      const state = vue.reactive({
-        whetherSign: 0,
-        signRecordId: "",
-        signRecordList: [],
-        timer: void 0,
-        currentTime: moment(void 0, 3)
-      });
-      const back = () => {
-        uni.navigateBack({
-          delta: 1
-        });
-      };
-      const toRecord = () => {
-        uni.navigateTo({
-          url: "/pages/signIn/index"
-        });
-      };
-      const init = async () => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.listUserTodaySign();
-        if (retCode == "000") {
-          state.signRecordList = result.signRecordList.map((item, index2) => {
-            let arr = ["一", "二", "三", "四", "五", "六", "七", "八", "九"];
-            return {
-              label: `第${arr[index2]}次 ${item.signStartTime}~${item.signEndTime}`
-            };
-          });
-          state.whetherSign = result.whetherSign;
-          state.signRecordId = result.signRecordId;
-        }
-      };
-      const enterH5FaceVerify = async () => {
-        const {
-          retCode,
-          result
-        } = await uni.Request.getFaceCheckLink({
-          userPhone: userStore.userInfo.userPhone,
-          nickName: userStore.userInfo.nickName,
-          idNumber: userStore.userInfo.idNumber
-        });
-        if (retCode == "000") {
-          let orderNo = result.match(/orderNo=([^&]+)&/)[1];
-          let url2 = result;
-          let thirdurl = "http://se.rohest.cn";
-          formatAppLog("log", "at pages/signIn/signIn.vue:107", thirdurl, url2);
-          h5FaceVerifyPlugin.startH5FaceVerify({
-            h5faceurl: url2,
-            h5thirdurl: thirdurl
-          }, (result2) => {
-            formatAppLog("log", "at pages/signIn/signIn.vue:112", result2, "H5刷脸后跳转到thirdurl所在h5页面的回调");
-            uni.Request.queryFacialVerificationResults({
-              userPhone: userStore.userInfo.userPhone,
-              orderNo,
-              whetherSave: 0,
-              getFile: "2"
-            }).then(async (res) => {
-              if (res.retCode == "000") {
-                const {
-                  retCode: retCode2,
-                  retMessage
-                } = await uni.Request.signIn({
-                  signRecordId: state.signRecordId,
-                  address: userStore.address
-                });
-                if (retCode2 == "000") {
-                  uni.showToast({
-                    icon: "none",
-                    title: retMessage
-                  });
-                }
-              }
-            });
-            h5FaceVerifyPlugin.destroyH5Activity(null);
-          }, (result2) => {
-            formatAppLog("log", "at pages/signIn/signIn.vue:140", result2, "自定义回调");
-          });
-        }
-      };
-      onShow(() => {
-        init();
-        state.timer = setInterval(() => {
-          state.currentTime = moment(void 0, 3);
-        }, 1e3);
-      });
-      onHide(() => {
-        clearInterval(state.timer);
-      });
-      const __returned__ = { h5FaceVerifyPlugin, userStore, state, back, toRecord, init, enterH5FaceVerify, get Map() {
-        return PagesMapIndex;
-      }, get moment() {
-        return moment;
-      }, get onShow() {
-        return onShow;
-      }, get onHide() {
-        return onHide;
-      }, computed: vue.computed, reactive: vue.reactive, ref: vue.ref, get useUserStore() {
-        return useUserStore;
-      } };
-      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
-      return __returned__;
-    }
-  };
-  function _sfc_render$N(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
-    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
-    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
-    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
-    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
-      vue.createCommentVNode(' <up-navbar title="每日签到" placeholder="">\r\n			<template #left>\r\n				<view class="u-nav-slot flex">\r\n					<up-icon name="arrow-left" size="19" @click="back"></up-icon>\r\n				</view>\r\n			</template>\r\n			<template #right>\r\n				<view class="text-[#55aaff]" @click="toRecord">\r\n					签到记录\r\n				</view>\r\n			</template>\r\n		</up-navbar> '),
-      vue.createCommentVNode(' <image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[450px]"></image> '),
-      vue.createElementVNode("view", { class: "h-[50vh] overflow-hidden" }, [
-        vue.createVNode($setup["Map"])
-      ]),
-      vue.createElementVNode("view", { class: "text-center flex flex-col items-center mt-[40px] relative pb-[50px]" }, [
-        vue.createElementVNode("view", {
-          class: "text-[#55aaff] absolute text-[13px] bottom-[60px] right-[10px] w-[36px] h-[36px] rounded-[26px] bg-white p-[8px]",
-          onClick: $setup.toRecord
-        }, " 签到记录 "),
-        $setup.state.signRecordList.length ? (vue.openBlock(), vue.createBlock(_component_up_steps, {
-          key: 0,
-          current: $setup.state.signRecordList.length,
-          activeIcon: "checkmark-circle-fill",
-          direction: "column",
-          activeColor: "#00aaff"
-        }, {
-          default: vue.withCtx(() => [
-            (vue.openBlock(true), vue.createElementBlock(
-              vue.Fragment,
-              null,
-              vue.renderList($setup.state.signRecordList, (item) => {
-                return vue.openBlock(), vue.createBlock(_component_up_steps_item, {
-                  title: item.label,
-                  key: item,
-                  iconSize: "20"
-                }, null, 8, ["title"]);
-              }),
-              128
-              /* KEYED_FRAGMENT */
-            ))
-          ]),
-          _: 1
-          /* STABLE */
-        }, 8, ["current"])) : (vue.openBlock(), vue.createBlock(_component_up_empty, {
-          key: 1,
-          mode: "data",
-          text: "今日还未签到"
-        })),
-        vue.createElementVNode("view", { class: "w-[250px] fixed bottom-10" }, [
+      }),
+      vue.createElementVNode("view", { class: "fixed bottom-0 w-full" }, [
+        vue.createElementVNode("view", { class: "px-[20px]" }, [
           vue.createVNode(_component_up_button, {
             type: "primary",
-            text: $setup.state.currentTime + " 签到",
-            shape: "circle",
-            disabled: !$setup.state.whetherSign,
-            onClick: $setup.enterH5FaceVerify
-          }, null, 8, ["text", "disabled"])
+            text: "编辑",
+            shape: "square",
+            onClick: $setup.toEdit
+          })
         ])
-      ]),
-      vue.createCommentVNode(' <view class="text-[#999] text-[13px] mt-[10px]">今日你还未签到</view> ')
+      ])
     ]);
   }
-  const PagesSignInSignIn = /* @__PURE__ */ _export_sfc(_sfc_main$O, [["render", _sfc_render$N], ["__scopeId", "data-v-5a07f1f1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/signIn.vue"]]);
+  const PagesControlArchives = /* @__PURE__ */ _export_sfc(_sfc_main$Y, [["render", _sfc_render$X], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/archives.vue"]]);
   const props$8 = defineMixin({
+    props: {
+      // radio的名称
+      name: {
+        type: [String, Number, Boolean],
+        default: () => props$D.radio.name
+      },
+      // 形状，square为方形，circle为圆型
+      shape: {
+        type: String,
+        default: () => props$D.radio.shape
+      },
+      // 是否禁用
+      disabled: {
+        type: [String, Boolean],
+        default: () => props$D.radio.disabled
+      },
+      // 是否禁止点击提示语选中单选框
+      labelDisabled: {
+        type: [String, Boolean],
+        default: () => props$D.radio.labelDisabled
+      },
+      // 选中状态下的颜色，如设置此值，将会覆盖parent的activeColor值
+      activeColor: {
+        type: String,
+        default: () => props$D.radio.activeColor
+      },
+      // 未选中的颜色
+      inactiveColor: {
+        type: String,
+        default: () => props$D.radio.inactiveColor
+      },
+      // 图标的大小，单位px
+      iconSize: {
+        type: [String, Number],
+        default: () => props$D.radio.iconSize
+      },
+      // label的字体大小，px单位
+      labelSize: {
+        type: [String, Number],
+        default: () => props$D.radio.labelSize
+      },
+      // label提示文字，因为nvue下，直接slot进来的文字，由于特殊的结构，无法修改样式
+      label: {
+        type: [String, Number],
+        default: () => props$D.radio.label
+      },
+      // 整体的大小
+      size: {
+        type: [String, Number],
+        default: () => props$D.radio.size
+      },
+      // 图标颜色
+      color: {
+        type: String,
+        default: () => props$D.radio.color
+      },
+      // label的颜色
+      labelColor: {
+        type: String,
+        default: () => props$D.radio.labelColor
+      },
+      // 图标颜色
+      iconColor: {
+        type: String,
+        default: () => props$D.radio.iconColor
+      }
+    }
+  });
+  const _sfc_main$X = {
+    name: "u-radio",
+    mixins: [mpMixin, mixin, props$8],
+    data() {
+      return {
+        checked: false,
+        // 当你看到这段代码的时候，
+        // 父组件的默认值，因为头条小程序不支持在computed中使用this.parent.shape的形式
+        // 故只能使用如此方法
+        parentData: {
+          iconSize: 12,
+          labelDisabled: null,
+          disabled: null,
+          shape: null,
+          activeColor: null,
+          inactiveColor: null,
+          size: 18,
+          value: null,
+          modelValue: null,
+          iconColor: null,
+          placement: "row",
+          borderBottom: false,
+          iconPlacement: "left"
+        }
+      };
+    },
+    computed: {
+      // 是否禁用，如果父组件u-raios-group禁用的话，将会忽略子组件的配置
+      elDisabled() {
+        return this.disabled !== "" ? this.disabled : this.parentData.disabled !== null ? this.parentData.disabled : false;
+      },
+      // 是否禁用label点击
+      elLabelDisabled() {
+        return this.labelDisabled !== "" ? this.labelDisabled : this.parentData.labelDisabled !== null ? this.parentData.labelDisabled : false;
+      },
+      // 组件尺寸，对应size的值，默认值为21px
+      elSize() {
+        return this.size ? this.size : this.parentData.size ? this.parentData.size : 21;
+      },
+      // 组件的勾选图标的尺寸，默认12px
+      elIconSize() {
+        return this.iconSize ? this.iconSize : this.parentData.iconSize ? this.parentData.iconSize : 12;
+      },
+      // 组件选中激活时的颜色
+      elActiveColor() {
+        return this.activeColor ? this.activeColor : this.parentData.activeColor ? this.parentData.activeColor : "#2979ff";
+      },
+      // 组件选未中激活时的颜色
+      elInactiveColor() {
+        return this.inactiveColor ? this.inactiveColor : this.parentData.inactiveColor ? this.parentData.inactiveColor : "#c8c9cc";
+      },
+      // label的颜色
+      elLabelColor() {
+        return this.labelColor ? this.labelColor : this.parentData.labelColor ? this.parentData.labelColor : "#606266";
+      },
+      // 组件的形状
+      elShape() {
+        return this.shape ? this.shape : this.parentData.shape ? this.parentData.shape : "circle";
+      },
+      // label大小
+      elLabelSize() {
+        return addUnit(this.labelSize ? this.labelSize : this.parentData.labelSize ? this.parentData.labelSize : "15");
+      },
+      elIconColor() {
+        const iconColor = this.iconColor ? this.iconColor : this.parentData.iconColor ? this.parentData.iconColor : "#ffffff";
+        if (this.elDisabled) {
+          return this.checked ? this.elInactiveColor : "transparent";
+        } else {
+          return this.checked ? iconColor : "transparent";
+        }
+      },
+      iconClasses() {
+        let classes = [];
+        classes.push("u-radio__icon-wrap--" + this.elShape);
+        if (this.elDisabled) {
+          classes.push("u-radio__icon-wrap--disabled");
+        }
+        if (this.checked && this.elDisabled) {
+          classes.push("u-radio__icon-wrap--disabled--checked");
+        }
+        return classes;
+      },
+      iconWrapStyle() {
+        const style = {};
+        style.backgroundColor = this.checked && !this.elDisabled ? this.elActiveColor : "#ffffff";
+        style.borderColor = this.checked && !this.elDisabled ? this.elActiveColor : this.elInactiveColor;
+        style.width = addUnit(this.elSize);
+        style.height = addUnit(this.elSize);
+        if (this.parentData.iconPlacement === "right") {
+          style.marginRight = 0;
+        }
+        return style;
+      },
+      radioStyle() {
+        const style = {};
+        if (this.parentData.borderBottom && this.parentData.placement === "row") {
+          error("检测到您将borderBottom设置为true，需要同时将u-radio-group的placement设置为column才有效");
+        }
+        if (this.parentData.borderBottom && this.parentData.placement === "column") {
+          style.paddingBottom = os() === "ios" ? "12px" : "8px";
+        }
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    },
+    mounted() {
+      this.init();
+    },
+    emits: ["change"],
+    methods: {
+      init() {
+        this.updateParentData();
+        if (!this.parent) {
+          error("u-radio必须搭配u-radio-group组件使用");
+        }
+        this.checked = this.name === this.parentData.modelValue;
+      },
+      updateParentData() {
+        this.getParentData("u-radio-group");
+      },
+      // 点击图标
+      iconClickHandler(e) {
+        this.preventEvent(e);
+        if (!this.elDisabled) {
+          this.setRadioCheckedStatus();
+        }
+      },
+      // 横向两端排列时，点击组件即可触发选中事件
+      wrapperClickHandler(e) {
+        this.parentData.iconPlacement === "right" && this.iconClickHandler(e);
+      },
+      // 点击label
+      labelClickHandler(e) {
+        this.preventEvent(e);
+        if (!this.elLabelDisabled && !this.elDisabled) {
+          this.setRadioCheckedStatus();
+        }
+      },
+      emitEvent() {
+        if (!this.checked) {
+          this.$emit("change", this.name);
+          this.$nextTick(() => {
+            formValidate(this, "change");
+          });
+        }
+      },
+      // 改变组件选中状态
+      // 这里的改变的依据是，更改本组件的checked值为true，同时通过父组件遍历所有u-radio实例
+      // 将本组件外的其他u-radio的checked都设置为false(都被取消选中状态)，因而只剩下一个为选中状态
+      setRadioCheckedStatus() {
+        this.emitEvent();
+        this.checked = true;
+        typeof this.parent.unCheckedOther === "function" && this.parent.unCheckedOther(this);
+      }
+    }
+  };
+  function _sfc_render$W(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-radio cursor-pointer", [`u-radio-label--${$data.parentData.iconPlacement}`, $data.parentData.borderBottom && $data.parentData.placement === "column" && "u-border-bottom"]]),
+        onClick: _cache[2] || (_cache[2] = vue.withModifiers((...args) => $options.wrapperClickHandler && $options.wrapperClickHandler(...args), ["stop"])),
+        style: vue.normalizeStyle([$options.radioStyle])
+      },
+      [
+        vue.createElementVNode(
+          "view",
+          {
+            class: vue.normalizeClass(["u-radio__icon-wrap cursor-pointer", $options.iconClasses]),
+            onClick: _cache[0] || (_cache[0] = vue.withModifiers((...args) => $options.iconClickHandler && $options.iconClickHandler(...args), ["stop"])),
+            style: vue.normalizeStyle([$options.iconWrapStyle])
+          },
+          [
+            vue.renderSlot(_ctx.$slots, "icon", {}, () => [
+              vue.createVNode(_component_u_icon, {
+                class: "u-radio__icon-wrap__icon",
+                name: "checkbox-mark",
+                size: $options.elIconSize,
+                color: $options.elIconColor
+              }, null, 8, ["size", "color"])
+            ], true)
+          ],
+          6
+          /* CLASS, STYLE */
+        ),
+        vue.createElementVNode(
+          "text",
+          {
+            class: "u-radio__text",
+            onClick: _cache[1] || (_cache[1] = vue.withModifiers((...args) => $options.labelClickHandler && $options.labelClickHandler(...args), ["stop"])),
+            style: vue.normalizeStyle({
+              color: $options.elDisabled ? $options.elInactiveColor : $options.elLabelColor,
+              fontSize: $options.elLabelSize,
+              lineHeight: $options.elLabelSize
+            })
+          },
+          vue.toDisplayString(_ctx.label),
+          5
+          /* TEXT, STYLE */
+        )
+      ],
+      6
+      /* CLASS, STYLE */
+    );
+  }
+  const __easycom_0$1 = /* @__PURE__ */ _export_sfc(_sfc_main$X, [["render", _sfc_render$W], ["__scopeId", "data-v-83036558"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-radio/u-radio.vue"]]);
+  const props$7 = defineMixin({
+    props: {
+      // 绑定的值
+      modelValue: {
+        type: [String, Number, Boolean],
+        default: () => props$D.radioGroup.value
+      },
+      // 是否禁用全部radio
+      disabled: {
+        type: Boolean,
+        default: () => props$D.radioGroup.disabled
+      },
+      // 形状，circle-圆形，square-方形
+      shape: {
+        type: String,
+        default: () => props$D.radioGroup.shape
+      },
+      // 选中状态下的颜色，如设置此值，将会覆盖parent的activeColor值
+      activeColor: {
+        type: String,
+        default: () => props$D.radioGroup.activeColor
+      },
+      // 未选中的颜色
+      inactiveColor: {
+        type: String,
+        default: () => props$D.radioGroup.inactiveColor
+      },
+      // 标识符
+      name: {
+        type: String,
+        default: () => props$D.radioGroup.name
+      },
+      // 整个组件的尺寸，默认px
+      size: {
+        type: [String, Number],
+        default: () => props$D.radioGroup.size
+      },
+      // 布局方式，row-横向，column-纵向
+      placement: {
+        type: String,
+        default: () => props$D.radioGroup.placement
+      },
+      // label的文本
+      label: {
+        type: [String],
+        default: () => props$D.radioGroup.label
+      },
+      // label的颜色 （默认 '#303133' ）
+      labelColor: {
+        type: [String],
+        default: () => props$D.radioGroup.labelColor
+      },
+      // label的字体大小，px单位
+      labelSize: {
+        type: [String, Number],
+        default: () => props$D.radioGroup.labelSize
+      },
+      // 是否禁止点击文本操作checkbox(默认 false )
+      labelDisabled: {
+        type: Boolean,
+        default: () => props$D.radioGroup.labelDisabled
+      },
+      // 图标颜色
+      iconColor: {
+        type: String,
+        default: () => props$D.radioGroup.iconColor
+      },
+      // 图标的大小，单位px
+      iconSize: {
+        type: [String, Number],
+        default: () => props$D.radioGroup.iconSize
+      },
+      // 竖向配列时，是否显示下划线
+      borderBottom: {
+        type: Boolean,
+        default: () => props$D.radioGroup.borderBottom
+      },
+      // 图标与文字的对齐方式
+      iconPlacement: {
+        type: String,
+        default: () => props$D.radio.iconPlacement
+      },
+      // item 之间的间距
+      gap: {
+        type: [String, Number],
+        default: () => props$D.radioGroup.gap
+      }
+    }
+  });
+  const _sfc_main$W = {
+    name: "u-radio-group",
+    mixins: [mpMixin, mixin, props$7],
+    computed: {
+      // 这里computed的变量，都是子组件u-radio需要用到的，由于头条小程序的兼容性差异，子组件无法实时监听父组件参数的变化
+      // 所以需要手动通知子组件，这里返回一个parentData变量，供watch监听，在其中去通知每一个子组件重新从父组件(u-radio-group)
+      // 拉取父组件新的变化后的参数
+      parentData() {
+        return [
+          this.modelValue,
+          this.disabled,
+          this.inactiveColor,
+          this.activeColor,
+          this.size,
+          this.labelDisabled,
+          this.shape,
+          this.iconSize,
+          this.borderBottom,
+          this.placement
+        ];
+      },
+      bemClass() {
+        return this.bem("radio-group", ["placement"]);
+      },
+      radioGroupStyle() {
+        const style = {
+          gap: addUnit(this.gap)
+        };
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    },
+    watch: {
+      // 当父组件需要子组件需要共享的参数发生了变化，手动通知子组件
+      parentData() {
+        if (this.children.length) {
+          this.children.map((child) => {
+            typeof child.init === "function" && child.init();
+          });
+        }
+      }
+    },
+    data() {
+      return {};
+    },
+    created() {
+      this.children = [];
+    },
+    emits: ["update:modelValue", "change"],
+    methods: {
+      // 将其他的radio设置为未选中的状态
+      unCheckedOther(childInstance) {
+        this.children.map((child) => {
+          if (childInstance !== child) {
+            child.checked = false;
+          }
+        });
+        const {
+          name
+        } = childInstance;
+        this.$emit("update:modelValue", name);
+        this.$emit("change", name);
+      }
+    }
+  };
+  function _sfc_render$V(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-radio-group", $options.bemClass]),
+        style: vue.normalizeStyle($options.radioGroupStyle)
+      },
+      [
+        vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
+      ],
+      6
+      /* CLASS, STYLE */
+    );
+  }
+  const __easycom_1$2 = /* @__PURE__ */ _export_sfc(_sfc_main$W, [["render", _sfc_render$V], ["__scopeId", "data-v-cbc8bf70"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-radio-group/u-radio-group.vue"]]);
+  const props$6 = defineMixin({
     props: {
       // 是否显示input
       hasInput: {
@@ -15870,9 +15621,9 @@ This will fail in production.`);
     }
     return result;
   }
-  const _sfc_main$N = {
+  const _sfc_main$V = {
     name: "up-datetime-picker",
-    mixins: [mpMixin, mixin, props$8],
+    mixins: [mpMixin, mixin, props$6],
     data() {
       return {
         // 原来的日期选择器不方便，这里增加一个hasInput选项支持类似element的自带输入框的功能。
@@ -16182,7 +15933,7 @@ This will fail in production.`);
       }
     }
   };
-  function _sfc_render$M(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$U(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_u_picker = resolveEasycom(vue.resolveDynamicComponent("u-picker"), __easycom_5);
     return vue.openBlock(), vue.createElementBlock("view", { class: "u-datetime-picker" }, [
@@ -16234,8 +15985,1984 @@ This will fail in production.`);
       }, 8, ["show", "popupMode", "closeOnClickOverlay", "columns", "title", "itemHeight", "showToolbar", "visibleItemCount", "defaultIndex", "cancelText", "confirmText", "cancelColor", "confirmColor", "toolbarRightSlot", "onClose", "onCancel", "onConfirm", "onChange"])
     ]);
   }
-  const __easycom_3$1 = /* @__PURE__ */ _export_sfc(_sfc_main$N, [["render", _sfc_render$M], ["__scopeId", "data-v-e7a0f1eb"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker.vue"]]);
-  const props$7 = defineMixin({
+  const __easycom_3$1 = /* @__PURE__ */ _export_sfc(_sfc_main$V, [["render", _sfc_render$U], ["__scopeId", "data-v-e7a0f1eb"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-datetime-picker/u-datetime-picker.vue"]]);
+  const _sfc_main$U = {
+    __name: "editArchives",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const dateRef = vue.ref("");
+      const dateRef1 = vue.ref("");
+      const formRef = vue.ref("");
+      const state = vue.reactive({
+        show: false,
+        current: 0,
+        selectUser(item) {
+          form.nickName = item.value[0].nickName;
+          form.userId = item.value[0].id;
+          formRef.value.validateField("nickName");
+          state.show = false;
+          formatAppLog("log", "at pages/control/editArchives.vue:135", item);
+        },
+        setDefault(value2, type2) {
+          if (value2)
+            return;
+          if (type2) {
+            dateRef1.value.updateColumnValue(moment(void 0, 2));
+            dateRef1.value.innerValue = getTimestamp();
+          } else {
+            dateRef.value.updateColumnValue(moment(void 0, 2));
+            dateRef.value.innerValue = getTimestamp();
+          }
+        },
+        selectDate() {
+          formRef.value.validateField("awaitTrialEndTime1");
+          if (form.awaitTrialStartTime1 > form.awaitTrialEndTime1) {
+            setTimeout(() => {
+              form.awaitTrialEndTime1 = null;
+            }, 100);
+            uni.showToast({
+              icon: "none",
+              title: "结束时间不能早于开始时间"
+            });
+          }
+        },
+        async toNext() {
+          const valid = await formRef.value.validate();
+          if (valid) {
+            if (state.current != 2)
+              state.current += 1;
+          }
+        },
+        selectCrime() {
+          uni.navigateTo({
+            url: "/pages/control/crimeList"
+          });
+        }
+      });
+      const form = vue.reactive({
+        nickName: "",
+        sex: "",
+        idNumber: "",
+        userPhone: "",
+        guaranteeMethod: "",
+        guaranteeName: "",
+        guaranteePhone: "",
+        awaitTrialStartTime1: null,
+        awaitTrialStartTime: null,
+        awaitTrialEndTime1: null,
+        awaitTrialEndTime: null,
+        address: "",
+        positionFrequency: ""
+      });
+      const rules2 = vue.ref({
+        sex: [{
+          type: "number",
+          required: true,
+          message: "请选择性别",
+          trigger: ["blur", "change"]
+        }],
+        idNumber: [{
+          type: "number",
+          required: true,
+          message: "请输入身份证号",
+          trigger: ["blur", "change"]
+        }],
+        userPhone: [{
+          type: "number",
+          required: true,
+          message: "请输入手机号",
+          trigger: ["blur", "change"]
+        }],
+        area: [{
+          type: "array",
+          required: true,
+          message: "请选择居住地点",
+          trigger: ["blur", "change"]
+        }],
+        guaranteeMethod: [{
+          type: "number",
+          required: true,
+          message: "请选择保证方式",
+          trigger: ["blur", "change"]
+        }],
+        guaranteeName: [{
+          type: "string",
+          required: true,
+          message: "请输入保证人姓名",
+          trigger: ["blur", "change"]
+        }],
+        guaranteePhone: [{
+          type: "number",
+          required: true,
+          message: "请输入保证人联系电话",
+          trigger: ["blur", "change"]
+        }],
+        address: [{
+          type: "string",
+          required: true,
+          message: "请选择传唤地点",
+          trigger: ["blur", "change"]
+        }]
+      });
+      const onSubmit = async () => {
+        formatAppLog("log", "at pages/control/editArchives.vue:239", form);
+        const valid = await formRef.value.validate();
+        if (valid) {
+          form.callTime = moment(form.callTime1, 7);
+          const {
+            retCode,
+            retMessage
+          } = await uni.Request.createCall(form);
+          if (retCode == "000") {
+            uni.showToast({
+              icon: "none",
+              title: retMessage
+            });
+            uni.navigateBack();
+          }
+        }
+      };
+      onLoad(async (option) => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.getNonCustodialAccountInfo({
+          accountId: option.id
+        });
+        if (retCode == "000") {
+          Object.assign(form, result);
+        }
+      });
+      const __returned__ = { dateRef, dateRef1, formRef, state, form, rules: rules2, onSubmit, reactive: vue.reactive, ref: vue.ref, get moment() {
+        return moment;
+      }, get getTimestamp() {
+        return getTimestamp;
+      }, get onLoad() {
+        return onLoad;
+      }, get AreaPicker() {
+        return AreaPicker;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$T(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_radio = resolveEasycom(vue.resolveDynamicComponent("up-radio"), __easycom_0$1);
+    const _component_up_radio_group = resolveEasycom(vue.resolveDynamicComponent("up-radio-group"), __easycom_1$2);
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
+    const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
+    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "p-[20px]" }, [
+      vue.createElementVNode("view", { class: "mb-[20px]" }, [
+        vue.createVNode(_component_up_steps, {
+          current: $setup.state.current
+        }, {
+          default: vue.withCtx(() => [
+            vue.createVNode(_component_up_steps_item, { title: "基本信息" }),
+            vue.createVNode(_component_up_steps_item, { title: "活动区域设置" }),
+            vue.createVNode(_component_up_steps_item, { title: "同案人员" })
+          ]),
+          _: 1
+          /* STABLE */
+        }, 8, ["current"])
+      ]),
+      vue.createVNode(_component_up_form, {
+        model: $setup.form,
+        rules: $setup.rules,
+        ref: "formRef",
+        labelPosition: "top",
+        labelWidth: "200"
+      }, {
+        default: vue.withCtx(() => [
+          $setup.state.current === 0 ? (vue.openBlock(), vue.createElementBlock(
+            vue.Fragment,
+            { key: 0 },
+            [
+              vue.createVNode(_component_up_form_item, {
+                label: "取保候审人",
+                prop: "nickName",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode(
+                    "view",
+                    { class: "read-text" },
+                    vue.toDisplayString($setup.form.nickName),
+                    1
+                    /* TEXT */
+                  )
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "性别",
+                prop: "sex",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_radio_group, {
+                    modelValue: $setup.form.sex,
+                    "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.form.sex = $event),
+                    placement: "row"
+                  }, {
+                    default: vue.withCtx(() => [
+                      vue.createVNode(_component_up_radio, {
+                        customStyle: { marginBottom: "8px" },
+                        label: "男",
+                        name: 1
+                      }),
+                      vue.createVNode(_component_up_radio, {
+                        customStyle: { marginBottom: "8px" },
+                        label: "女",
+                        name: 0
+                      })
+                    ]),
+                    _: 1
+                    /* STABLE */
+                  }, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "身份证号",
+                prop: "idNumber",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.idNumber,
+                    "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.idNumber = $event),
+                    placeholder: "请输入身份证号",
+                    maxlength: "18",
+                    border: "bottom",
+                    type: "number"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "手机号",
+                prop: "userPhone",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.userPhone,
+                    "onUpdate:modelValue": _cache[2] || (_cache[2] = ($event) => $setup.form.userPhone = $event),
+                    placeholder: "请输入手机号",
+                    maxlength: "11",
+                    border: "bottom",
+                    type: "number"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "居住地点",
+                prop: "area",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode($setup["AreaPicker"], {
+                    value: $setup.form.area,
+                    "onUpdate:value": _cache[3] || (_cache[3] = ($event) => $setup.form.area = $event),
+                    placeholder: "请选择居住地点",
+                    onOnSelect: _cache[4] || (_cache[4] = ($event) => $setup.formRef.validateField("area"))
+                  }, null, 8, ["value"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "保证方式",
+                prop: "guaranteeMethod",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_radio_group, {
+                    modelValue: $setup.form.guaranteeMethod,
+                    "onUpdate:modelValue": _cache[5] || (_cache[5] = ($event) => $setup.form.guaranteeMethod = $event),
+                    placement: "row"
+                  }, {
+                    default: vue.withCtx(() => [
+                      vue.createVNode(_component_up_radio, {
+                        customStyle: { marginBottom: "8px" },
+                        label: "保证人担保",
+                        name: 0
+                      }),
+                      vue.createVNode(_component_up_radio, {
+                        customStyle: { marginBottom: "8px" },
+                        label: "保证金担保",
+                        name: 1
+                      })
+                    ]),
+                    _: 1
+                    /* STABLE */
+                  }, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "保证人",
+                prop: "guaranteeName",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.guaranteeName,
+                    "onUpdate:modelValue": _cache[6] || (_cache[6] = ($event) => $setup.form.guaranteeName = $event),
+                    placeholder: "请输入保证人姓名",
+                    maxlength: "20",
+                    border: "bottom"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "保证人联系电话",
+                prop: "guaranteePhone",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.guaranteePhone,
+                    "onUpdate:modelValue": _cache[7] || (_cache[7] = ($event) => $setup.form.guaranteePhone = $event),
+                    placeholder: "请输入保证人联系电话",
+                    maxlength: "11",
+                    border: "bottom",
+                    type: "number"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "执行民警",
+                prop: "policeUserName",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode(
+                    "view",
+                    { class: "read-text" },
+                    vue.toDisplayString($setup.form.policeUserName),
+                    1
+                    /* TEXT */
+                  )
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "检查官",
+                prop: "procuratorUserName",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode(
+                    "view",
+                    { class: "read-text" },
+                    vue.toDisplayString($setup.form.procuratorUserName),
+                    1
+                    /* TEXT */
+                  )
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "罪名",
+                prop: "nickName",
+                borderBottom: "",
+                required: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode("view", {
+                    class: "flex-1",
+                    onClick: _cache[9] || (_cache[9] = (...args) => $setup.state.selectCrime && $setup.state.selectCrime(...args))
+                  }, [
+                    vue.createVNode(_component_up_input, {
+                      modelValue: $setup.form.nicName,
+                      "onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => $setup.form.nicName = $event),
+                      suffixIcon: "arrow-right",
+                      placeholder: "请选择罪名",
+                      readonly: "",
+                      border: "bottom",
+                      style: { "pointer-events": "none" }
+                    }, null, 8, ["modelValue"])
+                  ])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "决定机关",
+                prop: "unitName",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode(
+                    "view",
+                    { class: "read-text" },
+                    vue.toDisplayString($setup.form.unitName),
+                    1
+                    /* TEXT */
+                  )
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "取保候审开始时间",
+                prop: "awaitTrialStartTime1",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_datetime_picker, {
+                    hasInput: "",
+                    modelValue: $setup.form.awaitTrialStartTime1,
+                    "onUpdate:modelValue": _cache[10] || (_cache[10] = ($event) => $setup.form.awaitTrialStartTime1 = $event),
+                    onClick: _cache[11] || (_cache[11] = ($event) => $setup.state.setDefault($setup.form.awaitTrialStartTime1, 0)),
+                    ref: "dateRef",
+                    title: "开始时间",
+                    mode: "date",
+                    onConfirm: _cache[12] || (_cache[12] = ($event) => $setup.formRef.validateField("awaitTrialStartTime1")),
+                    placeholder: "请选择开始时间"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "取保候审结束时间",
+                prop: "awaitTrialEndTime1",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_datetime_picker, {
+                    hasInput: "",
+                    modelValue: $setup.form.awaitTrialEndTime1,
+                    "onUpdate:modelValue": _cache[13] || (_cache[13] = ($event) => $setup.form.awaitTrialEndTime1 = $event),
+                    title: "结束时间",
+                    ref: "dateRef1",
+                    mode: "date",
+                    placeholder: "请选择结束时间",
+                    onConfirm: $setup.state.selectDate,
+                    onClick: _cache[14] || (_cache[14] = ($event) => $setup.state.setDefault($setup.form.awaitTrialEndTime1, 1))
+                  }, null, 8, ["modelValue", "onConfirm"])
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "手机APP定位的频率（分钟）",
+                prop: "positionFrequency",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_input, {
+                    modelValue: $setup.form.positionFrequency,
+                    "onUpdate:modelValue": _cache[15] || (_cache[15] = ($event) => $setup.form.positionFrequency = $event),
+                    placeholder: "请输入30-60的正整数",
+                    maxlength: "2",
+                    border: "bottom",
+                    type: "number"
+                  }, null, 8, ["modelValue"])
+                ]),
+                _: 1
+                /* STABLE */
+              })
+            ],
+            64
+            /* STABLE_FRAGMENT */
+          )) : vue.createCommentVNode("v-if", true),
+          $setup.state.current == 1 ? (vue.openBlock(), vue.createElementBlock(
+            vue.Fragment,
+            { key: 1 },
+            [
+              vue.createVNode(_component_up_form_item, {
+                label: "可活动区域",
+                prop: "nickName",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode(
+                    "view",
+                    { class: "" },
+                    vue.toDisplayString(),
+                    1
+                    /* TEXT */
+                  )
+                ]),
+                _: 1
+                /* STABLE */
+              }),
+              vue.createVNode(_component_up_form_item, {
+                label: "禁入区域",
+                prop: "nickName",
+                borderBottom: ""
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createElementVNode(
+                    "view",
+                    { class: "" },
+                    vue.toDisplayString(),
+                    1
+                    /* TEXT */
+                  )
+                ]),
+                _: 1
+                /* STABLE */
+              })
+            ],
+            64
+            /* STABLE_FRAGMENT */
+          )) : vue.createCommentVNode("v-if", true)
+        ]),
+        _: 1
+        /* STABLE */
+      }, 8, ["model", "rules"]),
+      vue.createElementVNode("view", { class: "mt-[60px] w-full flex gap-20" }, [
+        $setup.state.current ? (vue.openBlock(), vue.createBlock(_component_up_button, {
+          key: 0,
+          type: "primary",
+          text: "上一步",
+          shape: "square",
+          onClick: _cache[16] || (_cache[16] = ($event) => $setup.state.current--)
+        })) : vue.createCommentVNode("v-if", true),
+        vue.createVNode(_component_up_button, {
+          type: "primary",
+          text: "下一步",
+          shape: "square",
+          onClick: $setup.state.toNext
+        }, null, 8, ["onClick"])
+      ])
+    ]);
+  }
+  const PagesControlEditArchives = /* @__PURE__ */ _export_sfc(_sfc_main$U, [["render", _sfc_render$T], ["__scopeId", "data-v-432f29df"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/editArchives.vue"]]);
+  const _sfc_main$T = {
+    __name: "crimeList",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const state = vue.reactive({
+        accusationName: "",
+        list: [],
+        async getList() {
+          const {
+            retCode,
+            result
+          } = await uni.Request.listAccusationPage({
+            accusationName: state.accusationName
+          });
+          if (retCode == "000") {
+            state.list = result.records;
+          }
+        },
+        onSearch() {
+          state.getList();
+        }
+      });
+      onLoad(() => {
+        state.onSearch();
+      });
+      const __returned__ = { state, reactive: vue.reactive, get onLoad() {
+        return onLoad;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$S(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
+    const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      vue.createVNode(_component_up_search, {
+        placeholder: "罪名",
+        modelValue: $setup.state.accusationName,
+        "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $setup.state.accusationName = $event),
+        maxlength: "20",
+        showAction: false,
+        class: "pt-[10px] px-[10px]",
+        onSearch: $setup.state.onSearch
+      }, null, 8, ["modelValue", "onSearch"]),
+      vue.createElementVNode("view", { class: "" }, [
+        (vue.openBlock(true), vue.createElementBlock(
+          vue.Fragment,
+          null,
+          vue.renderList($setup.state.list, (item) => {
+            return vue.openBlock(), vue.createElementBlock("view", {
+              class: "p-[10px] u-border-bottom flex justify-between items-center",
+              onClick: ($event) => $setup.state.selectItem(item)
+            }, [
+              vue.createElementVNode(
+                "view",
+                { class: "" },
+                vue.toDisplayString(item.accusationName),
+                1
+                /* TEXT */
+              ),
+              vue.createVNode(_component_up_icon, {
+                name: "checkmark",
+                color: "#2979ff",
+                size: "28"
+              })
+            ], 8, ["onClick"]);
+          }),
+          256
+          /* UNKEYED_FRAGMENT */
+        ))
+      ]),
+      vue.createElementVNode("view", { class: "fixed bottom-0 w-full" }, [
+        vue.createElementVNode("view", { class: "px-[20px]" }, [
+          vue.createVNode(_component_up_button, {
+            type: "primary",
+            text: "确定",
+            shape: "square",
+            onClick: $setup.state.onSubmit
+          }, null, 8, ["onClick"])
+        ])
+      ])
+    ]);
+  }
+  const PagesControlCrimeList = /* @__PURE__ */ _export_sfc(_sfc_main$T, [["render", _sfc_render$S], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/crimeList.vue"]]);
+  const _sfc_main$S = {};
+  function _sfc_render$R(_ctx, _cache) {
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, " 同案人员 ");
+  }
+  const PagesControlCoOfficer = /* @__PURE__ */ _export_sfc(_sfc_main$S, [["render", _sfc_render$R], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/co-officer.vue"]]);
+  const _sfc_main$R = {
+    __name: "qrcode",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const state = vue.reactive({
+        list: [],
+        imgUrl: "",
+        score: "",
+        accountId: "",
+        toEdit() {
+          uni.navigateTo({
+            url: "/pages/control/editScore?id=" + state.accountId
+          });
+        },
+        async getData() {
+          const {
+            retCode,
+            result
+          } = await uni.Request.generateCodeToStream({
+            accountId: state.accountId
+          });
+          if (retCode == "000") {
+            state.imgUrl = result.qrCode;
+            state.score = result.score;
+          }
+          const res = await uni.Request.listUserScore({
+            accountId: state.accountId
+          });
+          if (res.retCode == "000")
+            state.list = res.result;
+        }
+      });
+      onShow(() => {
+        state.getData();
+      });
+      onLoad(async (e) => {
+        state.accountId = e.id;
+      });
+      const __returned__ = { state, reactive: vue.reactive, ref: vue.ref, get onLoad() {
+        return onLoad;
+      }, get onShow() {
+        return onShow;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$Q(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "py-[16px] pb-[50px] text-center bg-white" }, [
+      vue.createElementVNode("image", {
+        src: $setup.state.imgUrl,
+        mode: "",
+        class: "w-[200px] h-[200px]"
+      }, null, 8, ["src"]),
+      vue.createElementVNode(
+        "view",
+        { class: "text-[24px] font-bold mt-[20px] mb-[30px]" },
+        vue.toDisplayString($setup.state.score) + "分 ",
+        1
+        /* TEXT */
+      ),
+      (vue.openBlock(true), vue.createElementBlock(
+        vue.Fragment,
+        null,
+        vue.renderList($setup.state.list, (item) => {
+          return vue.openBlock(), vue.createElementBlock("view", {
+            class: "text-left my-[10px] p-[16px]",
+            key: item.date
+          }, [
+            vue.createElementVNode(
+              "view",
+              { class: "text-[16px] font-bold" },
+              vue.toDisplayString(item.date),
+              1
+              /* TEXT */
+            ),
+            (vue.openBlock(true), vue.createElementBlock(
+              vue.Fragment,
+              null,
+              vue.renderList(item.appUserScoreRecordListRespList, (subitem) => {
+                return vue.openBlock(), vue.createElementBlock(
+                  "view",
+                  {
+                    class: vue.normalizeClass(["flex my-[10px] p-[8px] rounded-[6px] gap-[10px]", subitem.scoreType ? "bg-[#fff5f4] text-[#f00]" : "bg-[#e1edcf] text-[#9bc2a0]"]),
+                    key: subitem
+                  },
+                  [
+                    vue.createElementVNode(
+                      "view",
+                      { class: "" },
+                      vue.toDisplayString(subitem.createTime),
+                      1
+                      /* TEXT */
+                    ),
+                    vue.createElementVNode(
+                      "view",
+                      { class: "flex-1" },
+                      vue.toDisplayString(subitem.behavior),
+                      1
+                      /* TEXT */
+                    ),
+                    vue.createElementVNode(
+                      "view",
+                      { class: "" },
+                      vue.toDisplayString((subitem.scoreType ? "" : "+") + subitem.score) + "分 ",
+                      1
+                      /* TEXT */
+                    )
+                  ],
+                  2
+                  /* CLASS */
+                );
+              }),
+              128
+              /* KEYED_FRAGMENT */
+            ))
+          ]);
+        }),
+        128
+        /* KEYED_FRAGMENT */
+      )),
+      vue.createElementVNode("view", { class: "fixed bottom-0 w-full" }, [
+        vue.createElementVNode("view", { class: "px-[20px]" }, [
+          vue.createVNode(_component_up_button, {
+            type: "primary",
+            text: "加/扣分",
+            shape: "square",
+            onClick: $setup.state.toEdit
+          }, null, 8, ["onClick"])
+        ])
+      ])
+    ]);
+  }
+  const PagesControlQrcode = /* @__PURE__ */ _export_sfc(_sfc_main$R, [["render", _sfc_render$Q], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/qrcode.vue"]]);
+  const props$5 = defineMixin({
+    props: {
+      // 输入框的内容
+      value: {
+        type: [String, Number],
+        default: () => props$D.textarea.value
+      },
+      // 输入框的内容
+      modelValue: {
+        type: [String, Number],
+        default: () => props$D.textarea.value
+      },
+      // 输入框为空时占位符
+      placeholder: {
+        type: [String, Number],
+        default: () => props$D.textarea.placeholder
+      },
+      // 指定placeholder的样式类，注意页面或组件的style中写了scoped时，需要在类名前写/deep/
+      placeholderClass: {
+        type: String,
+        default: () => props$D.input.placeholderClass
+      },
+      // 指定placeholder的样式
+      placeholderStyle: {
+        type: [String, Object],
+        default: () => props$D.input.placeholderStyle
+      },
+      // 输入框高度
+      height: {
+        type: [String, Number],
+        default: () => props$D.textarea.height
+      },
+      // 设置键盘右下角按钮的文字，仅微信小程序，App-vue和H5有效
+      confirmType: {
+        type: String,
+        default: () => props$D.textarea.confirmType
+      },
+      // 是否禁用
+      disabled: {
+        type: Boolean,
+        default: () => props$D.textarea.disabled
+      },
+      // 是否显示统计字数
+      count: {
+        type: Boolean,
+        default: () => props$D.textarea.count
+      },
+      // 是否自动获取焦点，nvue不支持，H5取决于浏览器的实现
+      focus: {
+        type: Boolean,
+        default: () => props$D.textarea.focus
+      },
+      // 是否自动增加高度
+      autoHeight: {
+        type: Boolean,
+        default: () => props$D.textarea.autoHeight
+      },
+      // 如果textarea是在一个position:fixed的区域，需要显示指定属性fixed为true
+      fixed: {
+        type: Boolean,
+        default: () => props$D.textarea.fixed
+      },
+      // 指定光标与键盘的距离
+      cursorSpacing: {
+        type: Number,
+        default: () => props$D.textarea.cursorSpacing
+      },
+      // 指定focus时的光标位置
+      cursor: {
+        type: [String, Number],
+        default: () => props$D.textarea.cursor
+      },
+      // 是否显示键盘上方带有”完成“按钮那一栏，
+      showConfirmBar: {
+        type: Boolean,
+        default: () => props$D.textarea.showConfirmBar
+      },
+      // 光标起始位置，自动聚焦时有效，需与selection-end搭配使用
+      selectionStart: {
+        type: Number,
+        default: () => props$D.textarea.selectionStart
+      },
+      // 光标结束位置，自动聚焦时有效，需与selection-start搭配使用
+      selectionEnd: {
+        type: Number,
+        default: () => props$D.textarea.selectionEnd
+      },
+      // 键盘弹起时，是否自动上推页面
+      adjustPosition: {
+        type: Boolean,
+        default: () => props$D.textarea.adjustPosition
+      },
+      // 是否去掉 iOS 下的默认内边距，只微信小程序有效
+      disableDefaultPadding: {
+        type: Boolean,
+        default: () => props$D.textarea.disableDefaultPadding
+      },
+      // focus时，点击页面的时候不收起键盘，只微信小程序有效
+      holdKeyboard: {
+        type: Boolean,
+        default: () => props$D.textarea.holdKeyboard
+      },
+      // 最大输入长度，设置为 -1 的时候不限制最大长度
+      maxlength: {
+        type: [String, Number],
+        default: () => props$D.textarea.maxlength
+      },
+      // 边框类型，surround-四周边框，bottom-底部边框
+      border: {
+        type: String,
+        default: () => props$D.textarea.border
+      },
+      // 用于处理或者过滤输入框内容的方法
+      formatter: {
+        type: [Function, null],
+        default: () => props$D.textarea.formatter
+      },
+      // 是否忽略组件内对文本合成系统事件的处理
+      ignoreCompositionEvent: {
+        type: Boolean,
+        default: true
+      }
+    }
+  });
+  const _sfc_main$Q = {
+    name: "u-textarea",
+    mixins: [mpMixin, mixin, props$5],
+    data() {
+      return {
+        // 输入框的值
+        innerValue: "",
+        // 是否处于获得焦点状态
+        focused: false,
+        // value是否第一次变化，在watch中，由于加入immediate属性，会在第一次触发，此时不应该认为value发生了变化
+        firstChange: true,
+        // value绑定值的变化是由内部还是外部引起的
+        changeFromInner: false,
+        // 过滤处理方法
+        innerFormatter: (value2) => value2
+      };
+    },
+    created() {
+    },
+    watch: {
+      modelValue: {
+        immediate: true,
+        handler(newVal, oldVal) {
+          this.innerValue = newVal;
+          this.firstChange = false;
+          this.changeFromInner = false;
+        }
+      }
+    },
+    computed: {
+      // 组件的类名
+      textareaClass() {
+        let classes = [], { border, disabled } = this;
+        border === "surround" && (classes = classes.concat(["u-border", "u-textarea--radius"]));
+        border === "bottom" && (classes = classes.concat([
+          "u-border-bottom",
+          "u-textarea--no-radius"
+        ]));
+        disabled && classes.push("u-textarea--disabled");
+        return classes.join(" ");
+      },
+      // 组件的样式
+      textareaStyle() {
+        const style = {};
+        return deepMerge$2(style, addStyle(this.customStyle));
+      }
+    },
+    emits: ["update:modelValue", "linechange", "focus", "blur", "change", "confirm", "keyboardheightchange"],
+    methods: {
+      addStyle,
+      addUnit,
+      // 在微信小程序中，不支持将函数当做props参数，故只能通过ref形式调用
+      setFormatter(e) {
+        this.innerFormatter = e;
+      },
+      onFocus(e) {
+        this.$emit("focus", e);
+      },
+      onBlur(e) {
+        this.$emit("blur", e);
+        formValidate(this, "blur");
+      },
+      onLinechange(e) {
+        this.$emit("linechange", e);
+      },
+      onInput(e) {
+        let { value: value2 = "" } = e.detail || {};
+        const formatter = this.formatter || this.innerFormatter;
+        const formatValue = formatter(value2);
+        this.innerValue = value2;
+        this.$nextTick(() => {
+          this.innerValue = formatValue;
+          this.valueChange();
+        });
+      },
+      // 内容发生变化，进行处理
+      valueChange() {
+        const value2 = this.innerValue;
+        this.$nextTick(() => {
+          this.$emit("update:modelValue", value2);
+          this.changeFromInner = true;
+          this.$emit("change", value2);
+          formValidate(this, "change");
+        });
+      },
+      onConfirm(e) {
+        this.$emit("confirm", e);
+      },
+      onKeyboardheightchange(e) {
+        this.$emit("keyboardheightchange", e);
+      }
+    }
+  };
+  function _sfc_render$P(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock(
+      "view",
+      {
+        class: vue.normalizeClass(["u-textarea", $options.textareaClass]),
+        style: vue.normalizeStyle([$options.textareaStyle])
+      },
+      [
+        vue.createElementVNode("textarea", {
+          class: "u-textarea__field",
+          value: $data.innerValue,
+          style: vue.normalizeStyle({ height: $options.addUnit(_ctx.height) }),
+          placeholder: _ctx.placeholder,
+          "placeholder-style": $options.addStyle(_ctx.placeholderStyle, "string"),
+          "placeholder-class": _ctx.placeholderClass,
+          disabled: _ctx.disabled,
+          focus: _ctx.focus,
+          autoHeight: _ctx.autoHeight,
+          fixed: _ctx.fixed,
+          cursorSpacing: _ctx.cursorSpacing,
+          cursor: _ctx.cursor,
+          showConfirmBar: _ctx.showConfirmBar,
+          selectionStart: _ctx.selectionStart,
+          selectionEnd: _ctx.selectionEnd,
+          adjustPosition: _ctx.adjustPosition,
+          disableDefaultPadding: _ctx.disableDefaultPadding,
+          holdKeyboard: _ctx.holdKeyboard,
+          maxlength: _ctx.maxlength,
+          "confirm-type": _ctx.confirmType,
+          ignoreCompositionEvent: _ctx.ignoreCompositionEvent,
+          onFocus: _cache[0] || (_cache[0] = (...args) => $options.onFocus && $options.onFocus(...args)),
+          onBlur: _cache[1] || (_cache[1] = (...args) => $options.onBlur && $options.onBlur(...args)),
+          onLinechange: _cache[2] || (_cache[2] = (...args) => $options.onLinechange && $options.onLinechange(...args)),
+          onInput: _cache[3] || (_cache[3] = (...args) => $options.onInput && $options.onInput(...args)),
+          onConfirm: _cache[4] || (_cache[4] = (...args) => $options.onConfirm && $options.onConfirm(...args)),
+          onKeyboardheightchange: _cache[5] || (_cache[5] = (...args) => $options.onKeyboardheightchange && $options.onKeyboardheightchange(...args))
+        }, null, 44, ["value", "placeholder", "placeholder-style", "placeholder-class", "disabled", "focus", "autoHeight", "fixed", "cursorSpacing", "cursor", "showConfirmBar", "selectionStart", "selectionEnd", "adjustPosition", "disableDefaultPadding", "holdKeyboard", "maxlength", "confirm-type", "ignoreCompositionEvent"]),
+        _ctx.count ? (vue.openBlock(), vue.createElementBlock(
+          "text",
+          {
+            key: 0,
+            class: "u-textarea__count",
+            style: vue.normalizeStyle({
+              "background-color": _ctx.disabled ? "transparent" : "#fff"
+            })
+          },
+          vue.toDisplayString($data.innerValue.length) + "/" + vue.toDisplayString(_ctx.maxlength),
+          5
+          /* TEXT, STYLE */
+        )) : vue.createCommentVNode("v-if", true)
+      ],
+      6
+      /* CLASS, STYLE */
+    );
+  }
+  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$Q, [["render", _sfc_render$P], ["__scopeId", "data-v-b6c174a6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-textarea/u-textarea.vue"]]);
+  const _sfc_main$P = {
+    props: {
+      placeholder: {
+        type: String
+      },
+      keyName: {
+        type: String,
+        default: "label"
+      },
+      keyId: {
+        type: String,
+        default: "id"
+      },
+      value: {
+        type: [String, Number],
+        default: ""
+      },
+      disabledColor: {
+        type: String,
+        default: "#f3f3f3"
+      },
+      columns: {
+        type: Array,
+        default: () => []
+      },
+      clearable: {
+        type: Boolean,
+        default: false
+      }
+    },
+    data() {
+      return {
+        show: false,
+        name: ""
+      };
+    },
+    watch: {
+      value: {
+        handler(newVal) {
+          if (newVal || newVal === 0) {
+            this.name = this.columns[0].find(
+              (item) => item[this.keyId] === newVal
+            )[this.keyName];
+            formatAppLog("log", "at components/y-select.vue:81", this.name);
+            this.$forceUpdate();
+          } else {
+            this.name = "";
+          }
+        },
+        immediate: true
+      }
+    },
+    methods: {
+      onConfirm(e) {
+        this.name = e.value[0][this.keyName];
+        this.$forceUpdate();
+        this.show = false;
+        this.$emit("update:value", e.value[0][this.keyId]);
+        this.$emit("onConfirm", e.value);
+      },
+      onClear() {
+        this.name = "";
+        setTimeout(() => {
+          this.show = false;
+        }, 0);
+        this.$emit("update:value", "");
+        this.$emit("onConfirm", "");
+      }
+    }
+  };
+  function _sfc_render$O(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
+    const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      vue.createElementVNode("view", {
+        class: "",
+        onClick: _cache[1] || (_cache[1] = ($event) => $data.show = true)
+      }, [
+        vue.createVNode(_component_up_input, {
+          modelValue: $data.name,
+          "onUpdate:modelValue": _cache[0] || (_cache[0] = ($event) => $data.name = $event),
+          placeholder: $props.placeholder,
+          type: "text",
+          "disabled-color": $props.disabledColor,
+          disabled: true,
+          style: { "pointer-events": "none" },
+          border: "bottom",
+          clearabled: ""
+        }, {
+          suffix: vue.withCtx(() => [
+            $props.clearable ? (vue.openBlock(), vue.createElementBlock(
+              vue.Fragment,
+              { key: 0 },
+              [
+                $data.name ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                  key: 0,
+                  name: "close-circle-fill",
+                  onClick: vue.withModifiers($options.onClear, ["prevent"])
+                }, null, 8, ["onClick"])) : (vue.openBlock(), vue.createBlock(_component_u_icon, {
+                  key: 1,
+                  name: "arrow-down"
+                }))
+              ],
+              64
+              /* STABLE_FRAGMENT */
+            )) : (vue.openBlock(), vue.createBlock(_component_u_icon, {
+              key: 1,
+              name: "arrow-right"
+            }))
+          ]),
+          _: 1
+          /* STABLE */
+        }, 8, ["modelValue", "placeholder", "disabled-color"])
+      ]),
+      vue.createVNode(_component_up_picker, {
+        show: $data.show,
+        columns: $props.columns,
+        keyName: $props.keyName,
+        onConfirm: $options.onConfirm,
+        onCancel: _cache[2] || (_cache[2] = ($event) => $data.show = false)
+      }, null, 8, ["show", "columns", "keyName", "onConfirm"])
+    ]);
+  }
+  const ySelect = /* @__PURE__ */ _export_sfc(_sfc_main$P, [["render", _sfc_render$O], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/y-select.vue"]]);
+  const _sfc_main$O = {
+    __name: "editScore",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const formRef = vue.ref("");
+      const state = vue.reactive({
+        show: false,
+        typeColumns: [],
+        userList: [],
+        selectBehavior(item) {
+          form.scoreType = item[0].scoreType;
+          form.score = item[0].score;
+          form.behavior = item[0].behavior;
+        }
+      });
+      const form = vue.reactive({
+        accountId: "",
+        behavior: "",
+        scoreRuleId: "",
+        scoreType: "",
+        score: "",
+        remark: "",
+        callContent: ""
+      });
+      const rules2 = vue.ref({
+        scoreRuleId: [{
+          type: "string",
+          required: true,
+          message: "请选择行为",
+          trigger: ["blur", "change"]
+        }]
+      });
+      const onSubmit = async () => {
+        const valid = await formRef.value.validate();
+        if (valid) {
+          const {
+            retCode,
+            retMessage
+          } = await uni.Request.updateScore(form);
+          if (retCode == "000") {
+            uni.showToast({
+              icon: "none",
+              title: retMessage
+            });
+            uni.navigateBack();
+          }
+        }
+      };
+      onLoad(async (e) => {
+        form.accountId = e.id;
+        const {
+          retCode,
+          result
+        } = await uni.Request.scoreRuleList();
+        if (retCode == "000") {
+          state.typeColumns = [result];
+          formatAppLog("log", "at pages/control/editScore.vue:91", state.typeColumns);
+        }
+      });
+      const __returned__ = { formRef, state, form, rules: rules2, onSubmit, reactive: vue.reactive, ref: vue.ref, get onLoad() {
+        return onLoad;
+      }, ySelect };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$N(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
+    const _component_up_radio = resolveEasycom(vue.resolveDynamicComponent("up-radio"), __easycom_0$1);
+    const _component_up_radio_group = resolveEasycom(vue.resolveDynamicComponent("up-radio-group"), __easycom_1$2);
+    const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
+    const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
+      vue.createVNode(_component_up_form, {
+        model: $setup.form,
+        rules: $setup.rules,
+        ref: "formRef",
+        labelPosition: "top",
+        labelWidth: "200"
+      }, {
+        default: vue.withCtx(() => [
+          vue.createVNode(_component_up_form_item, {
+            label: "行为",
+            prop: "scoreRuleId",
+            borderBottom: "",
+            required: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode($setup["ySelect"], {
+                columns: $setup.state.typeColumns,
+                placeholder: "请选择行为",
+                value: $setup.form.scoreRuleId,
+                "onUpdate:value": _cache[0] || (_cache[0] = ($event) => $setup.form.scoreRuleId = $event),
+                style: { "width": "100%" },
+                keyId: "scoreRuleId",
+                disabledColor: "#fff",
+                keyName: "behavior",
+                onOnConfirm: $setup.state.selectBehavior
+              }, null, 8, ["columns", "value", "onOnConfirm"])
+            ]),
+            _: 1
+            /* STABLE */
+          }),
+          vue.createVNode(_component_up_form_item, {
+            label: "加减分",
+            prop: "scoreType",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_radio_group, {
+                modelValue: $setup.form.scoreType,
+                "onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => $setup.form.scoreType = $event),
+                placement: "row"
+              }, {
+                default: vue.withCtx(() => [
+                  vue.createVNode(_component_up_radio, {
+                    customStyle: { marginBottom: "8px" },
+                    label: "加分",
+                    name: 0
+                  }),
+                  vue.createVNode(_component_up_radio, {
+                    customStyle: { marginBottom: "8px" },
+                    label: "扣分",
+                    name: 1
+                  })
+                ]),
+                _: 1
+                /* STABLE */
+              }, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          }),
+          vue.createVNode(_component_up_form_item, {
+            label: "分值",
+            prop: "score",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_input, {
+                modelValue: $setup.form.score,
+                "onUpdate:modelValue": _cache[2] || (_cache[2] = ($event) => $setup.form.score = $event),
+                placeholder: "请输入分值",
+                border: "bottom",
+                type: "number"
+              }, null, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          }),
+          vue.createVNode(_component_up_form_item, {
+            label: "备注",
+            prop: "remark",
+            borderBottom: ""
+          }, {
+            default: vue.withCtx(() => [
+              vue.createVNode(_component_up_textarea, {
+                modelValue: $setup.form.remark,
+                "onUpdate:modelValue": _cache[3] || (_cache[3] = ($event) => $setup.form.remark = $event),
+                placeholder: "请输入备注",
+                count: "",
+                maxlength: "200"
+              }, null, 8, ["modelValue"])
+            ]),
+            _: 1
+            /* STABLE */
+          })
+        ]),
+        _: 1
+        /* STABLE */
+      }, 8, ["model", "rules"]),
+      vue.createElementVNode("view", { class: "mt-[60px] w-full" }, [
+        vue.createVNode(_component_up_button, {
+          type: "primary",
+          text: "确定",
+          shape: "square",
+          onClick: $setup.onSubmit
+        })
+      ])
+    ]);
+  }
+  const PagesControlEditScore = /* @__PURE__ */ _export_sfc(_sfc_main$O, [["render", _sfc_render$N], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/control/editScore.vue"]]);
+  const _sfc_main$N = {
+    __name: "index",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const userStore = useUserStore();
+      const state = vue.reactive({
+        messageTypeObj: {
+          0: "告警消息",
+          1: "提醒通知",
+          2: "系统消息"
+        },
+        iconObj: {
+          0: "warning-fill",
+          1: "email-fill",
+          2: "setting-fill"
+        },
+        iconClassObj: {
+          0: "bg-[#f00]",
+          1: "bg-[#ffaa00]",
+          2: "bg-[#00aaff]"
+        }
+      });
+      const toDetail = (item) => {
+        uni.navigateTo({
+          url: "/pages/message/detail?type=" + item.messageType
+        });
+      };
+      onShow(async () => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.messageListPage();
+        if (retCode == "000")
+          state.list = result;
+      });
+      const __returned__ = { userStore, state, toDetail, reactive: vue.reactive, ref: vue.ref, get Tabbar() {
+        return Tabbar;
+      }, get useUserStore() {
+        return useUserStore;
+      }, get onShow() {
+        return onShow;
+      }, get Empty() {
+        return Empty;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$M(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      (vue.openBlock(true), vue.createElementBlock(
+        vue.Fragment,
+        null,
+        vue.renderList($setup.state.list, (item) => {
+          return vue.openBlock(), vue.createElementBlock("view", {
+            class: "m-[10px] rounded-[16px] border border-[#ccc] border-solid flex items-center px-[10px] py-[4px] shadow-black shadow",
+            key: item.messageType,
+            onClick: ($event) => $setup.toDetail(item)
+          }, [
+            vue.createElementVNode(
+              "view",
+              {
+                class: vue.normalizeClass(["w-[60px] h-[60px] flex justify-center items-center rounded-[8px]", $setup.state.iconClassObj[item.messageType]])
+              },
+              [
+                vue.createVNode(_component_u_icon, {
+                  name: $setup.state.iconObj[item.messageType],
+                  color: "#fff",
+                  size: "36"
+                }, null, 8, ["name"])
+              ],
+              2
+              /* CLASS */
+            ),
+            vue.createElementVNode("view", { class: "w-[78vw] pl-[10px]" }, [
+              vue.createElementVNode("view", { class: "flex justify-between items-center mb-[10px]" }, [
+                vue.createElementVNode(
+                  "view",
+                  { class: "text-[18px] font-bold" },
+                  vue.toDisplayString($setup.state.messageTypeObj[item.messageType]),
+                  1
+                  /* TEXT */
+                ),
+                vue.createElementVNode(
+                  "view",
+                  { class: "text-[13px] text-[#999]" },
+                  vue.toDisplayString($setup.state.createTime),
+                  1
+                  /* TEXT */
+                )
+              ]),
+              vue.createElementVNode(
+                "view",
+                { class: "up-line-1" },
+                vue.toDisplayString(item.messageContent),
+                1
+                /* TEXT */
+              )
+            ])
+          ], 8, ["onClick"]);
+        }),
+        128
+        /* KEYED_FRAGMENT */
+      )),
+      !$setup.state.list.length ? (vue.openBlock(), vue.createBlock($setup["Empty"], {
+        key: 0,
+        text: "暂无消息"
+      })) : vue.createCommentVNode("v-if", true),
+      vue.createVNode($setup["Tabbar"], {
+        type: $setup.userStore.userInfo.type
+      }, null, 8, ["type"])
+    ]);
+  }
+  const PagesMessageIndex = /* @__PURE__ */ _export_sfc(_sfc_main$N, [["render", _sfc_render$M], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/message/index.vue"]]);
+  const _sfc_main$M = {
+    __name: "detail",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const state = vue.reactive({
+        list: [],
+        pageNum: 1,
+        messageType: "0",
+        loadStatus: "loadmore"
+      });
+      const getList = async () => {
+        state.loadStatus = "loading";
+        const {
+          retCode,
+          result
+        } = await uni.Request.listMessageByType({
+          pageSize: "8",
+          messageType: state.messageType,
+          pageNumber: state.pageNum
+        });
+        if (retCode == "000") {
+          formatAppLog("log", "at pages/message/detail.vue:41", 11, result);
+          state.loadStatus = "loadmore";
+          if (result && result.records.length) {
+            state.list.push(...result.records);
+          } else {
+            state.loadStatus = "nomore";
+          }
+          formatAppLog("log", "at pages/message/detail.vue:48", state.list);
+        }
+      };
+      const scrolltolower = () => {
+        if (state.loadStatus !== "loadmore")
+          return;
+        state.pageNum += 1;
+        getList();
+      };
+      onLoad((e) => {
+        state.messageType = e.type;
+        getList();
+        let title = {
+          "0": "告警消息",
+          "1": "提醒消息",
+          "2": "系统消息"
+        };
+        uni.setNavigationBarTitle({
+          title: title[e.type]
+        });
+      });
+      const __returned__ = { state, getList, scrolltolower, get onLoad() {
+        return onLoad;
+      }, reactive: vue.reactive, get Empty() {
+        return Empty;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$L(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      $setup.state.list.length ? (vue.openBlock(), vue.createElementBlock(
+        "scroll-view",
+        {
+          key: 0,
+          class: "h-[90vh]",
+          "scroll-y": "",
+          onScrolltolower: $setup.scrolltolower
+        },
+        [
+          (vue.openBlock(true), vue.createElementBlock(
+            vue.Fragment,
+            null,
+            vue.renderList($setup.state.list, (item) => {
+              return vue.openBlock(), vue.createElementBlock("view", {
+                class: "bg-white rounded-[10px] p-[15px] m-[10px]",
+                key: item
+              }, [
+                vue.createElementVNode(
+                  "view",
+                  { class: "" },
+                  vue.toDisplayString(item.messageContent),
+                  1
+                  /* TEXT */
+                ),
+                vue.createElementVNode(
+                  "view",
+                  { class: "mt-[12px] text-[13px]" },
+                  vue.toDisplayString(item.createTime),
+                  1
+                  /* TEXT */
+                )
+              ]);
+            }),
+            128
+            /* KEYED_FRAGMENT */
+          )),
+          vue.createVNode(_component_up_loadmore, {
+            status: $setup.state.loadStatus
+          }, null, 8, ["status"])
+        ],
+        32
+        /* NEED_HYDRATION */
+      )) : (vue.openBlock(), vue.createBlock($setup["Empty"], {
+        key: 1,
+        text: "暂无消息记录"
+      }))
+    ]);
+  }
+  const PagesMessageDetail = /* @__PURE__ */ _export_sfc(_sfc_main$M, [["render", _sfc_render$L], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/message/detail.vue"]]);
+  const iconImg = "/static/icon/locate.png";
+  const _sfc_main$L = {
+    __name: "index",
+    props: {
+      position: {
+        type: Object,
+        default: {}
+      }
+    },
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const h5FaceVerifyPlugin = requireNativePlugin("DC-WBH5FaceVerifyService");
+      const props2 = __props;
+      const userStore = useUserStore();
+      const map = vue.reactive({
+        type: void 0,
+        latitude: "24.48",
+        longitude: "118.18",
+        address: "",
+        id: "",
+        marker: []
+      });
+      const enterH5FaceVerify = async () => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.getFaceCheckLink({
+          userPhone: userStore.userInfo.userPhone,
+          nickName: userStore.userInfo.nickName,
+          idNumber: userStore.userInfo.idNumber
+        });
+        if (retCode == "000") {
+          let orderNo = result.match(/orderNo=([^&]+)&/)[1];
+          let url2 = result;
+          let thirdurl = "http://se.rohest.cn";
+          h5FaceVerifyPlugin.startH5FaceVerify({
+            h5faceurl: url2,
+            h5thirdurl: thirdurl
+          }, (result2) => {
+            formatAppLog("log", "at pages/map/index.vue:61", result2, "H5刷脸后跳转到thirdurl所在h5页面的回调");
+            uni.Request.queryFacialVerificationResults({
+              userPhone: userStore.userInfo.userPhone,
+              orderNo,
+              whetherSave: 0,
+              getFile: "2"
+            }).then(async (res) => {
+              if (res.retCode == "000") {
+                const {
+                  retCode: retCode2,
+                  retMessage
+                } = await uni.Request.checkHandle({
+                  spotCheckRecordId: map.id,
+                  positionX: map.longitude,
+                  positionY: map.latitude,
+                  address: userStore.address
+                });
+                if (retCode2 == "000") {
+                  uni.showToast({
+                    icon: "none",
+                    title: retMessage
+                  });
+                  uni.redirectTo({
+                    url: "/pages/check/index"
+                  });
+                }
+              }
+            });
+            h5FaceVerifyPlugin.destroyH5Activity(null);
+          }, (result2) => {
+            formatAppLog("log", "at pages/map/index.vue:91", result2, "自定义回调");
+          });
+        }
+      };
+      const touchAlarm = async () => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.getTouchAlarmInfo({
+          accompliceTouchAlarmId: map.id
+        });
+        if (retCode == "000") {
+          map.longitude = result.firstPositionList[0].positionX;
+          map.latitude = result.firstPositionList[0].positionY;
+          map.marker = [{
+            id: 0,
+            latitude: map.latitude,
+            longitude: map.longitude,
+            iconPath: iconImg,
+            //显示的图标
+            rotate: 0,
+            // 旋转度数
+            width: 30,
+            //宽
+            height: 30,
+            //高
+            //   title:'我在这里',//标注点名
+            alpha: 0.5
+            //透明度
+          }, {
+            id: 1,
+            latitude: result.secondPositionList[0].positionY,
+            longitude: result.secondPositionList[0].positionX,
+            iconPath: iconImg,
+            //显示的图标
+            rotate: 0,
+            // 旋转度数
+            width: 30,
+            //宽
+            height: 30,
+            //高
+            //   title:'我在这里',//标注点名
+            alpha: 0.5
+            //透明度
+          }];
+          formatAppLog("log", "at pages/map/index.vue:127", map);
+        }
+      };
+      onLoad((e) => {
+        map.id = e.id;
+        if ((e == null ? void 0 : e.type) == "2") {
+          touchAlarm();
+        } else {
+          if (e.type == "1")
+            map.type = e.type;
+          let res;
+          if (!e.longitude) {
+            userStore.getLocalAddress();
+            let data = userStore.mapDetail;
+            res = data.streetNumber.location.split(",");
+          } else {
+            res = [e.longitude, e.latitude];
+          }
+          map.latitude = res[1];
+          map.longitude = res[0];
+          map.marker = [{
+            id: 0,
+            latitude: map.latitude,
+            longitude: map.longitude,
+            iconPath: iconImg,
+            //显示的图标
+            rotate: 0,
+            // 旋转度数
+            width: 30,
+            //宽
+            height: 30,
+            //高
+            //   title:'我在这里',//标注点名
+            alpha: 0.5
+            //透明度
+          }];
+        }
+      });
+      vue.watch(() => props2.position, (newVal) => {
+        if (newVal) {
+          map.latitude = newVal.latitude;
+          map.longitude = newVal.longitude;
+          map.marker = [{
+            id: 0,
+            latitude: map.latitude,
+            longitude: map.longitude,
+            iconPath: iconImg,
+            //显示的图标
+            rotate: 0,
+            // 旋转度数
+            width: 30,
+            //宽
+            height: 30,
+            //高
+            //   title:'我在这里',//标注点名
+            alpha: 0.5
+            //透明度
+          }];
+        }
+      });
+      const __returned__ = { h5FaceVerifyPlugin, props: props2, userStore, map, enterH5FaceVerify, touchAlarm, get onLoad() {
+        return onLoad;
+      }, reactive: vue.reactive, ref: vue.ref, watch: vue.watch, get iconImg() {
+        return iconImg;
+      }, get useUserStore() {
+        return useUserStore;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$K(_ctx, _cache, $props, $setup, $data, $options) {
+    return vue.openBlock(), vue.createElementBlock("view", { class: "h-full relative flex flex-col items-center" }, [
+      vue.createElementVNode("map", {
+        style: { "width": "100%", "height": "100%" },
+        scale: 13,
+        markers: $setup.map.marker,
+        latitude: $setup.map.latitude,
+        longitude: $setup.map.longitude
+      }, null, 8, ["markers", "latitude", "longitude"]),
+      $setup.map.type == "1" ? (vue.openBlock(), vue.createElementBlock("cover-view", {
+        key: 0,
+        class: "absolute bg-[#00aaff] bottom-[100px] w-[200px] py-[10px] rounded-[16px] text-center text-white",
+        onClick: $setup.enterH5FaceVerify
+      }, " 签到 ")) : vue.createCommentVNode("v-if", true)
+    ]);
+  }
+  const PagesMapIndex = /* @__PURE__ */ _export_sfc(_sfc_main$L, [["render", _sfc_render$K], ["__scopeId", "data-v-a3704cdf"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/map/index.vue"]]);
+  const _sfc_main$K = {
+    __name: "signIn",
+    setup(__props, { expose: __expose }) {
+      __expose();
+      const h5FaceVerifyPlugin = requireNativePlugin("DC-WBH5FaceVerifyService");
+      const userStore = useUserStore();
+      const state = vue.reactive({
+        whetherSign: 0,
+        signRecordId: "",
+        signRecordList: [],
+        timer: void 0,
+        currentTime: moment(void 0, 3)
+      });
+      const back = () => {
+        uni.navigateBack({
+          delta: 1
+        });
+      };
+      const toRecord = () => {
+        uni.navigateTo({
+          url: "/pages/signIn/index"
+        });
+      };
+      const init = async () => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.listUserTodaySign();
+        if (retCode == "000") {
+          state.signRecordList = result.signRecordList.map((item, index2) => {
+            let arr = ["一", "二", "三", "四", "五", "六", "七", "八", "九"];
+            return {
+              label: `第${arr[index2]}次 ${item.signStartTime}~${item.signEndTime}`
+            };
+          });
+          state.whetherSign = result.whetherSign;
+          state.signRecordId = result.signRecordId;
+        }
+      };
+      const enterH5FaceVerify = async () => {
+        const {
+          retCode,
+          result
+        } = await uni.Request.getFaceCheckLink({
+          userPhone: userStore.userInfo.userPhone,
+          nickName: userStore.userInfo.nickName,
+          idNumber: userStore.userInfo.idNumber
+        });
+        if (retCode == "000") {
+          let orderNo = result.match(/orderNo=([^&]+)&/)[1];
+          let url2 = result;
+          let thirdurl = "http://se.rohest.cn";
+          formatAppLog("log", "at pages/signIn/signIn.vue:107", thirdurl, url2);
+          h5FaceVerifyPlugin.startH5FaceVerify({
+            h5faceurl: url2,
+            h5thirdurl: thirdurl
+          }, (result2) => {
+            formatAppLog("log", "at pages/signIn/signIn.vue:112", result2, "H5刷脸后跳转到thirdurl所在h5页面的回调");
+            uni.Request.queryFacialVerificationResults({
+              userPhone: userStore.userInfo.userPhone,
+              orderNo,
+              whetherSave: 0,
+              getFile: "2"
+            }).then(async (res) => {
+              if (res.retCode == "000") {
+                const {
+                  retCode: retCode2,
+                  retMessage
+                } = await uni.Request.signIn({
+                  signRecordId: state.signRecordId,
+                  address: userStore.address
+                });
+                if (retCode2 == "000") {
+                  uni.showToast({
+                    icon: "none",
+                    title: retMessage
+                  });
+                }
+              }
+            });
+            h5FaceVerifyPlugin.destroyH5Activity(null);
+          }, (result2) => {
+            formatAppLog("log", "at pages/signIn/signIn.vue:140", result2, "自定义回调");
+          });
+        }
+      };
+      onShow(() => {
+        init();
+        state.timer = setInterval(() => {
+          state.currentTime = moment(void 0, 3);
+        }, 1e3);
+      });
+      onHide(() => {
+        clearInterval(state.timer);
+      });
+      const __returned__ = { h5FaceVerifyPlugin, userStore, state, back, toRecord, init, enterH5FaceVerify, get Map() {
+        return PagesMapIndex;
+      }, get moment() {
+        return moment;
+      }, get onShow() {
+        return onShow;
+      }, get onHide() {
+        return onHide;
+      }, computed: vue.computed, reactive: vue.reactive, ref: vue.ref, get useUserStore() {
+        return useUserStore;
+      } };
+      Object.defineProperty(__returned__, "__isScriptSetup", { enumerable: false, value: true });
+      return __returned__;
+    }
+  };
+  function _sfc_render$J(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
+    const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
+    const _component_up_empty = resolveEasycom(vue.resolveDynamicComponent("up-empty"), __easycom_2$5);
+    const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
+    return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
+      vue.createCommentVNode(' <up-navbar title="每日签到" placeholder="">\r\n			<template #left>\r\n				<view class="u-nav-slot flex">\r\n					<up-icon name="arrow-left" size="19" @click="back"></up-icon>\r\n				</view>\r\n			</template>\r\n			<template #right>\r\n				<view class="text-[#55aaff]" @click="toRecord">\r\n					签到记录\r\n				</view>\r\n			</template>\r\n		</up-navbar> '),
+      vue.createCommentVNode(' <image src="@/static/image/locate.jpg" mode="aspectFill" class="w-full h-[450px]"></image> '),
+      vue.createElementVNode("view", { class: "h-[50vh] overflow-hidden" }, [
+        vue.createVNode($setup["Map"])
+      ]),
+      vue.createElementVNode("view", { class: "text-center flex flex-col items-center mt-[40px] relative pb-[50px]" }, [
+        vue.createElementVNode("view", {
+          class: "text-[#55aaff] absolute text-[13px] bottom-[60px] right-[10px] w-[36px] h-[36px] rounded-[26px] bg-white p-[8px]",
+          onClick: $setup.toRecord
+        }, " 签到记录 "),
+        $setup.state.signRecordList.length ? (vue.openBlock(), vue.createBlock(_component_up_steps, {
+          key: 0,
+          current: $setup.state.signRecordList.length,
+          activeIcon: "checkmark-circle-fill",
+          direction: "column",
+          activeColor: "#00aaff"
+        }, {
+          default: vue.withCtx(() => [
+            (vue.openBlock(true), vue.createElementBlock(
+              vue.Fragment,
+              null,
+              vue.renderList($setup.state.signRecordList, (item) => {
+                return vue.openBlock(), vue.createBlock(_component_up_steps_item, {
+                  title: item.label,
+                  key: item,
+                  iconSize: "20"
+                }, null, 8, ["title"]);
+              }),
+              128
+              /* KEYED_FRAGMENT */
+            ))
+          ]),
+          _: 1
+          /* STABLE */
+        }, 8, ["current"])) : (vue.openBlock(), vue.createBlock(_component_up_empty, {
+          key: 1,
+          mode: "data",
+          text: "今日还未签到"
+        })),
+        vue.createElementVNode("view", { class: "w-[250px] fixed bottom-10" }, [
+          vue.createVNode(_component_up_button, {
+            type: "primary",
+            text: $setup.state.currentTime + " 签到",
+            shape: "circle",
+            disabled: !$setup.state.whetherSign,
+            onClick: $setup.enterH5FaceVerify
+          }, null, 8, ["text", "disabled"])
+        ])
+      ]),
+      vue.createCommentVNode(' <view class="text-[#999] text-[13px] mt-[10px]">今日你还未签到</view> ')
+    ]);
+  }
+  const PagesSignInSignIn = /* @__PURE__ */ _export_sfc(_sfc_main$K, [["render", _sfc_render$J], ["__scopeId", "data-v-5a07f1f1"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/signIn.vue"]]);
+  const props$4 = defineMixin({
     props: {
       // 吸顶容器到顶部某个距离的时候，进行吸顶，在H5平台，NavigationBar为44px
       offsetTop: {
@@ -16280,9 +18007,9 @@ This will fail in production.`);
     sticky: 970,
     indexListSticky: 965
   };
-  const _sfc_main$M = {
+  const _sfc_main$J = {
     name: "u-sticky",
-    mixins: [mpMixin, mixin, props$7],
+    mixins: [mpMixin, mixin, props$4],
     data() {
       return {
         cssSticky: false,
@@ -16405,7 +18132,7 @@ This will fail in production.`);
       this.disconnectObserver("contentObserver");
     }
   };
-  function _sfc_render$L(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$I(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", {
       class: "u-sticky",
       id: $data.elId,
@@ -16425,8 +18152,8 @@ This will fail in production.`);
       )
     ], 12, ["id"]);
   }
-  const __easycom_2$1 = /* @__PURE__ */ _export_sfc(_sfc_main$M, [["render", _sfc_render$L], ["__scopeId", "data-v-8b303089"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-sticky/u-sticky.vue"]]);
-  const _sfc_main$L = {
+  const __easycom_2 = /* @__PURE__ */ _export_sfc(_sfc_main$J, [["render", _sfc_render$I], ["__scopeId", "data-v-8b303089"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-sticky/u-sticky.vue"]]);
+  const _sfc_main$I = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -16573,10 +18300,10 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$K(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$H(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
-    const _component_up_sticky = resolveEasycom(vue.resolveDynamicComponent("up-sticky"), __easycom_2$1);
+    const _component_up_sticky = resolveEasycom(vue.resolveDynamicComponent("up-sticky"), __easycom_2);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_steps_item = resolveEasycom(vue.resolveDynamicComponent("up-steps-item"), __easycom_4$1);
     const _component_up_steps = resolveEasycom(vue.resolveDynamicComponent("up-steps"), __easycom_5$1);
@@ -16924,281 +18651,8 @@ This will fail in production.`);
       }, 8, ["value"])) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const PagesSignInIndex = /* @__PURE__ */ _export_sfc(_sfc_main$L, [["render", _sfc_render$K], ["__scopeId", "data-v-a99430f6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/index.vue"]]);
-  const props$6 = defineMixin({
-    props: {
-      // 输入框的内容
-      value: {
-        type: [String, Number],
-        default: () => props$D.textarea.value
-      },
-      // 输入框的内容
-      modelValue: {
-        type: [String, Number],
-        default: () => props$D.textarea.value
-      },
-      // 输入框为空时占位符
-      placeholder: {
-        type: [String, Number],
-        default: () => props$D.textarea.placeholder
-      },
-      // 指定placeholder的样式类，注意页面或组件的style中写了scoped时，需要在类名前写/deep/
-      placeholderClass: {
-        type: String,
-        default: () => props$D.input.placeholderClass
-      },
-      // 指定placeholder的样式
-      placeholderStyle: {
-        type: [String, Object],
-        default: () => props$D.input.placeholderStyle
-      },
-      // 输入框高度
-      height: {
-        type: [String, Number],
-        default: () => props$D.textarea.height
-      },
-      // 设置键盘右下角按钮的文字，仅微信小程序，App-vue和H5有效
-      confirmType: {
-        type: String,
-        default: () => props$D.textarea.confirmType
-      },
-      // 是否禁用
-      disabled: {
-        type: Boolean,
-        default: () => props$D.textarea.disabled
-      },
-      // 是否显示统计字数
-      count: {
-        type: Boolean,
-        default: () => props$D.textarea.count
-      },
-      // 是否自动获取焦点，nvue不支持，H5取决于浏览器的实现
-      focus: {
-        type: Boolean,
-        default: () => props$D.textarea.focus
-      },
-      // 是否自动增加高度
-      autoHeight: {
-        type: Boolean,
-        default: () => props$D.textarea.autoHeight
-      },
-      // 如果textarea是在一个position:fixed的区域，需要显示指定属性fixed为true
-      fixed: {
-        type: Boolean,
-        default: () => props$D.textarea.fixed
-      },
-      // 指定光标与键盘的距离
-      cursorSpacing: {
-        type: Number,
-        default: () => props$D.textarea.cursorSpacing
-      },
-      // 指定focus时的光标位置
-      cursor: {
-        type: [String, Number],
-        default: () => props$D.textarea.cursor
-      },
-      // 是否显示键盘上方带有”完成“按钮那一栏，
-      showConfirmBar: {
-        type: Boolean,
-        default: () => props$D.textarea.showConfirmBar
-      },
-      // 光标起始位置，自动聚焦时有效，需与selection-end搭配使用
-      selectionStart: {
-        type: Number,
-        default: () => props$D.textarea.selectionStart
-      },
-      // 光标结束位置，自动聚焦时有效，需与selection-start搭配使用
-      selectionEnd: {
-        type: Number,
-        default: () => props$D.textarea.selectionEnd
-      },
-      // 键盘弹起时，是否自动上推页面
-      adjustPosition: {
-        type: Boolean,
-        default: () => props$D.textarea.adjustPosition
-      },
-      // 是否去掉 iOS 下的默认内边距，只微信小程序有效
-      disableDefaultPadding: {
-        type: Boolean,
-        default: () => props$D.textarea.disableDefaultPadding
-      },
-      // focus时，点击页面的时候不收起键盘，只微信小程序有效
-      holdKeyboard: {
-        type: Boolean,
-        default: () => props$D.textarea.holdKeyboard
-      },
-      // 最大输入长度，设置为 -1 的时候不限制最大长度
-      maxlength: {
-        type: [String, Number],
-        default: () => props$D.textarea.maxlength
-      },
-      // 边框类型，surround-四周边框，bottom-底部边框
-      border: {
-        type: String,
-        default: () => props$D.textarea.border
-      },
-      // 用于处理或者过滤输入框内容的方法
-      formatter: {
-        type: [Function, null],
-        default: () => props$D.textarea.formatter
-      },
-      // 是否忽略组件内对文本合成系统事件的处理
-      ignoreCompositionEvent: {
-        type: Boolean,
-        default: true
-      }
-    }
-  });
-  const _sfc_main$K = {
-    name: "u-textarea",
-    mixins: [mpMixin, mixin, props$6],
-    data() {
-      return {
-        // 输入框的值
-        innerValue: "",
-        // 是否处于获得焦点状态
-        focused: false,
-        // value是否第一次变化，在watch中，由于加入immediate属性，会在第一次触发，此时不应该认为value发生了变化
-        firstChange: true,
-        // value绑定值的变化是由内部还是外部引起的
-        changeFromInner: false,
-        // 过滤处理方法
-        innerFormatter: (value2) => value2
-      };
-    },
-    created() {
-    },
-    watch: {
-      modelValue: {
-        immediate: true,
-        handler(newVal, oldVal) {
-          this.innerValue = newVal;
-          this.firstChange = false;
-          this.changeFromInner = false;
-        }
-      }
-    },
-    computed: {
-      // 组件的类名
-      textareaClass() {
-        let classes = [], { border, disabled } = this;
-        border === "surround" && (classes = classes.concat(["u-border", "u-textarea--radius"]));
-        border === "bottom" && (classes = classes.concat([
-          "u-border-bottom",
-          "u-textarea--no-radius"
-        ]));
-        disabled && classes.push("u-textarea--disabled");
-        return classes.join(" ");
-      },
-      // 组件的样式
-      textareaStyle() {
-        const style = {};
-        return deepMerge$2(style, addStyle(this.customStyle));
-      }
-    },
-    emits: ["update:modelValue", "linechange", "focus", "blur", "change", "confirm", "keyboardheightchange"],
-    methods: {
-      addStyle,
-      addUnit,
-      // 在微信小程序中，不支持将函数当做props参数，故只能通过ref形式调用
-      setFormatter(e) {
-        this.innerFormatter = e;
-      },
-      onFocus(e) {
-        this.$emit("focus", e);
-      },
-      onBlur(e) {
-        this.$emit("blur", e);
-        formValidate(this, "blur");
-      },
-      onLinechange(e) {
-        this.$emit("linechange", e);
-      },
-      onInput(e) {
-        let { value: value2 = "" } = e.detail || {};
-        const formatter = this.formatter || this.innerFormatter;
-        const formatValue = formatter(value2);
-        this.innerValue = value2;
-        this.$nextTick(() => {
-          this.innerValue = formatValue;
-          this.valueChange();
-        });
-      },
-      // 内容发生变化，进行处理
-      valueChange() {
-        const value2 = this.innerValue;
-        this.$nextTick(() => {
-          this.$emit("update:modelValue", value2);
-          this.changeFromInner = true;
-          this.$emit("change", value2);
-          formValidate(this, "change");
-        });
-      },
-      onConfirm(e) {
-        this.$emit("confirm", e);
-      },
-      onKeyboardheightchange(e) {
-        this.$emit("keyboardheightchange", e);
-      }
-    }
-  };
-  function _sfc_render$J(_ctx, _cache, $props, $setup, $data, $options) {
-    return vue.openBlock(), vue.createElementBlock(
-      "view",
-      {
-        class: vue.normalizeClass(["u-textarea", $options.textareaClass]),
-        style: vue.normalizeStyle([$options.textareaStyle])
-      },
-      [
-        vue.createElementVNode("textarea", {
-          class: "u-textarea__field",
-          value: $data.innerValue,
-          style: vue.normalizeStyle({ height: $options.addUnit(_ctx.height) }),
-          placeholder: _ctx.placeholder,
-          "placeholder-style": $options.addStyle(_ctx.placeholderStyle, "string"),
-          "placeholder-class": _ctx.placeholderClass,
-          disabled: _ctx.disabled,
-          focus: _ctx.focus,
-          autoHeight: _ctx.autoHeight,
-          fixed: _ctx.fixed,
-          cursorSpacing: _ctx.cursorSpacing,
-          cursor: _ctx.cursor,
-          showConfirmBar: _ctx.showConfirmBar,
-          selectionStart: _ctx.selectionStart,
-          selectionEnd: _ctx.selectionEnd,
-          adjustPosition: _ctx.adjustPosition,
-          disableDefaultPadding: _ctx.disableDefaultPadding,
-          holdKeyboard: _ctx.holdKeyboard,
-          maxlength: _ctx.maxlength,
-          "confirm-type": _ctx.confirmType,
-          ignoreCompositionEvent: _ctx.ignoreCompositionEvent,
-          onFocus: _cache[0] || (_cache[0] = (...args) => $options.onFocus && $options.onFocus(...args)),
-          onBlur: _cache[1] || (_cache[1] = (...args) => $options.onBlur && $options.onBlur(...args)),
-          onLinechange: _cache[2] || (_cache[2] = (...args) => $options.onLinechange && $options.onLinechange(...args)),
-          onInput: _cache[3] || (_cache[3] = (...args) => $options.onInput && $options.onInput(...args)),
-          onConfirm: _cache[4] || (_cache[4] = (...args) => $options.onConfirm && $options.onConfirm(...args)),
-          onKeyboardheightchange: _cache[5] || (_cache[5] = (...args) => $options.onKeyboardheightchange && $options.onKeyboardheightchange(...args))
-        }, null, 44, ["value", "placeholder", "placeholder-style", "placeholder-class", "disabled", "focus", "autoHeight", "fixed", "cursorSpacing", "cursor", "showConfirmBar", "selectionStart", "selectionEnd", "adjustPosition", "disableDefaultPadding", "holdKeyboard", "maxlength", "confirm-type", "ignoreCompositionEvent"]),
-        _ctx.count ? (vue.openBlock(), vue.createElementBlock(
-          "text",
-          {
-            key: 0,
-            class: "u-textarea__count",
-            style: vue.normalizeStyle({
-              "background-color": _ctx.disabled ? "transparent" : "#fff"
-            })
-          },
-          vue.toDisplayString($data.innerValue.length) + "/" + vue.toDisplayString(_ctx.maxlength),
-          5
-          /* TEXT, STYLE */
-        )) : vue.createCommentVNode("v-if", true)
-      ],
-      6
-      /* CLASS, STYLE */
-    );
-  }
-  const __easycom_2 = /* @__PURE__ */ _export_sfc(_sfc_main$K, [["render", _sfc_render$J], ["__scopeId", "data-v-b6c174a6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-textarea/u-textarea.vue"]]);
-  const _sfc_main$J = {
+  const PagesSignInIndex = /* @__PURE__ */ _export_sfc(_sfc_main$I, [["render", _sfc_render$H], ["__scopeId", "data-v-a99430f6"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/index.vue"]]);
+  const _sfc_main$H = {
     __name: "Description",
     props: {
       label: {
@@ -17222,7 +18676,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$I(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$G(_ctx, _cache, $props, $setup, $data, $options) {
     return vue.openBlock(), vue.createElementBlock("view", { class: "" }, [
       vue.createElementVNode(
         "view",
@@ -17255,8 +18709,8 @@ This will fail in production.`);
       ])
     ]);
   }
-  const Description = /* @__PURE__ */ _export_sfc(_sfc_main$J, [["render", _sfc_render$I], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Description.vue"]]);
-  const _sfc_main$I = {
+  const Description = /* @__PURE__ */ _export_sfc(_sfc_main$H, [["render", _sfc_render$G], ["__file", "C:/Users/admin/Desktop/work/ds-move/components/Description.vue"]]);
+  const _sfc_main$G = {
     __name: "detail",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -17313,9 +18767,9 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$H(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$F(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white relative" }, [
       vue.createVNode(_component_u_icon, {
@@ -17405,8 +18859,8 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const PagesSignInDetail = /* @__PURE__ */ _export_sfc(_sfc_main$I, [["render", _sfc_render$H], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/detail.vue"]]);
-  const _sfc_main$H = {
+  const PagesSignInDetail = /* @__PURE__ */ _export_sfc(_sfc_main$G, [["render", _sfc_render$F], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/detail.vue"]]);
+  const _sfc_main$F = {
     __name: "apply",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -17468,8 +18922,8 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$G(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+  function _sfc_render$E(_ctx, _cache, $props, $setup, $data, $options) {
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
@@ -17543,8 +18997,8 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesSignInApply = /* @__PURE__ */ _export_sfc(_sfc_main$H, [["render", _sfc_render$G], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/apply.vue"]]);
-  const _sfc_main$G = {
+  const PagesSignInApply = /* @__PURE__ */ _export_sfc(_sfc_main$F, [["render", _sfc_render$E], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/signIn/apply.vue"]]);
+  const _sfc_main$E = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -17632,7 +19086,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$F(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$D(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "overflow-hidden" }, [
@@ -17741,7 +19195,7 @@ This will fail in production.`);
       ])) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const PagesLeaveIndex = /* @__PURE__ */ _export_sfc(_sfc_main$G, [["render", _sfc_render$F], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/leave/index.vue"]]);
+  const PagesLeaveIndex = /* @__PURE__ */ _export_sfc(_sfc_main$E, [["render", _sfc_render$D], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/leave/index.vue"]]);
   function mitt(n) {
     return { all: n = n || /* @__PURE__ */ new Map(), on: function(t, e) {
       var i = n.get(t);
@@ -17759,7 +19213,7 @@ This will fail in production.`);
     } };
   }
   const eventBus = mitt();
-  const _sfc_main$F = {
+  const _sfc_main$D = {
     __name: "apply",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -17919,12 +19373,12 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$E(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$C(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
     const _component_up_icon = resolveEasycom(vue.resolveDynamicComponent("up-icon"), __easycom_1$a);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
@@ -18085,8 +19539,8 @@ This will fail in production.`);
       ])
     ]);
   }
-  const PagesLeaveApply = /* @__PURE__ */ _export_sfc(_sfc_main$F, [["render", _sfc_render$E], ["__scopeId", "data-v-2d3d0cab"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/leave/apply.vue"]]);
-  const _sfc_main$E = {
+  const PagesLeaveApply = /* @__PURE__ */ _export_sfc(_sfc_main$D, [["render", _sfc_render$C], ["__scopeId", "data-v-2d3d0cab"], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/leave/apply.vue"]]);
+  const _sfc_main$C = {
     __name: "detail",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -18159,9 +19613,9 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$D(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$B(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
       $setup.userStore.userInfo.type == "3" && $setup.detailInfo.auditStatus != 0 ? (vue.openBlock(), vue.createBlock(_component_u_icon, {
@@ -18296,8 +19750,8 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const PagesLeaveDetail = /* @__PURE__ */ _export_sfc(_sfc_main$E, [["render", _sfc_render$D], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/leave/detail.vue"]]);
-  const _sfc_main$D = {
+  const PagesLeaveDetail = /* @__PURE__ */ _export_sfc(_sfc_main$C, [["render", _sfc_render$B], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/leave/detail.vue"]]);
+  const _sfc_main$B = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -18409,7 +19863,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$C(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$A(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
@@ -18544,8 +19998,8 @@ This will fail in production.`);
       }))
     ]);
   }
-  const PagesCallIndex = /* @__PURE__ */ _export_sfc(_sfc_main$D, [["render", _sfc_render$C], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/call/index.vue"]]);
-  const _sfc_main$C = {
+  const PagesCallIndex = /* @__PURE__ */ _export_sfc(_sfc_main$B, [["render", _sfc_render$A], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/call/index.vue"]]);
+  const _sfc_main$A = {
     __name: "index",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -18664,7 +20118,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$B(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$z(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_search = resolveEasycom(vue.resolveDynamicComponent("up-search"), __easycom_0$2);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     const _component_up_loadmore = resolveEasycom(vue.resolveDynamicComponent("up-loadmore"), __easycom_1$3);
@@ -18790,8 +20244,8 @@ This will fail in production.`);
       }))
     ]);
   }
-  const PagesCheckIndex = /* @__PURE__ */ _export_sfc(_sfc_main$C, [["render", _sfc_render$B], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/check/index.vue"]]);
-  const _sfc_main$B = {
+  const PagesCheckIndex = /* @__PURE__ */ _export_sfc(_sfc_main$A, [["render", _sfc_render$z], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/check/index.vue"]]);
+  const _sfc_main$z = {
     __name: "detail",
     setup(__props, { expose: __expose }) {
       __expose();
@@ -18850,7 +20304,7 @@ This will fail in production.`);
       return __returned__;
     }
   };
-  function _sfc_render$A(_ctx, _cache, $props, $setup, $data, $options) {
+  function _sfc_render$y(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white relative" }, [
       vue.createVNode(_component_u_icon, {
@@ -18933,450 +20387,7 @@ This will fail in production.`);
       )) : vue.createCommentVNode("v-if", true)
     ]);
   }
-  const PagesCheckDetail = /* @__PURE__ */ _export_sfc(_sfc_main$B, [["render", _sfc_render$A], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/check/detail.vue"]]);
-  const props$5 = defineMixin({
-    props: {
-      // radio的名称
-      name: {
-        type: [String, Number, Boolean],
-        default: () => props$D.radio.name
-      },
-      // 形状，square为方形，circle为圆型
-      shape: {
-        type: String,
-        default: () => props$D.radio.shape
-      },
-      // 是否禁用
-      disabled: {
-        type: [String, Boolean],
-        default: () => props$D.radio.disabled
-      },
-      // 是否禁止点击提示语选中单选框
-      labelDisabled: {
-        type: [String, Boolean],
-        default: () => props$D.radio.labelDisabled
-      },
-      // 选中状态下的颜色，如设置此值，将会覆盖parent的activeColor值
-      activeColor: {
-        type: String,
-        default: () => props$D.radio.activeColor
-      },
-      // 未选中的颜色
-      inactiveColor: {
-        type: String,
-        default: () => props$D.radio.inactiveColor
-      },
-      // 图标的大小，单位px
-      iconSize: {
-        type: [String, Number],
-        default: () => props$D.radio.iconSize
-      },
-      // label的字体大小，px单位
-      labelSize: {
-        type: [String, Number],
-        default: () => props$D.radio.labelSize
-      },
-      // label提示文字，因为nvue下，直接slot进来的文字，由于特殊的结构，无法修改样式
-      label: {
-        type: [String, Number],
-        default: () => props$D.radio.label
-      },
-      // 整体的大小
-      size: {
-        type: [String, Number],
-        default: () => props$D.radio.size
-      },
-      // 图标颜色
-      color: {
-        type: String,
-        default: () => props$D.radio.color
-      },
-      // label的颜色
-      labelColor: {
-        type: String,
-        default: () => props$D.radio.labelColor
-      },
-      // 图标颜色
-      iconColor: {
-        type: String,
-        default: () => props$D.radio.iconColor
-      }
-    }
-  });
-  const _sfc_main$A = {
-    name: "u-radio",
-    mixins: [mpMixin, mixin, props$5],
-    data() {
-      return {
-        checked: false,
-        // 当你看到这段代码的时候，
-        // 父组件的默认值，因为头条小程序不支持在computed中使用this.parent.shape的形式
-        // 故只能使用如此方法
-        parentData: {
-          iconSize: 12,
-          labelDisabled: null,
-          disabled: null,
-          shape: null,
-          activeColor: null,
-          inactiveColor: null,
-          size: 18,
-          value: null,
-          modelValue: null,
-          iconColor: null,
-          placement: "row",
-          borderBottom: false,
-          iconPlacement: "left"
-        }
-      };
-    },
-    computed: {
-      // 是否禁用，如果父组件u-raios-group禁用的话，将会忽略子组件的配置
-      elDisabled() {
-        return this.disabled !== "" ? this.disabled : this.parentData.disabled !== null ? this.parentData.disabled : false;
-      },
-      // 是否禁用label点击
-      elLabelDisabled() {
-        return this.labelDisabled !== "" ? this.labelDisabled : this.parentData.labelDisabled !== null ? this.parentData.labelDisabled : false;
-      },
-      // 组件尺寸，对应size的值，默认值为21px
-      elSize() {
-        return this.size ? this.size : this.parentData.size ? this.parentData.size : 21;
-      },
-      // 组件的勾选图标的尺寸，默认12px
-      elIconSize() {
-        return this.iconSize ? this.iconSize : this.parentData.iconSize ? this.parentData.iconSize : 12;
-      },
-      // 组件选中激活时的颜色
-      elActiveColor() {
-        return this.activeColor ? this.activeColor : this.parentData.activeColor ? this.parentData.activeColor : "#2979ff";
-      },
-      // 组件选未中激活时的颜色
-      elInactiveColor() {
-        return this.inactiveColor ? this.inactiveColor : this.parentData.inactiveColor ? this.parentData.inactiveColor : "#c8c9cc";
-      },
-      // label的颜色
-      elLabelColor() {
-        return this.labelColor ? this.labelColor : this.parentData.labelColor ? this.parentData.labelColor : "#606266";
-      },
-      // 组件的形状
-      elShape() {
-        return this.shape ? this.shape : this.parentData.shape ? this.parentData.shape : "circle";
-      },
-      // label大小
-      elLabelSize() {
-        return addUnit(this.labelSize ? this.labelSize : this.parentData.labelSize ? this.parentData.labelSize : "15");
-      },
-      elIconColor() {
-        const iconColor = this.iconColor ? this.iconColor : this.parentData.iconColor ? this.parentData.iconColor : "#ffffff";
-        if (this.elDisabled) {
-          return this.checked ? this.elInactiveColor : "transparent";
-        } else {
-          return this.checked ? iconColor : "transparent";
-        }
-      },
-      iconClasses() {
-        let classes = [];
-        classes.push("u-radio__icon-wrap--" + this.elShape);
-        if (this.elDisabled) {
-          classes.push("u-radio__icon-wrap--disabled");
-        }
-        if (this.checked && this.elDisabled) {
-          classes.push("u-radio__icon-wrap--disabled--checked");
-        }
-        return classes;
-      },
-      iconWrapStyle() {
-        const style = {};
-        style.backgroundColor = this.checked && !this.elDisabled ? this.elActiveColor : "#ffffff";
-        style.borderColor = this.checked && !this.elDisabled ? this.elActiveColor : this.elInactiveColor;
-        style.width = addUnit(this.elSize);
-        style.height = addUnit(this.elSize);
-        if (this.parentData.iconPlacement === "right") {
-          style.marginRight = 0;
-        }
-        return style;
-      },
-      radioStyle() {
-        const style = {};
-        if (this.parentData.borderBottom && this.parentData.placement === "row") {
-          error("检测到您将borderBottom设置为true，需要同时将u-radio-group的placement设置为column才有效");
-        }
-        if (this.parentData.borderBottom && this.parentData.placement === "column") {
-          style.paddingBottom = os() === "ios" ? "12px" : "8px";
-        }
-        return deepMerge$2(style, addStyle(this.customStyle));
-      }
-    },
-    mounted() {
-      this.init();
-    },
-    emits: ["change"],
-    methods: {
-      init() {
-        this.updateParentData();
-        if (!this.parent) {
-          error("u-radio必须搭配u-radio-group组件使用");
-        }
-        this.checked = this.name === this.parentData.modelValue;
-      },
-      updateParentData() {
-        this.getParentData("u-radio-group");
-      },
-      // 点击图标
-      iconClickHandler(e) {
-        this.preventEvent(e);
-        if (!this.elDisabled) {
-          this.setRadioCheckedStatus();
-        }
-      },
-      // 横向两端排列时，点击组件即可触发选中事件
-      wrapperClickHandler(e) {
-        this.parentData.iconPlacement === "right" && this.iconClickHandler(e);
-      },
-      // 点击label
-      labelClickHandler(e) {
-        this.preventEvent(e);
-        if (!this.elLabelDisabled && !this.elDisabled) {
-          this.setRadioCheckedStatus();
-        }
-      },
-      emitEvent() {
-        if (!this.checked) {
-          this.$emit("change", this.name);
-          this.$nextTick(() => {
-            formValidate(this, "change");
-          });
-        }
-      },
-      // 改变组件选中状态
-      // 这里的改变的依据是，更改本组件的checked值为true，同时通过父组件遍历所有u-radio实例
-      // 将本组件外的其他u-radio的checked都设置为false(都被取消选中状态)，因而只剩下一个为选中状态
-      setRadioCheckedStatus() {
-        this.emitEvent();
-        this.checked = true;
-        typeof this.parent.unCheckedOther === "function" && this.parent.unCheckedOther(this);
-      }
-    }
-  };
-  function _sfc_render$z(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
-    return vue.openBlock(), vue.createElementBlock(
-      "view",
-      {
-        class: vue.normalizeClass(["u-radio cursor-pointer", [`u-radio-label--${$data.parentData.iconPlacement}`, $data.parentData.borderBottom && $data.parentData.placement === "column" && "u-border-bottom"]]),
-        onClick: _cache[2] || (_cache[2] = vue.withModifiers((...args) => $options.wrapperClickHandler && $options.wrapperClickHandler(...args), ["stop"])),
-        style: vue.normalizeStyle([$options.radioStyle])
-      },
-      [
-        vue.createElementVNode(
-          "view",
-          {
-            class: vue.normalizeClass(["u-radio__icon-wrap cursor-pointer", $options.iconClasses]),
-            onClick: _cache[0] || (_cache[0] = vue.withModifiers((...args) => $options.iconClickHandler && $options.iconClickHandler(...args), ["stop"])),
-            style: vue.normalizeStyle([$options.iconWrapStyle])
-          },
-          [
-            vue.renderSlot(_ctx.$slots, "icon", {}, () => [
-              vue.createVNode(_component_u_icon, {
-                class: "u-radio__icon-wrap__icon",
-                name: "checkbox-mark",
-                size: $options.elIconSize,
-                color: $options.elIconColor
-              }, null, 8, ["size", "color"])
-            ], true)
-          ],
-          6
-          /* CLASS, STYLE */
-        ),
-        vue.createElementVNode(
-          "text",
-          {
-            class: "u-radio__text",
-            onClick: _cache[1] || (_cache[1] = vue.withModifiers((...args) => $options.labelClickHandler && $options.labelClickHandler(...args), ["stop"])),
-            style: vue.normalizeStyle({
-              color: $options.elDisabled ? $options.elInactiveColor : $options.elLabelColor,
-              fontSize: $options.elLabelSize,
-              lineHeight: $options.elLabelSize
-            })
-          },
-          vue.toDisplayString(_ctx.label),
-          5
-          /* TEXT, STYLE */
-        )
-      ],
-      6
-      /* CLASS, STYLE */
-    );
-  }
-  const __easycom_0$1 = /* @__PURE__ */ _export_sfc(_sfc_main$A, [["render", _sfc_render$z], ["__scopeId", "data-v-83036558"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-radio/u-radio.vue"]]);
-  const props$4 = defineMixin({
-    props: {
-      // 绑定的值
-      modelValue: {
-        type: [String, Number, Boolean],
-        default: () => props$D.radioGroup.value
-      },
-      // 是否禁用全部radio
-      disabled: {
-        type: Boolean,
-        default: () => props$D.radioGroup.disabled
-      },
-      // 形状，circle-圆形，square-方形
-      shape: {
-        type: String,
-        default: () => props$D.radioGroup.shape
-      },
-      // 选中状态下的颜色，如设置此值，将会覆盖parent的activeColor值
-      activeColor: {
-        type: String,
-        default: () => props$D.radioGroup.activeColor
-      },
-      // 未选中的颜色
-      inactiveColor: {
-        type: String,
-        default: () => props$D.radioGroup.inactiveColor
-      },
-      // 标识符
-      name: {
-        type: String,
-        default: () => props$D.radioGroup.name
-      },
-      // 整个组件的尺寸，默认px
-      size: {
-        type: [String, Number],
-        default: () => props$D.radioGroup.size
-      },
-      // 布局方式，row-横向，column-纵向
-      placement: {
-        type: String,
-        default: () => props$D.radioGroup.placement
-      },
-      // label的文本
-      label: {
-        type: [String],
-        default: () => props$D.radioGroup.label
-      },
-      // label的颜色 （默认 '#303133' ）
-      labelColor: {
-        type: [String],
-        default: () => props$D.radioGroup.labelColor
-      },
-      // label的字体大小，px单位
-      labelSize: {
-        type: [String, Number],
-        default: () => props$D.radioGroup.labelSize
-      },
-      // 是否禁止点击文本操作checkbox(默认 false )
-      labelDisabled: {
-        type: Boolean,
-        default: () => props$D.radioGroup.labelDisabled
-      },
-      // 图标颜色
-      iconColor: {
-        type: String,
-        default: () => props$D.radioGroup.iconColor
-      },
-      // 图标的大小，单位px
-      iconSize: {
-        type: [String, Number],
-        default: () => props$D.radioGroup.iconSize
-      },
-      // 竖向配列时，是否显示下划线
-      borderBottom: {
-        type: Boolean,
-        default: () => props$D.radioGroup.borderBottom
-      },
-      // 图标与文字的对齐方式
-      iconPlacement: {
-        type: String,
-        default: () => props$D.radio.iconPlacement
-      },
-      // item 之间的间距
-      gap: {
-        type: [String, Number],
-        default: () => props$D.radioGroup.gap
-      }
-    }
-  });
-  const _sfc_main$z = {
-    name: "u-radio-group",
-    mixins: [mpMixin, mixin, props$4],
-    computed: {
-      // 这里computed的变量，都是子组件u-radio需要用到的，由于头条小程序的兼容性差异，子组件无法实时监听父组件参数的变化
-      // 所以需要手动通知子组件，这里返回一个parentData变量，供watch监听，在其中去通知每一个子组件重新从父组件(u-radio-group)
-      // 拉取父组件新的变化后的参数
-      parentData() {
-        return [
-          this.modelValue,
-          this.disabled,
-          this.inactiveColor,
-          this.activeColor,
-          this.size,
-          this.labelDisabled,
-          this.shape,
-          this.iconSize,
-          this.borderBottom,
-          this.placement
-        ];
-      },
-      bemClass() {
-        return this.bem("radio-group", ["placement"]);
-      },
-      radioGroupStyle() {
-        const style = {
-          gap: addUnit(this.gap)
-        };
-        return deepMerge$2(style, addStyle(this.customStyle));
-      }
-    },
-    watch: {
-      // 当父组件需要子组件需要共享的参数发生了变化，手动通知子组件
-      parentData() {
-        if (this.children.length) {
-          this.children.map((child) => {
-            typeof child.init === "function" && child.init();
-          });
-        }
-      }
-    },
-    data() {
-      return {};
-    },
-    created() {
-      this.children = [];
-    },
-    emits: ["update:modelValue", "change"],
-    methods: {
-      // 将其他的radio设置为未选中的状态
-      unCheckedOther(childInstance) {
-        this.children.map((child) => {
-          if (childInstance !== child) {
-            child.checked = false;
-          }
-        });
-        const {
-          name
-        } = childInstance;
-        this.$emit("update:modelValue", name);
-        this.$emit("change", name);
-      }
-    }
-  };
-  function _sfc_render$y(_ctx, _cache, $props, $setup, $data, $options) {
-    return vue.openBlock(), vue.createElementBlock(
-      "view",
-      {
-        class: vue.normalizeClass(["u-radio-group", $options.bemClass]),
-        style: vue.normalizeStyle($options.radioGroupStyle)
-      },
-      [
-        vue.renderSlot(_ctx.$slots, "default", {}, void 0, true)
-      ],
-      6
-      /* CLASS, STYLE */
-    );
-  }
-  const __easycom_1$2 = /* @__PURE__ */ _export_sfc(_sfc_main$z, [["render", _sfc_render$y], ["__scopeId", "data-v-cbc8bf70"], ["__file", "C:/Users/admin/Desktop/work/ds-move/uni_modules/uview-plus/components/u-radio-group/u-radio-group.vue"]]);
+  const PagesCheckDetail = /* @__PURE__ */ _export_sfc(_sfc_main$z, [["render", _sfc_render$y], ["__file", "C:/Users/admin/Desktop/work/ds-move/pages/check/detail.vue"]]);
   const _sfc_main$y = {
     __name: "finish",
     setup(__props, { expose: __expose }) {
@@ -19426,7 +20437,7 @@ This will fail in production.`);
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
     const _component_up_radio = resolveEasycom(vue.resolveDynamicComponent("up-radio"), __easycom_0$1);
     const _component_up_radio_group = resolveEasycom(vue.resolveDynamicComponent("up-radio-group"), __easycom_1$2);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
       vue.createVNode($setup["Description"], {
@@ -21096,7 +22107,7 @@ This will fail in production.`);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_picker = resolveEasycom(vue.resolveDynamicComponent("up-picker"), __easycom_5);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
@@ -21294,7 +22305,7 @@ This will fail in production.`);
   function _sfc_render$q(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_radio = resolveEasycom(vue.resolveDynamicComponent("up-radio"), __easycom_0$1);
     const _component_up_radio_group = resolveEasycom(vue.resolveDynamicComponent("up-radio-group"), __easycom_1$2);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white" }, [
       vue.createVNode($setup["Description"], {
@@ -21445,7 +22456,7 @@ This will fail in production.`);
     const _component_u_line = resolveEasycom(vue.resolveDynamicComponent("u-line"), __easycom_0$8);
     const _component_up_avatar = resolveEasycom(vue.resolveDynamicComponent("up-avatar"), __easycom_0$9);
     const _component_up_line = resolveEasycom(vue.resolveDynamicComponent("up-line"), __easycom_0$8);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
@@ -25357,7 +26368,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$a(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
@@ -25700,7 +26711,7 @@ This will fail in production.`);
     }
   };
   function _sfc_render$8(_ctx, _cache, $props, $setup, $data, $options) {
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
@@ -26329,7 +27340,7 @@ This will fail in production.`);
   };
   function _sfc_render$4(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_u_icon = resolveEasycom(vue.resolveDynamicComponent("u-icon"), __easycom_1$a);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
     return vue.openBlock(), vue.createElementBlock("view", { class: "p-[16px] bg-white relative" }, [
       vue.createVNode(_component_u_icon, {
@@ -26936,7 +27947,7 @@ This will fail in production.`);
   function _sfc_render$1(_ctx, _cache, $props, $setup, $data, $options) {
     const _component_up_input = resolveEasycom(vue.resolveDynamicComponent("up-input"), __easycom_0$4);
     const _component_up_form_item = resolveEasycom(vue.resolveDynamicComponent("up-form-item"), __easycom_1$4);
-    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2);
+    const _component_up_textarea = resolveEasycom(vue.resolveDynamicComponent("up-textarea"), __easycom_2$1);
     const _component_up_datetime_picker = resolveEasycom(vue.resolveDynamicComponent("up-datetime-picker"), __easycom_3$1);
     const _component_up_form = resolveEasycom(vue.resolveDynamicComponent("up-form"), __easycom_4$2);
     const _component_up_button = resolveEasycom(vue.resolveDynamicComponent("up-button"), __easycom_5$2);
@@ -27936,7 +28947,11 @@ This will fail in production.`);
   __definePage("pages/my/changePhone", PagesMyChangePhone);
   __definePage("pages/control/index", PagesControlIndex);
   __definePage("pages/control/archives", PagesControlArchives);
+  __definePage("pages/control/editArchives", PagesControlEditArchives);
+  __definePage("pages/control/crimeList", PagesControlCrimeList);
+  __definePage("pages/control/co-officer", PagesControlCoOfficer);
   __definePage("pages/control/qrcode", PagesControlQrcode);
+  __definePage("pages/control/editScore", PagesControlEditScore);
   __definePage("pages/message/index", PagesMessageIndex);
   __definePage("pages/message/detail", PagesMessageDetail);
   __definePage("pages/signIn/signIn", PagesSignInSignIn);
@@ -29002,6 +30017,21 @@ This will fail in production.`);
       url: "/app/nonCustodial/account/getNonCustodialAccountInfo",
       method: "get"
     },
+    updateNoncustodialAccount: {
+      title: "编辑管控人员",
+      url: "/app/nonCustodial/account/updateNoncustodialAccount",
+      method: "post"
+    },
+    listAccomplice: {
+      title: "同案人员列表",
+      url: "/app/nonCustodial/account/listAccomplice",
+      method: "get"
+    },
+    updateScore: {
+      title: "加/减分",
+      url: "/app/nonCustodial/account/updateScore",
+      method: "post"
+    },
     listUserScore: {
       title: "管控人员得分列表",
       url: "/app/charge/scoreRecord/listUserScore",
@@ -29052,6 +30082,16 @@ This will fail in production.`);
       title: "修改个人信息",
       url: "/app/user/updateUser",
       method: "post"
+    },
+    listAccusationPage: {
+      title: "获取罪名列表",
+      url: "/app/accusation/listAccusationPage",
+      method: "get"
+    },
+    scoreRuleList: {
+      title: "获取得分规则列表",
+      url: "/app/scoreRule/list",
+      method: "get"
     },
     getFaceCheckLink: {
       title: "获取非羁押端操作视频",

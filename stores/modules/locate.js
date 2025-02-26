@@ -39,10 +39,10 @@ export const useLocalStore = defineStore({
 						positionX: that.longitude,
 						positionY: that.latitude
 					})
-					uni.showToast({
-						icon: 'none',
-						title: res1.retMessage
-					})
+					// uni.showToast({
+					// 	icon: 'none',
+					// 	title: res1.retMessage
+					// })
 				},
 				fail: () => {
 					uni.Request.savePositionAbnormalAlarm()

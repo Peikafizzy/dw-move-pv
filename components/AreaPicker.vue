@@ -50,7 +50,7 @@
 			if (res.retCode == "000") {
 				let provinceCode = res.result[0].districtCode;
 				if (props.value[0]) provinceCode = props.value[0].districtCode;
-				console.log(provinceCode);
+				console.log(props.value[0]?.districtCode);
 				const {
 					retCode,
 					result
@@ -144,7 +144,6 @@
 					if (acc) return acc + "/" + cur.districtName;
 					else return acc + cur.districtName;
 				}, "");
-				console.log(state.address);
 			}
 		}
 	);
