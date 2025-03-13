@@ -44,11 +44,11 @@
 						</up-radio>
 					</up-radio-group>
 				</up-form-item>
-				<up-form-item label="保证人" prop="guaranteeName" borderBottom required>
+				<up-form-item label="保证人" prop="guaranteeName" borderBottom required v-if="!form.guaranteeMethod">
 					<up-input v-model="form.guaranteeName" placeholder="请输入保证人姓名" maxlength="20"
 						border="bottom"></up-input>
 				</up-form-item>
-				<up-form-item label="保证人联系电话" prop="guaranteePhone" borderBottom required>
+				<up-form-item label="保证人联系电话" prop="guaranteePhone" borderBottom required v-if="!form.guaranteeMethod">
 					<up-input v-model="form.guaranteePhone" placeholder="请输入保证人联系电话" maxlength="11" border="bottom"
 						type="number"></up-input>
 				</up-form-item>
@@ -64,8 +64,8 @@
 				</up-form-item>
 				<up-form-item label="罪名" prop="accusationName" borderBottom required>
 					<view class="flex-1" @click="state.selectCrime">
-						<up-input v-model="form.accusationName" suffixIcon="arrow-right" placeholder="请选择罪名" readonly
-							border="bottom" style="pointer-events: none;"></up-input>
+						<up-textarea v-model="form.accusationName" suffixIcon="arrow-right" placeholder="请选择罪名" readonly
+							autoHeight style="pointer-events: none;"></up-textarea>
 					</view>
 				</up-form-item>
 				<up-form-item label="决定机关" prop="unitName" borderBottom>
@@ -93,19 +93,25 @@
 				<up-form-item label="可活动区域" prop="nickName" borderBottom>
 					<view class="w-full">
 						<view class="w-[90%] flex" v-for="(item,index) in state.activityAreaList" :key="index">
-							<areaItem placeholder="请选择可活动区域" @change="state.changeArea($event,item)" v-model:value="item.areaList" :defaultlabel="item.address" />
-							<up-icon name="minus-circle-fill" color="red" size="20" v-if="index" @click="state.deleteAreaList(0,index)"></up-icon>
+							<areaItem placeholder="请选择可活动区域" @change="state.changeArea($event,item)"
+								v-model:value="item.areaList" :defaultlabel="item.address" />
+							<up-icon name="minus-circle-fill" color="red" size="20" v-if="index"
+								@click="state.deleteAreaList(0,index)"></up-icon>
 						</view>
-						<up-button type="primary" size="small" style="width: 50px;margin: 10px;" text="添加" @click="state.activityAreaList.push({areaList:[110000, 110100, 110101]})"></up-button>
+						<up-button type="primary" size="small" style="width: 50px;margin: 10px;" text="添加"
+							@click="state.activityAreaList.push({areaList:[11, 1101, 110101]})"></up-button>
 					</view>
 				</up-form-item>
 				<up-form-item label="禁入区域" prop="nickName" borderBottom>
 					<view class="w-full">
 						<view class="w-[90%] flex" v-for="(item,index) in state.stopAreaList" :key="index">
-							<areaItem placeholder="请选择禁入区域" @change="state.changeArea($event,item)" v-model:value="item.areaList" :defaultlabel="item.address" />
-							<up-icon name="minus-circle-fill" color="red" size="20" v-if="index" @click="state.deleteAreaList(1,index)"></up-icon>
+							<areaItem placeholder="请选择禁入区域" @change="state.changeArea($event,item)"
+								v-model:value="item.areaList" :defaultlabel="item.address" />
+							<up-icon name="minus-circle-fill" color="red" size="20" v-if="index"
+								@click="state.deleteAreaList(1,index)"></up-icon>
 						</view>
-						<up-button type="primary" size="small" style="width: 50px;margin: 10px;"  text="添加" @click="state.stopAreaList.push({areaList:[110000, 110100, 110101]})"></up-button>
+						<up-button type="primary" size="small" style="width: 50px;margin: 10px;" text="添加"
+							@click="state.stopAreaList.push({areaList:[11, 1101, 110101]})"></up-button>
 					</view>
 				</up-form-item>
 			</template>
@@ -131,7 +137,8 @@
 						删除
 					</view>
 				</view>
-				<view class="w-[300px] h-[30px] flex items-center justify-center border border-solid rounded-[6px]"
+				<view class="w-[300px] flex items-center justify-center  rounded-[6px]"
+				style="border: 1px solid #999;height: 40px;margin: 0 auto;"
 					@click="state.addNum">
 					+添加
 				</view>
@@ -193,7 +200,7 @@
 		current: 0,
 		activityAreaList: [],
 		stopAreaList: [],
-		cityPickerValueDefault: [110000, 110100, 110101],
+		cityPickerValueDefault: [11, 1101, 110101],
 		selectUser(item) {
 			form.nickName = item.value[0].nickName
 			form.userId = item.value[0].id
@@ -229,28 +236,28 @@
 				})
 			}
 		},
-		checkedArea(){
-			for (let item of state.activityAreaList){
-				for(let etem of state.stopAreaList){
-					if(item.areaList[2]==etem.areaList[2])
-					return true
+		checkedArea() {
+			for (let item of state.activityAreaList) {
+				for (let etem of state.stopAreaList) {
+					if (item.areaList[2] == etem.areaList[2])
+						return true
 				}
 			}
-			
+
 		},
 		async toNext() {
 			console.log(form);
 			const valid = await formRef.value.validate();
 			if (valid) {
 				//校验地址重复
-				if(state.current==1)
-				if(state.checkedArea()){
-				uni.showToast({
-					icon:'none',
-					title:'活动区域和禁入区域不能重复'
-				})
-				return
-				}
+				if (state.current == 1)
+					if (state.checkedArea()) {
+						uni.showToast({
+							icon: 'none',
+							title: '活动区域和禁入区域不能重复'
+						})
+						return
+					}
 				if (state.current != 2)
 					state.current += 1
 				else {
@@ -258,13 +265,23 @@
 					form.awaitTrialStartTime = moment(form.awaitTrialStartTime1, 2)
 					form.awaitTrialEndTime = moment(form.awaitTrialEndTime1, 2)
 					form.awaitTrialAreaList = []
-					state.activityAreaList.forEach(item=>{
-						if(item.address)
-						form.awaitTrialAreaList.push({...item,areaType:0})
+					state.activityAreaList.forEach(item => {
+						if (item.address)
+							form.awaitTrialAreaList.push({
+								provinceCode: item.areaList[0],
+								cityCode: item.areaList[1],
+								areaCode: item.areaList[2],
+								areaType: 0
+							})
 					})
-					state.stopAreaList.forEach(item=>{
-						if(item.address)
-						form.awaitTrialAreaList.push({...item,areaType:1})
+					state.stopAreaList.forEach(item => {
+						if (item.address)
+							form.awaitTrialAreaList.push({
+								provinceCode: item.areaList[0],
+								cityCode: item.areaList[1],
+								areaCode: item.areaList[2],
+								areaType: 1
+							})
 					})
 					const {
 						retCode,
@@ -290,14 +307,14 @@
 				url: '/pages/control/crimeList'
 			})
 		},
-		changeArea(address,item){
-			item.address =address
+		changeArea(address, item) {
+			item.address = address
 		},
 		deleteAreaList(type, index) {
 			if (type)
 				state.stopAreaList.splice(index, 1)
 			else
-			state.activityAreaList.splice(index, 1)
+				state.activityAreaList.splice(index, 1)
 		}
 	})
 	const rules = ref({
@@ -358,18 +375,20 @@
 	})
 	onShow(() => {
 		uni.$on('getCrime', (data) => {
-			if (data && data.length > 0)
+			if (data && data.length > 0) {
 				form.accusationIdList = data.map(item => item.accusationId)
-			form.accusationName = data.reduce((pre, curr) => {
-				if (pre)
-					return pre + '，' + curr.accusationName
-				else
-					return pre + curr.accusationName
-			}, '')
+				form.accusationName = data.reduce((pre, curr) => {
+					if (pre)
+						return pre + '，' + curr.accusationName
+					else
+						return pre + curr.accusationName
+				}, '')
+			}
 		})
 		uni.$on('getAccomp', (data) => {
 			if (data && data.length > 0)
 				data.forEach(item => {
+					if(!form.accompliceList) form.accompliceList=[]
 					let index = form.accompliceList.findIndex(etem => etem.accompliceAccountId == item
 						.accountId)
 					if (index < 0) {
@@ -392,6 +411,8 @@
 			Object.assign(form, result)
 			state.cityPickerValueDefault = [result.provinceCode, result.cityCode, result.areaCode]
 			form.address = result.provinceName + '-' + result.cityName + '-' + result.areaName
+			form.awaitTrialStartTime1 = new Date(form.awaitTrialStartTime).getTime()
+			form.awaitTrialEndTime1 = new Date(form.awaitTrialEndTime).getTime()
 			state.activityAreaList = form.awaitTrialAreaList.map(item => {
 				if (item.areaType) {
 					item.areaList = [item.provinceCode, item.cityCode, item.areaCode]
@@ -406,15 +427,21 @@
 			})
 			state.activityAreaList = state.activityAreaList.filter(item => item)
 			state.stopAreaList = state.stopAreaList.filter(item => item)
-			if(!state.activityAreaList.length)
-			state.activityAreaList=[{areaList:[110000, 110100, 110101]}]
-			if(!state.stopAreaList.length)
-			state.stopAreaList=[{areaList:[110000, 110100, 110101]}]
+			if (!state.activityAreaList.length)
+				state.activityAreaList = [{
+					areaList: [11, 1101, 110101]
+				}]
+			console.log(state.activityAreaList,32323);
+			if (!state.stopAreaList.length)
+				state.stopAreaList = [{
+					areaList: [11, 1101, 110101]
+				}]
 		}
 	})
 	onUnload(() => {
 		// 移除监听事件
 		uni.$off('getCrime');
+		uni.$off('getAccomp');
 	})
 </script>
 
@@ -423,5 +450,8 @@
 	.read-text {
 		margin-top: 10px;
 		color: #999;
+	}
+	:deep(.u-textarea){
+		background-color: transparent;
 	}
 </style>

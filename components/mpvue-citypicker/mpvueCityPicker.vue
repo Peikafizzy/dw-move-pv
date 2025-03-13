@@ -37,7 +37,7 @@ export default {
     pickerValueDefault: {
       type: Array,
       default() {
-        return [110000,110100,110101]
+        return [11,1101,110101]
       }
     },
     /* 主题色 */
@@ -59,7 +59,7 @@ export default {
   },
   data() {
     return {
-      pickerValue: [110000,110100,110101],
+      pickerValue: [11,1101,110101],
       provinceDataList: [],
       cityDataList: [],
 	   areaDataList: [],
@@ -110,7 +110,7 @@ export default {
   //     if (!this.pickerValueDefault.length) {
 		//   console.log(23455);
   //       this.pickerValueDefault = [
-		// 	110000,110100,110101
+		// 	11,1101,110101
 		// ]
   //     }
     },

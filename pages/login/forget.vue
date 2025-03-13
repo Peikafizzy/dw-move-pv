@@ -31,7 +31,7 @@
 			</up-form-item>
 			<up-form-item label="确认密码" prop="confirmPassword" borderBottom v-if="state.current =='1'">
 				<up-input v-model="form.confirmPassword" border="bottom" :password="state.cpassword"
-					placeholder="请输入确认密码" maxlength="8">
+					placeholder="请输入确认密码" maxlength="6">
 					<template #suffix v-if="form.confirmPassword">
 						<u-icon v-if="!state.cpassword" name="eye" size="20"
 							@click="state.cpassword=!state.cpassword" />

@@ -38,7 +38,7 @@ export const baseUrlList = {
 // const env = import.meta.env.VITE_ENV
 // const cacheEnv = env === 'pre' && uni.getStorageSync('env')
 // 测试环境通过命令行配置
-export const BASE_URL = baseUrlList['dev']
+export const BASE_URL = baseUrlList['test']
 export const BASE_FILE_URL = 'http://ds.rohest.cn/data'
 // export const baseENV = env
 console.log(`BASE_URL`, BASE_URL)

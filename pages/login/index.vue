@@ -200,17 +200,15 @@
 
 	};
 	const onUpdate = async () => {
-		const {
-			retCode,
-			result
-		} = await uni.Request.installPackageUpdate()
-		if (retCode == '000') {
-			if (result&&!userStore.token)
+		const res = await uni.Request.installPackageUpdate()
+		if (res.retCode == '000') {
+			if (res.result&&!userStore.token)
 				uni.showModal({
 					title: '更新提示',
 					content: '发现新版本，是否更新?',
 					showCancel: true,
 					success: (res) => {
+						console.log(res,1244545);
 						if (res.confirm) {
 							state.show = true
 							let timer = setInterval(() => {
@@ -218,7 +216,7 @@
 							}, 1000)
 							//用户点击更新，开始下载
 							uni.downloadFile({
-								url: result,
+								url: res.result,
 								success: (res) => {
 									state.show = false
 									clearInterval(timer)

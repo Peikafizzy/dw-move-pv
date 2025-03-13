@@ -1,6 +1,6 @@
 <template>
 	<view class="">
-		<up-search placeholder="罪名" v-model="state.accusationName" maxlength="20" :showAction="false"
+		<up-search placeholder="罪名" v-model="state.accusationName" maxlength="50" :showAction="false"
 			class="pt-[10px] px-[10px]" @search="state.onSearch"></up-search>
 		<scroll-view class="h-[80vh]" scroll-y @scrolltolower="scrolltolower" v-if="state.list.length">
 			<view class="">

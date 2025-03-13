@@ -122,7 +122,7 @@
 		faceAddress: ''
 	})
 	const state = reactive({
-		current: '1',
+		current: '0',
 		password: true,
 		cpassword: true,
 		loading:false,

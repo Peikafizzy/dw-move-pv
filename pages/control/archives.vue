@@ -98,7 +98,7 @@
 </template>
 <script setup>
 import { computed, reactive, ref } from "vue";
-import { onLoad } from "@dcloudio/uni-app";
+import { onLoad,onShow } from "@dcloudio/uni-app";
 const info = ref({});
 const toTrace = () => {
   uni.navigateTo({
@@ -124,7 +124,18 @@ const supervisor = computed(() => {
     : "";
   return [police, procurator].filter(Boolean).join("、");
 });
+onShow(async()=>{
+	if(info.value.accountId){
+	const { retCode, result } = await uni.Request.getNonCustodialAccountInfo({
+	  accountId: info.value.accountId,
+	});
+	if (retCode == "000") {
+	  info.value = result;
+	}
+	}
+})
 onLoad(async (e) => {
+	
   const { retCode, result } = await uni.Request.getNonCustodialAccountInfo({
     accountId: e.id,
   });

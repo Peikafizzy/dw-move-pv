@@ -12,7 +12,7 @@
 					        v-model:checked="item.checked"
 					    >
 						<template #label>
-					<view class="flex flex-1 p-[20px] gap-10 items-center border border-solid rounded-[8px]">
+					<view class="flex flex-1 p-[20px] gap-10 items-center rounded-[8px] bg-white" style="border: 1px solid #999;">
 						<image :src="BASE_FILE_URL+item.avatar" mode="" class="w-[60px] h-[60px] rounded-[6px]"></image>
 						<view class="flex flex-col justify-between">
 							<view class="">
