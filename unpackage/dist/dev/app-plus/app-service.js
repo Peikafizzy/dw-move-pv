@@ -1652,6 +1652,28 @@ This will fail in production.`);
           url: "/pages/login/index"
         });
       };
+      const clearCash = () => {
+        let main = plus.android.runtimeMainActivity();
+        let sdRoot = main.getCacheDir();
+        let files = plus.android.invoke(sdRoot, "listFiles");
+        let len = files.length;
+        for (let i = 0; i < len; i++) {
+          let filePath = "" + files[i];
+          plus.io.resolveLocalFileSystemURL(filePath, function(entry) {
+            if (entry.isDirectory) {
+              entry.removeRecursively(function(entry2) {
+                formatAppLog("log", "at pages/login/role.vue:54", "缓存清理完成");
+              }, function(e) {
+                formatAppLog("log", "at pages/login/role.vue:56", e.message);
+              });
+            } else {
+              entry.remove();
+            }
+          }, function(e) {
+            formatAppLog("log", "at pages/login/role.vue:62", "文件路径读取失败");
+          });
+        }
+      };
       const pageHeight = vue.ref(0);
       onLoad(() => {
         uni.getSystemInfo({
@@ -1665,13 +1687,14 @@ This will fail in production.`);
             if (!res.data.isIgnoring)
               keepAlive2.requestIgnoreBattery(
                 (res2) => {
-                  formatAppLog("log", "at pages/login/role.vue:52", res2);
+                  formatAppLog("log", "at pages/login/role.vue:79", res2);
                 }
               );
           }
         );
+        clearCash();
       });
-      const __returned__ = { keepAlive: keepAlive2, userStore, toLogin, pageHeight, get onLoad() {
+      const __returned__ = { keepAlive: keepAlive2, userStore, toLogin, clearCash, pageHeight, get onLoad() {
         return onLoad;
       }, get useUserStore() {
         return useUserStore;
@@ -8619,12 +8642,12 @@ This will fail in production.`);
     // 预生产环境
     preview: "https://iotpre.leelen.net",
     // 主线测试
-    pre: "https://iottest.leelen.net",
+    pre: "http://1.82.172.10:9000/gateway/ds-service",
     // 生产环境
     pro: "https://iot.leelen.com"
   };
   const BASE_URL = baseUrlList["test"];
-  const BASE_FILE_URL = "http://ds.rohest.cn/data";
+  const BASE_FILE_URL = "http://1.82.172.10:9000/data";
   formatAppLog("log", "at config/index.js:44", `BASE_URL`, BASE_URL);
   const _sfc_main$1j = {
     __name: "UploadAvatar",
@@ -46086,6 +46109,7 @@ This will fail in production.`);
       };
       if (!/^http/.test(requestOptions.url)) {
         requestOptions.url = `${BASE_URL}${requestOptions.url || ""}`;
+        formatAppLog("log", "at utils/request.js:36", requestOptions.url);
       }
       return new Promise(function(resolve, reject) {
         uni.request({

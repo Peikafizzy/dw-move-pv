@@ -29,7 +29,7 @@ export const baseUrlList = {
   // 预生产环境
   preview: 'https://iotpre.leelen.net',
   // 主线测试
-  pre: 'https://iottest.leelen.net',
+  pre: 'http://1.82.172.10:9000/gateway/ds-service',
   // 生产环境
   pro: 'https://iot.leelen.com',
   // #endif
@@ -39,6 +39,6 @@ export const baseUrlList = {
 // const cacheEnv = env === 'pre' && uni.getStorageSync('env')
 // 测试环境通过命令行配置
 export const BASE_URL = baseUrlList['test']
-export const BASE_FILE_URL = 'http://ds.rohest.cn/data'
+export const BASE_FILE_URL = 'http://1.82.172.10:9000/data'
 // export const baseENV = env
 console.log(`BASE_URL`, BASE_URL)

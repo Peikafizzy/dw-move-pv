@@ -134,7 +134,7 @@
             "disableHostCheck" : true,
             "proxy" : {
                 "/ds-service" : {
-                    "target" : "http://ds.rohest.cn/gateway", //目标接口域名
+                    "target" : "http://1.82.172.10:9000/gateway", //目标接口域名
 
                     // "target" : "https://olkll1wkwt4x.ngrok.xiaomiqiu123.top", //目标接口域名
                     // "target" : "http://120.79.200.251:7999/", //目标接口域名

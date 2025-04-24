@@ -33,6 +33,7 @@ class Http {
 	
     if (!/^http/.test(requestOptions.url)) {
       requestOptions.url = `${BASE_URL}${requestOptions.url || ''}`
+	  console.log(requestOptions.url);
     }
     // 通过sid判断初始化是否成功，如果未成功则拦截所有请求
     let timeout = 0
